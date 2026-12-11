@@ -1,0 +1,279 @@
+{
+  "unit": "communication",
+  "slug": "street-art",
+  "name": "Street Art (Murals and Graffiti)",
+  "reason": "Pictures & symbols",
+  "years": "Ancient times–today",
+  "startYear": -100,
+  "place": "Around the world (ancient Rome, Mexico, U.S. cities)",
+  "intro": "Street art is art made on walls and other public places where anyone can see it. People have painted and written messages on walls since ancient times. Today, murals painted with permission share stories, history, and ideas with whole neighborhoods for free.",
+  "keyFacts": [
+    {
+      "label": "Invented by",
+      "value": "No single inventor"
+    },
+    {
+      "label": "When",
+      "value": "Ancient times to today; the Mexican mural movement began in the early 1920s"
+    },
+    {
+      "label": "Where",
+      "value": "Ancient Rome and Egypt, Mexico, New York City, Philadelphia, and cities around the world"
+    },
+    {
+      "label": "Used",
+      "value": "Ancient times to today"
+    },
+    {
+      "label": "Led to",
+      "value": "Mexican American (Chicano) murals, city mural programs, and international mural festivals"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "About 100 BCE–79 CE",
+      "text": "People in the Roman city of Pompeii decorate walls with paintings and write messages on them."
+    },
+    {
+      "year": "1921–1922",
+      "text": "Diego Rivera joins a Mexican government program to paint murals and finishes his first major mural."
+    },
+    {
+      "year": "1932–1933",
+      "text": "Rivera paints the Detroit Industry murals, 27 panels showing factory workers in Detroit, Michigan."
+    },
+    {
+      "year": "1973",
+      "text": "Hip hop culture begins in the Bronx, New York City, and graffiti art becomes one of its four main parts."
+    },
+    {
+      "year": "1984",
+      "text": "Philadelphia starts the Anti-Graffiti Network, which grows into Mural Arts Philadelphia."
+    },
+    {
+      "year": "2009",
+      "text": "Artist Jasper Wong starts an international mural festival in Hong Kong that later travels to cities around the world."
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "Who invented it, and when?",
+      "paragraphs": [
+        "No single person invented street art. People have made pictures on walls for thousands of years. Some of the oldest known murals, in Chauvet Cave in France, are about 30,000 years old. In the Roman city of Pompeii, walls were covered with paintings from about 100 BCE to 79 CE.",
+        "In Mexico in the 1920s, artists Diego Rivera, José Clemente Orozco, and David Alfaro Siqueiros made huge murals on public buildings. They are often called the \"Three Great Ones.\" In the 1970s, hip hop culture began in the Bronx, in New York City. Graffiti art became one of its four main parts, along with rapping, DJing, and breakdancing."
+      ],
+      "from": [
+        0,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "key": "why",
+      "title": "Why was it created?",
+      "paragraphs": [
+        "People make art on walls because a wall is a place where everyone can see it. After the Mexican Revolution ended in 1920, the Mexican government paid artists to paint murals. The murals showed important events in Mexico's history and celebrated its culture. A big idea of this movement was that art could teach everyday people, not just rich people who visited museums.",
+        "Later, artists in U.S. cities painted murals to tell the stories of their own communities. Mexican American, or Chicano, artists used murals to share their history and keep their culture alive."
+      ],
+      "from": [
+        1,
+        2
+      ]
+    },
+    {
+      "key": "how",
+      "title": "What does it do?",
+      "paragraphs": [
+        "A mural is a large painting made right on a wall or ceiling. Street art turns a plain wall into a giant message that anyone walking by can read or understand. Some murals tell history, some honor important people, and some simply make a neighborhood more beautiful. Diego Rivera painted his Detroit murals as frescoes, on 27 panels that show workers in a car factory."
+      ],
+      "from": [
+        2,
+        5
+      ]
+    },
+    {
+      "key": "used",
+      "title": "How long was it used?",
+      "paragraphs": [
+        "People have used walls to share messages for over 2,000 years, and they still do today. Ancient murals, like the wall paintings of Pompeii and Egyptian tombs, still survive today. Graffiti and street art are now even shown in art galleries and museums around the world. Mexican murals painted in the 1920s and 1930s can still be visited. Today, many cities have mural programs, and mural festivals bring artists together to paint walls in cities around the world."
+      ],
+      "from": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "key": "improved",
+      "title": "How did it improve communication?",
+      "paragraphs": [
+        "A painting inside a museum or a private home can be seen only by the people who go inside. A mural on a public building can be seen by anyone who walks by, every day, at no cost. The Mexican muralists used walls so their art could teach everyday people, not just a few.",
+        "Murals also let a whole community take part in sharing a message. In Philadelphia, neighbors help decide what a mural will show. On special \"paint days,\" people of any age or skill can help paint part of the wall. One veteran said his group's mural made them \"feel like we matter.\""
+      ],
+      "from": [
+        1,
+        3
+      ]
+    },
+    {
+      "key": "barriers",
+      "title": "What barriers did it help people overcome?",
+      "paragraphs": [
+        "Street art breaks down the barrier of cost, because anyone can look at it for free. It also breaks down the barrier of reading. A picture can tell a story to someone who cannot read or who speaks a different language.",
+        "Murals also give a voice to communities that are not always heard. Making art together gives neighbors a public voice. Artists in Cleveland's 2021 mural festival were chosen to reflect the neighborhood's Black and Asian communities. One artist painted Black family life, and another painted people who look like her."
+      ],
+      "from": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "key": "led",
+      "title": "What did it lead to?",
+      "paragraphs": [
+        "The Mexican mural movement inspired artists all over the United States, including Chicano muralists. Rivera painted murals in Detroit and New York, and Orozco painted murals at U.S. colleges. In 1984, Philadelphia started a program to turn graffiti writers' skills into murals painted with permission. It grew into Mural Arts Philadelphia, which has made more than 4,000 works of art.",
+        "It is important to know that painting or writing on someone else's property without the owner's permission is against the law. In New York City, for example, the law says no one may write, paint, or draw on a building unless the owner gives permission. Damaging property this way is called vandalism. Murals are different, because they are made with permission, and some companies have even asked graffiti artists to decorate their offices."
+      ],
+      "from": [
+        1,
+        3,
+        5,
+        6
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "word": "mural",
+      "meaning": "A large painting made right on a wall or ceiling."
+    },
+    {
+      "word": "graffiti",
+      "meaning": "Drawings, writing, or marks made on a public surface such as a wall, often with spray paint."
+    },
+    {
+      "word": "vandalism",
+      "meaning": "Damaging or marking someone else's property on purpose without permission. It is against the law."
+    },
+    {
+      "word": "fresco",
+      "meaning": "A painting made on wet plaster so the colors become part of the wall."
+    },
+    {
+      "word": "permission",
+      "meaning": "When the owner or person in charge says yes, you may do something."
+    },
+    {
+      "word": "community",
+      "meaning": "A group of people who live in the same area or share something in common."
+    },
+    {
+      "word": "BCE and CE",
+      "meaning": "BCE means \"Before the Common Era,\" the years before year 1. CE means \"Common Era,\" the years from year 1 until now."
+    }
+  ],
+  "teacherNote": "The page states plainly that graffiti made without permission is vandalism and against the law, and contrasts it with murals made with permission. If students look up local murals or graffiti online, preview the images first, since some street art includes language or tags that are not appropriate for 9-year-olds. The linked Kiddle \"Hip hop culture\" page briefly mentions violence in some rap videos and other mature topics, without graphic detail.",
+  "photos": [
+    {
+      "file": "street-art-1.jpg",
+      "alt": "A bright rainbow-colored mural with the words Manton Street Community Garden painted on a wall beside a garden, with a white sign naming the artist.",
+      "caption": "This mural at a community garden in Philadelphia was painted with permission through the Mural Arts program.",
+      "credit": "Nick-philly (mural by David Guinn)",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manton_Street_Park_and_Community_Garden_401-407_Manton_St_Philadelphia_PA_(DSC_3416).jpg"
+    },
+    {
+      "file": "street-art-2.jpg",
+      "alt": "A large colorful painting on a wall showing many workers in overalls building car engines in a busy factory with big machines.",
+      "caption": "Diego Rivera painted these Detroit Industry murals in 1932 and 1933 to honor factory workers.",
+      "credit": "Mural: Diego Rivera; photo: Cactus.man",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Rivera_Detroit_Industry_north_(cropped)_1932-33.jpg"
+    },
+    {
+      "file": "street-art-3.jpg",
+      "alt": "An old, cracked wall with large red Latin letters painted across it.",
+      "caption": "Nearly 2,000 years ago, people in Pompeii painted election messages like these on the walls of buildings.",
+      "credit": "Amadalvarez",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pompeia-ViaAbundancia-propagandaElectoral-5445.jpg"
+    }
+  ],
+  "videos": [
+    {
+      "title": "How Diego Rivera Made His Murals | The Traditional Fresco Technique in 4 Steps",
+      "url": "https://www.youtube.com/watch?v=6_eMmicft6Y",
+      "channel": "San Francisco Museum of Modern Art",
+      "about": "A silent animation shows the four steps Diego Rivera used to paint a fresco mural on a wall.",
+      "minutes": 5,
+      "cite": "\"How Diego Rivera Made His Murals | The Traditional Fresco Technique in 4 Steps.\" San Francisco Museum of Modern Art. 2022."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hip hop culture Facts for Kids",
+      "site": "Kiddle",
+      "url": "https://kids.kiddle.co/Hip_hop_culture",
+      "level": "On level",
+      "about": "Explains how hip hop began in the Bronx in the 1970s and why graffiti art is one of its four main parts.",
+      "cite": "\"Hip hop culture Facts for Kids.\" Kiddle."
+    },
+    {
+      "title": "Art History with PBS: Learn About the Mexican Muralism Movement",
+      "site": "PBS",
+      "url": "https://www.pbs.org/articles/learn-about-the-mexican-muralism-movement",
+      "level": "Challenging",
+      "about": "Tells how Mexican artists painted murals to teach history and how they inspired murals in the United States.",
+      "cite": "\"Art History with PBS: Learn About the Mexican Muralism Movement.\" PBS."
+    },
+    {
+      "title": "Diego Rivera Facts for Kids",
+      "site": "Kiddle",
+      "url": "https://kids.kiddle.co/Diego_Rivera",
+      "level": "On level",
+      "about": "Tells the life story of Diego Rivera and describes his famous murals in Mexico and Detroit.",
+      "cite": "\"Diego Rivera Facts for Kids.\" Kiddle."
+    },
+    {
+      "title": "Mural Arts Philadelphia",
+      "site": "National Endowment for the Arts",
+      "url": "https://www.arts.gov/stories/magazine/2018/2/community-art-look-public-art-america/mural-arts-philadelphia",
+      "level": "Challenging",
+      "about": "Explains how Philadelphia's mural program began and how neighbors help design and paint murals.",
+      "cite": "\"Mural Arts Philadelphia.\" National Endowment for the Arts. 2018."
+    },
+    {
+      "title": "An international mural festival brings art to Cleveland's walls",
+      "site": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/an-international-mural-festival-brings-art-to-clevelands-walls",
+      "level": "Challenging",
+      "about": "Describes a 2021 mural festival where more than 20 artists painted murals in a Cleveland neighborhood.",
+      "cite": "\"An international mural festival brings art to Cleveland's walls.\" PBS NewsHour. 2021."
+    },
+    {
+      "title": "Mural Facts for Kids",
+      "site": "Kiddle",
+      "url": "https://kids.kiddle.co/Mural",
+      "level": "On level",
+      "about": "Explains what murals are, shows examples from ancient times to today, and tells how graffiti art is now shown in museums.",
+      "cite": "\"Mural Facts for Kids.\" Kiddle."
+    },
+    {
+      "title": "Anti-Graffiti City and State Legislation",
+      "site": "NYC.gov (Mayor's Anti-Graffiti Task Force)",
+      "url": "https://www.nyc.gov/html/nograffiti/html/legislation.html",
+      "level": "Challenging",
+      "about": "Shows New York City's law that no one may write, paint, or draw on property without the owner's permission.",
+      "cite": "\"Anti-Graffiti City and State Legislation.\" NYC.gov."
+    }
+  ],
+  "britannica": {
+    "title": "Diego Rivera",
+    "kidsUrl": "https://kids.britannica.com/kids/article/Diego-Rivera/353719",
+    "id": "353719",
+    "pathSlug": "Diego-Rivera"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "unit": "communication",
+  "slug": "photography",
+  "name": "Photography",
+  "reason": "Pictures & symbols",
+  "years": "1826–today",
+  "startYear": 1826,
+  "place": "France and England",
+  "intro": "Photography is a way to make pictures by catching light with a camera. The oldest photograph that still exists was made in France in 1826 or 1827. Since then, photos have let people share news, history, and memories with anyone who can see them.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "Nicéphore Niépce made the first lasting photo; Louis Daguerre and William Henry Fox Talbot made photography practical"},
+    {"label": "When", "value": "First photo in 1826 or 1827; the daguerreotype was announced in 1839"},
+    {"label": "Where", "value": "France and England"},
+    {"label": "Used", "value": "About 1826 to today (now mostly digital)"},
+    {"label": "Led to", "value": "Roll film, the Kodak camera, color film, instant cameras, digital cameras, and phone cameras"}
+  ],
+  "timeline": [
+    {"year": "1826 or 1827", "text": "Nicéphore Niépce makes the oldest photograph that still exists, a view from his window in France."},
+    {"year": "1839", "text": "Louis Daguerre's way of making photos, the daguerreotype, is announced in France."},
+    {"year": "1841", "text": "William Henry Fox Talbot's calotype uses a paper negative to make many prints of one picture."},
+    {"year": "1888", "text": "George Eastman's Kodak camera goes on sale with the slogan \"You press the button, we do the rest.\""},
+    {"year": "1935", "text": "Kodachrome color film becomes available, first for home movies."},
+    {"year": "1948", "text": "Edwin Land shows the Model 95 Land Camera, an easy instant camera that develops its own pictures."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No one person invented photography, but a few inventors made the biggest steps. In 1826 or 1827, Nicéphore Niépce made the oldest photograph that still exists. It shows the view from his window in France. He made it on a metal plate coated with a sticky material called bitumen, and it took many hours of sunlight.",
+      "Niépce worked with another Frenchman, Louis Daguerre, to make the process better. After Niépce died in 1833, Daguerre kept working. In 1839, his new method, the daguerreotype, was announced. In England, William Henry Fox Talbot found a way to make paper negatives, and in 1841 he shared his calotype process."
+    ], "from": [0]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "For a very long time, people knew about the camera obscura, which means \"dark chamber\" in Latin. Light coming through a tiny hole into a dark room or box makes a picture of the outside world on the opposite wall. Artists used it to help them trace and draw. But the picture disappeared as soon as the light was gone, so inventors wanted a way to keep it.",
+      "People also wanted pictures of themselves and their families. Oil paintings were slow to make and cost too much for most families. Photography gave people a faster, more exact way to record faces, places, and buildings."
+    ], "from": [0, 1]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A camera catches light to make a picture. Light comes in through a small opening or a lens. Inside the camera, the light lands on something that changes when light touches it. In early photos this was a coated metal plate, and later it was film covered with special chemicals. Today, digital cameras use an electronic sensor instead."
+    ], "from": [0, 1]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Photography has been used for almost 200 years, and people use it more today than ever. Early cameras were big, and people had to sit still for minutes. In 1888, George Eastman's Kodak camera came loaded with roll film for 100 pictures. In 1900, his Brownie camera cost only one dollar, so many families could buy one.",
+      "Color film called Kodachrome became available in 1935. In 1948, Edwin Land showed an instant camera that developed its own pictures. Digital cameras changed photography in the 1990s. Now cameras are built into smartphones, and billions of people use them."
+    ], "from": [0, 2, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before photography, the only way to show what something looked like was to draw or paint it. That took a long time, and an artist might leave things out or change them. A photograph showed a real place or person exactly as the camera saw it. Talbot's negatives meant one picture could be printed many times and shared with many people.",
+      "Photos also helped people tell the truth about problems. Lewis Hine photographed children working in mills, mines, and factories for the National Child Labor Committee, starting in 1908. His photos showed Americans what was happening and helped change the nation's labor laws. In 1936, Dorothea Lange showed a newspaper editor her photos of hungry farm workers, and the government quickly sent help to their camp."
+    ], "from": [0, 4, 5]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Photography broke down the barrier of language and reading. Anyone can look at a photo and understand it, even if they cannot read or do not speak the same language. Photos printed in newspapers carried news to people all across the country.",
+      "Photography also beat barriers of distance and time. Photos could show faraway places and events to people who could never travel there. Cheap cameras like the one-dollar Brownie meant that ordinary people, not just the rich, could make their own pictures."
+    ], "from": [2, 4, 5]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Photography led to many new inventions. Eastman's roll film made cameras small and easy to carry. Later came color film, instant cameras, and digital cameras that store pictures as computer files. Today, almost every phone has a camera, so people can take a picture and share it around the world in seconds."
+    ], "from": [0, 2, 3]}
+  ],
+  "vocab": [
+    {"word": "camera obscura", "meaning": "A dark room or box with a tiny hole that lets in light and shows a picture of the outside on the wall."},
+    {"word": "exposure", "meaning": "The amount of time light is allowed to reach the film, plate, or sensor in a camera."},
+    {"word": "negative", "meaning": "A picture where light parts look dark and dark parts look light; it can be used to print many copies."},
+    {"word": "daguerreotype", "meaning": "An early kind of photo made on a shiny metal plate, named after Louis Daguerre."},
+    {"word": "sensor", "meaning": "An electronic part in a digital camera that catches light and turns it into a picture."},
+    {"word": "child labor", "meaning": "When children are made to work long, hard hours in jobs that are harmful to them."}
+  ],
+  "teacherNote": "The Lewis Hine photo shows a child mill worker; it is calm and not graphic but may prompt questions about child labor. The Dorothea Lange section mentions hungry farm workers during the Great Depression.",
+  "photos": [
+    {"file": "photography-1.jpg", "alt": "A dark wooden box camera with a round brass lens on the front and a paper label on the side.", "caption": "This daguerreotype camera was made in France in 1839, the year Daguerre's method was announced.", "credit": "Liudmila & Nelson", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Susse_Fr%C3%A8res_Daguerreotype_camera_1839.jpg"},
+    {"file": "photography-2.jpg", "alt": "A blurry black-and-white picture of rooftops and buildings seen from a window.", "caption": "Niépce made this view from his window in 1826 or 1827, and it is the oldest photograph that still exists.", "credit": "Joseph Nicéphore Niépce (enhanced by Helmut Gernsheim)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:View_from_the_Window_at_Le_Gras,_Joseph_Nic%C3%A9phore_Ni%C3%A9pce.jpg"},
+    {"file": "photography-3.jpg", "alt": "A young girl in a checked dress stands barefoot beside a long row of spinning machines in a cotton mill.", "caption": "Lewis Hine took this photo of 12-year-old Addie Card working in a cotton mill in Vermont to show why children needed protection.", "credit": "Lewis Hine", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Lewis_Hine_-_Addie_Card,_12_years._Spinner_in_North_Pownal_Cotton_Mill_MET_DP262027.jpg"}
+  ],
+  "videos": [
+    {"title": "Learn the History of the Camera Obscura (UCR ARTS for kids)", "url": "https://www.youtube.com/watch?v=IU3pEUl236w", "channel": "UCR ARTS", "about": "A museum educator explains the camera obscura, the \"dark room\" idea that led to the camera.", "minutes": 3, "cite": "\"Learn the History of the Camera Obscura (UCR ARTS for kids).\" UCR ARTS. 2020."},
+    {"title": "Illuminating photography: From camera obscura to camera phone - Eva Timothy", "url": "https://www.youtube.com/watch?v=XaGUL8B-BrE", "channel": "TED-Ed", "about": "An animated lesson that follows photography from the camera obscura all the way to phone cameras.", "minutes": 5, "cite": "\"Illuminating photography: From camera obscura to camera phone - Eva Timothy.\" TED-Ed. 2013."}
+  ],
+  "sources": [
+    {"title": "History of photography Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/History_of_photography", "level": "Challenging", "about": "Tells the whole story of photography, from the camera obscura and Niépce to color film and digital cameras.", "cite": "\"History of photography Facts for Kids.\" Kiddle."},
+    {"title": "Camera obscura Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Camera_obscura", "level": "On level", "about": "Explains how a camera obscura makes a picture with light and a tiny hole.", "cite": "\"Camera obscura Facts for Kids.\" Kiddle."},
+    {"title": "George Eastman Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/George_Eastman", "level": "On level", "about": "Tells how George Eastman invented roll film, the Kodak camera, and the one-dollar Brownie.", "cite": "\"George Eastman Facts for Kids.\" Kiddle."},
+    {"title": "Instant camera Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Instant_camera", "level": "On level", "about": "Explains instant cameras and Edwin Land's 1948 Land Camera.", "cite": "\"Instant camera Facts for Kids.\" Kiddle."},
+    {"title": "Dorothea Lange Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Dorothea_Lange", "level": "On level", "about": "Tells how Dorothea Lange's Great Depression photos helped people see and help struggling families.", "cite": "\"Dorothea Lange Facts for Kids.\" Kiddle."},
+    {"title": "Photographs of Lewis Hine: Documentation of Child Labor", "site": "National Archives", "url": "https://www.archives.gov/education/lessons/hine-photos", "level": "Challenging", "about": "Explains how Lewis Hine's photos of working children helped change America's labor laws.", "cite": "\"Photographs of Lewis Hine: Documentation of Child Labor.\" National Archives."}
+  ],
+  "britannica": {"title": "photography", "kidsUrl": "https://kids.britannica.com/kids/article/photography/353623", "id": "353623", "pathSlug": "photography"}
+}
