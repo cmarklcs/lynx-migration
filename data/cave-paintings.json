@@ -1,0 +1,81 @@
+{
+  "unit": "communication",
+  "slug": "cave-paintings",
+  "name": "Cave Paintings",
+  "reason": "Pictures & symbols",
+  "years": "Over 60,000 years ago",
+  "startYear": -65000,
+  "place": "Caves and rock shelters around the world",
+  "intro": "Long before anyone could write, people painted animals, hands, and symbols on the walls of caves. The oldest cave art found so far may be more than 67,000 years old. These pictures are some of the first ways humans shared ideas in a lasting form.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. Early humans in many parts of the world"},
+    {"label": "When", "value": "Over 60,000 years ago; most cave art is less than 40,000 years old"},
+    {"label": "Where", "value": "Indonesia, France, Spain, Africa, Australia, the Americas, and more"},
+    {"label": "Used", "value": "For tens of thousands of years"},
+    {"label": "Led to", "value": "Pictographs, picture writing such as hieroglyphs, and today's picture signs"}
+  ],
+  "timeline": [
+    {"year": "Over 67,000 years ago", "text": "Someone leaves a hand stencil on a cave wall on Muna Island, Indonesia. It may be the oldest cave art found so far."},
+    {"year": "About 45,000 years ago", "text": "An artist on the island of Sulawesi, Indonesia, paints a warty pig."},
+    {"year": "Over 30,000 years ago", "text": "Artists in Chauvet Cave, France, paint lions, rhinos, and bears."},
+    {"year": "About 17,000 years ago", "text": "People paint horses, bulls, and deer in Lascaux Cave, France."},
+    {"year": "1940", "text": "The Lascaux paintings are discovered on September 12."},
+    {"year": "1968", "text": "Lascaux closes to visitors to protect the paintings. Copies of the cave are built nearby so people can still see the art."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented cave painting. Early humans in many parts of the world began painting on rock walls on their own. Most cave art was made by early modern humans, the same species as us. Scientists think some of the very oldest pictures may have been made by Neanderthals.",
+      "The oldest cave art found so far is a hand stencil in Indonesia that may be more than 67,000 years old. In 2021, scientists reported a painting of a warty pig in Indonesia that is about 45,000 years old. Most cave art is less than 40,000 years old. Later, groups such as Aboriginal Australians, the San people of southern Africa, and the Chumash people of California also painted on rock."
+    ], "from": [0, 3, 4]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "No one knows for sure why people made cave paintings, because the artists left no writing to explain them. People have argued about their meaning since the late 1800s. Some scientists think deep caves were special gathering places. People may have met there to share hunting knowledge or to ask for good luck.",
+      "Many experts think the paintings also taught lessons and told stories. Older people may have used them to pass survival skills to children. Some scholars think the paintings were part of religious or spiritual ceremonies. The art may have had several purposes at once."
+    ], "from": [0, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A cave painting shows ideas with pictures instead of words. Most paintings show large wild animals, such as horses, bison, deer, and mammoths. Human figures are rare and usually simple. Some walls also have dots, lines, and other symbols.",
+      "Artists made paint from colored earth and rock, such as red and yellow ochre, and from burnt charcoal. They painted with their fingers, animal-hair brushes, or pads of moss. To make a hand stencil, an artist pressed a hand to the rock and sprayed paint around it. Sometimes they blew powdered paint through hollow bird bones."
+    ], "from": [0, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "People made cave and rock paintings for tens of thousands of years. The oldest examples are more than 60,000 years old. The paintings at Lascaux in France were made about 17,000 years ago. Around 400 caves and shelters filled with art have been found in France and Spain alone.",
+      "Because caves protect them from wind and rain, many paintings have lasted until today. That means the messages are still being \"read\" by people thousands of years later. Lascaux was discovered in 1940, and about 2,000 people a day were visiting by 1955. In 1968, the cave was closed to protect the art, and copies were built nearby for visitors."
+    ], "from": [0, 1, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before cave paintings, people could share ideas only by talking, gesturing, and showing each other things. Spoken words disappear as soon as they are said. A painting stays on the wall. People could come back to it again and again, and new groups could see it long after the artist was gone.",
+      "Cave art is some of the first evidence that humans thought in complex and abstract ways. Some symbols appear again and again in different caves. Experts think these symbols may have had meanings that people agreed on. If so, cave art may be the earliest form of graphic communication, which means sharing ideas with marks and pictures."
+    ], "from": [2, 3, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The biggest barrier was time. A spoken story could be forgotten, but a painting could last for thousands of years. Because of cave paintings, people today can still learn what animals early humans saw and hunted. Some paintings even show animals that are now extinct.",
+      "Cave paintings also worked without reading or writing, because writing had not been invented yet. A child could understand a picture of a horse without knowing any letters. Pictures can also be understood by people who speak different languages. This helped knowledge pass from older people to younger people."
+    ], "from": [0, 2, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Over time, people began using simpler pictures to stand for words and ideas. These pictures are called pictographs. Slowly, pictographs changed into more complex writing systems that used symbols for sounds, too. Ancient Egyptian hieroglyphs used many pictographs, and so did the writing of the Aztecs and the Maya.",
+      "We still use picture symbols today. Road signs, airport signs, and warning signs use simple pictures that almost anyone can understand. For example, a knife and fork means a restaurant, and a wheelchair shows an accessible place. Each sport in the Olympic Games has its own picture symbol, too."
+    ], "from": [2]}
+  ],
+  "vocab": [
+    {"word": "prehistoric", "meaning": "From the time before people had writing."},
+    {"word": "stencil", "meaning": "A shape made by painting around an object, like a hand, so its outline shows."},
+    {"word": "ochre", "meaning": "A kind of colored earth, often red or yellow, used to make paint."},
+    {"word": "Neanderthals", "meaning": "An early kind of human that lived long ago and is now extinct."},
+    {"word": "extinct", "meaning": "No longer living anywhere on Earth."},
+    {"word": "pictograph", "meaning": "A picture that stands for a word or an idea."},
+    {"word": "abstract", "meaning": "About ideas, not just things you can see or touch."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "cave-paintings-1.jpg", "alt": "Cave wall painted with large black-outlined bulls, a brown horse, and small red deer.", "caption": "Bulls, horses, and deer painted about 17,000 years ago in Lascaux Cave, France.", "credit": "Unknown photographer, via Wikimedia Commons", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"},
+    {"file": "cave-paintings-2.jpg", "alt": "Rock wall covered with many white, red, and black hand outlines.", "caption": "Hand stencils at the Cave of the Hands in Argentina, made by blowing paint around people's hands.", "credit": "Mariano", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg"},
+    {"file": "cave-paintings-3.jpg", "alt": "Lit-up wall with outline drawings of horses and a large cow-like animal.", "caption": "Lascaux IV is an exact copy of the Lascaux cave, built so visitors can see the art without harming the real paintings.", "credit": "Traumrune", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Lascaux-IV_01.jpg"}
+  ],
+  "videos": [
+    {"title": "Cave Art 101 | National Geographic", "url": "https://www.youtube.com/watch?v=ZjejoT1gFOc", "channel": "National Geographic", "about": "A short look at famous cave paintings in France, how they were made, and why people may have made them.", "minutes": 3, "cite": "\"Cave Art 101 | National Geographic.\" National Geographic. 2018."}
+  ],
+  "sources": [
+    {"title": "Cave painting Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Cave_painting", "level": "On level", "about": "Covers the oldest cave paintings around the world, how artists made paint, hand stencils, and ideas about why people painted.", "cite": "\"Cave painting Facts for Kids.\" Kiddle."},
+    {"title": "Lascaux Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Lascaux", "level": "On level", "about": "Tells about the famous painted cave in France, its discovery in 1940, and why it was closed to visitors.", "cite": "\"Lascaux Facts for Kids.\" Kiddle."},
+    {"title": "Pictogram Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Pictogram", "level": "On level", "about": "Explains how pictures that stand for words grew from early cave drawings into writing and modern signs.", "cite": "\"Pictogram Facts for Kids.\" Kiddle."},
+    {"title": "Prehistory 101: Cave Art", "site": "National Geographic Education", "url": "https://education.nationalgeographic.org/resource/history-101-cave-art/", "level": "Challenging", "about": "A video page about the age of cave art, what it shows, and theories about its meaning.", "cite": "\"Prehistory 101: Cave Art.\" National Geographic Education."},
+    {"title": "Earliest discovered cave painting", "site": "Smithsonian Human Origins Program", "url": "https://humanorigins.si.edu/research/whats-hot-human-origins/earliest-discovered-cave-painting", "level": "Challenging", "about": "Describes a 45,000-year-old painting of a pig found in Indonesia and what cave art tells us about early people.", "cite": "\"Earliest discovered cave painting.\" Smithsonian Institution Human Origins Program. 2021."}
+  ],
+  "britannica": {"title": "rock art", "kidsUrl": "https://kids.britannica.com/kids/article/rock-art/602220", "id": "602220", "pathSlug": "rock-art"}
+}

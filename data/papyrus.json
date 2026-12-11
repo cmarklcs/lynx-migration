@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "papyrus",
+  "name": "Papyrus",
+  "reason": "Writing & paper",
+  "years": "About 3000 BCE",
+  "startYear": -3000,
+  "place": "Ancient Egypt, along the Nile River",
+  "intro": "Papyrus was a paper-like writing material that the ancient Egyptians made from a tall reed that grew along the Nile River. It was much lighter than clay or stone, so writing could be stored and carried easily. Papyrus was used for thousands of years, and the word \"paper\" comes from its name.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. The ancient Egyptians developed it"},
+    {"label": "When", "value": "About 3000 BCE"},
+    {"label": "Where", "value": "Egypt, in the marshes along the Nile River"},
+    {"label": "Used", "value": "About 3000 BCE into the Middle Ages"},
+    {"label": "Led to", "value": "Scrolls, books with pages, and the word \"paper\""}
+  ],
+  "timeline": [
+    {"year": "About 3000 BCE", "text": "Egyptians begin making papyrus sheets from the papyrus plant."},
+    {"year": "Over 4,500 years ago", "text": "An inspector named Merer keeps a logbook on papyrus while his team ships stone for the Great Pyramid. It is the oldest written papyrus ever found."},
+    {"year": "Ancient Greek and Roman times", "text": "Papyrus is shipped from Egypt across the Mediterranean. Papyrus scrolls become the standard way to write in Greece and Rome."},
+    {"year": "About 105 CE", "text": "In China, a court official named Cai Lun reports that he has created paper."},
+    {"year": "Middle Ages", "text": "Books made of parchment, a material made from animal skin, become the standard, and papyrus slowly goes out of use."},
+    {"year": "2013", "text": "Archaeologists find Merer's papyri at Wadi el-Jarf, an ancient port on the Red Sea."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented papyrus. The ancient Egyptians developed it around 3000 BCE. They made it from a tall reed called papyrus that grew in wet, marshy areas along the Nile River. Egyptians also used the plant to make boats, mats, rope, sandals, and baskets.",
+      "The oldest written papyrus ever found is more than 4,500 years old. It is a logbook kept by an inspector named Merer, who led a team of sailors. His notes tell how his team shipped limestone blocks by boat to build the Great Pyramid of Giza. Archaeologists found his papyri in 2013 in a cave at Wadi el-Jarf, an old port on the Red Sea."
+    ], "from": [0, 3, 4]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Before papyrus, people often wrote on clay tablets or carved words into stone. Clay and stone were heavy and hard to move. Egyptians needed a smooth, light surface to write on with ink. Papyrus held ink without blurring.",
+      "Writing helped the Egyptians keep accurate records and run their large kingdom. Papyrus was used to record history, laws, stories, and religious writings. It was also used for important documents, such as lists, records, and accounts."
+    ], "from": [0, 2, 4]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "Papyrus gives people a light, flexible surface to write on. To make it, workers cut the stems of the papyrus plant and peeled off the green outer layer. They sliced the soft white inside into thin strips. They laid one layer of strips down and placed a second layer across it.",
+      "Next, the layers were pressed and pounded. The plant's own sap helped glue the strips together. The sheet was dried in the sun and polished smooth with a piece of ivory or a shell. Single sheets could be used for short notes, but most were glued together into long scrolls of 10 to 20 sheets."
+    ], "from": [0, 4]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Papyrus was used longer than any other writing material in history. The Egyptians used it for thousands of years. They kept the way they made it a secret so they could sell it to other lands, such as ancient Greece. Large amounts of papyrus were shipped from Egypt to Europe.",
+      "The ancient Greeks and Romans wrote on papyrus scrolls too. Over time, people began using parchment, which is made from animal skin. At first parchment was expensive. By the Middle Ages, books made of parchment were the standard, and papyrus slowly went out of use."
+    ], "from": [1, 2, 4]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before papyrus, people in places like Mesopotamia wrote on clay tablets. Clay tablets were heavy and bulky. Words carved into stone walls could not be carried anywhere at all.",
+      "Papyrus was much lighter than clay or stone. Many sheets could be glued into one long scroll, which could be rolled up and carried. This made documents easier to store and to send to other places. As a result, ideas and knowledge could spread farther and faster."
+    ], "from": [0, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Papyrus helped people overcome distance. Because it was light, letters and records could travel by boat to other cities and countries. Merer's logbook kept track of stone that his team shipped by boat from quarries across the Nile to the Great Pyramid.",
+      "Papyrus also helped people overcome the limits of memory and time. Laws, stories, and records could be written down and kept for later. Some papyri have lasted more than 4,500 years, so we can still read them today."
+    ], "from": [0, 3, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Papyrus scrolls held history, laws, stories, and religious writings for thousands of years. They were so important that the English word \"paper\" comes from the word \"papyrus.\" Later, people began making books with pages, called codices. In the Middle Ages, codices made of parchment became the standard kind of book.",
+      "Papyrus came long before true paper. Around 105 CE, a Chinese court official named Cai Lun announced that he had created paper. Over hundreds of years, papermaking spread from China to the Middle East and then to Europe. Today, most paper is made from wood pulp, but papyrus plants still grow in some places."
+    ], "from": [0, 1, 2, 4]}
+  ],
+  "vocab": [
+    {"word": "papyrus", "meaning": "A tall reed plant, and the paper-like writing material made from it."},
+    {"word": "pith", "meaning": "The soft, spongy inside of a plant stem."},
+    {"word": "scroll", "meaning": "A long roll of writing material with writing on it."},
+    {"word": "parchment", "meaning": "A writing material made from animal skin."},
+    {"word": "codex", "meaning": "An early book made of pages bound together on one side (more than one are called codices)."},
+    {"word": "marsh", "meaning": "Low, wet land where tall grasses and reeds grow."},
+    {"word": "BCE / CE", "meaning": "BCE means \"Before the Common Era,\" the years before year 1. CE means \"Common Era,\" year 1 and after."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "papyrus-1.jpg", "alt": "An old tan sheet of papyrus with rows of black and red ink writing and drawings of triangles.", "caption": "Part of the Rhind Mathematical Papyrus, an ancient Egyptian scroll full of math problems.", "credit": "Unknown ancient Egyptian scribe; British Museum", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Rhind_Mathematical_Papyrus.jpg"},
+    {"file": "papyrus-2.jpg", "alt": "Ancient Egyptian painting of one man carrying a bundle of papyrus stalks on his back while another man sits and splits a stalk.", "caption": "A copy of an Egyptian tomb painting showing workers carrying and splitting papyrus stalks.", "credit": "Hugh R. Hopgood, The Metropolitan Museum of Art", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Men_Splitting_Papyrus,_Tomb_of_Puyemre_MET_30.4.10_EGDP012992.jpg"},
+    {"file": "papyrus-map.jpg", "map": true, "alt": "Map of ancient Egypt showing the Nile River flowing north into a green delta at the Mediterranean Sea, with the Red Sea to the east.", "caption": "Papyrus grew in the marshes along the Nile River and its delta. Merer's papyri were found near the Red Sea coast.", "credit": "Jeff Dahl", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_map-en.svg"}
+  ],
+  "videos": [
+    {"title": "What is papyrus, and how is it made?", "url": "https://www.youtube.com/watch?v=swWCI7Qn5oU", "channel": "The Fitzwilliam Museum", "about": "A museum expert shows what papyrus is and how it is made from the papyrus plant.", "minutes": 3, "cite": "\"What is papyrus, and how is it made?\" The Fitzwilliam Museum. 2023."},
+    {"title": "How Egyptians Made Papyrus", "url": "https://www.youtube.com/watch?v=uq8-ZvGW76k", "channel": "Adventure Family Journal", "about": "Kids explain, step by step, how the ancient Egyptians turned a plant into a writing surface.", "minutes": 4, "cite": "\"How Egyptians Made Papyrus.\" Adventure Family Journal. 2023."}
+  ],
+  "sources": [
+    {"title": "Papyrus Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Papyrus", "level": "On level", "about": "Explains what papyrus is, how it was made, and why it was so useful.", "cite": "\"Papyrus Facts for Kids.\" Kiddle."},
+    {"title": "Paper Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Paper", "level": "On level", "about": "Tells how the word \"paper\" comes from papyrus and how paper was later invented in China and spread around the world.", "cite": "\"Paper Facts for Kids.\" Kiddle."},
+    {"title": "Ancient Egyptian History for Kids: Inventions and Technology", "site": "Ducksters", "url": "https://www.ducksters.com/history/ancient_egypt/inventions_and_technology.php", "level": "On level", "about": "Describes Egyptian inventions, including writing and papyrus, and how Egypt sold papyrus to other lands.", "cite": "\"Ancient Egyptian History for Kids: Inventions and Technology.\" Ducksters."},
+    {"title": "Egypt's Oldest Papyri Detail Great Pyramid Construction", "site": "History.com", "url": "https://www.history.com/articles/egypts-oldest-papyri-detail-great-pyramid-construction", "level": "Challenging", "about": "Reports on the oldest papyri ever found in Egypt, including the logbook of an inspector named Merer.", "cite": "\"Egypt's Oldest Papyri Detail Great Pyramid Construction.\" History.com."},
+    {"title": "Papyrus: A Brief History", "site": "Dartmouth Ancient Books Lab", "url": "https://sites.dartmouth.edu/ancientbooks/2016/05/23/67/", "level": "Challenging", "about": "Explains how papyrus was made, how scrolls were put together, and how parchment later replaced it.", "cite": "\"Papyrus: A Brief History.\" Dartmouth Ancient Books Lab. 2016."}
+  ],
+  "britannica": {"title": "papyrus", "kidsUrl": "https://kids.britannica.com/students/article/papyrus/276275", "id": "276275", "pathSlug": "papyrus"}
+}

@@ -1,0 +1,80 @@
+{
+  "unit": "communication",
+  "slug": "cuneiform",
+  "name": "Cuneiform",
+  "reason": "Writing & paper",
+  "years": "About 3300 BCE",
+  "startYear": -3300,
+  "place": "Sumer, Mesopotamia (now Iraq)",
+  "intro": "Cuneiform is the oldest known writing system in the world. The Sumerians of Mesopotamia created it more than 5,000 years ago by pressing wedge-shaped marks into soft clay. It was used for more than 3,000 years to keep records, write laws, and tell stories.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. The Sumerians developed it"},
+    {"label": "When", "value": "About 3400–3300 BCE"},
+    {"label": "Where", "value": "Sumer, in southern Mesopotamia (now Iraq)"},
+    {"label": "Used", "value": "About 3300 BCE to about 75 CE"},
+    {"label": "Led to", "value": "The first schools, the first written stories, and writing for many other languages"}
+  ],
+  "timeline": [
+    {"year": "About 9000 BCE", "text": "People in the region begin using small clay tokens to keep track of goods and animals."},
+    {"year": "About 3300 BCE", "text": "Sumerians in cities like Uruk begin writing with picture symbols on clay tablets."},
+    {"year": "About 2600 BCE", "text": "Cuneiform signs begin to stand for sounds and syllables, and other peoples start using it for their own languages."},
+    {"year": "About 75 CE", "text": "The last known cuneiform tablet, about the stars and planets, is written."},
+    {"year": "1800s", "text": "Archaeologists find the library of King Ashurbanipal, with about 30,000 clay tablets. By 1857, scholars can read cuneiform again."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented cuneiform. The Sumerians developed it together over many years. They lived in Mesopotamia, near the Tigris and Euphrates rivers, in what is now Iraq. The oldest known writings in the world come from Sumerian cities like Uruk and Jemdet Nasr.",
+      "The first clear writing appeared around 3400 to 3300 BCE. Long before that, people used small clay tokens to keep track of goods. Some experts think these tokens helped lead to writing. Later, people improved cuneiform so it could show sounds. A priestess named Enheduanna, who wrote hymns in the city of Ur, is recognized as the first known writer."
+    ], "from": [0, 1, 2, 4]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "As Sumerian towns grew into cities, life became more complicated. People needed a way to keep track of business deals, who owned what, and government records. Trade between cities needed written proof. Rulers also wanted to keep their own records.",
+      "The first writing was mostly used for counting farm goods and making agreements. For example, early tablets kept track of how much beer or grain changed hands. Later, people used writing for religion, laws, and stories too."
+    ], "from": [0, 2, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "Cuneiform turns words into marks that can be saved and read later. A scribe pressed the tip of a reed stylus into a soft, wet clay tablet. Each press made a small wedge-shaped mark. The name \"cuneiform\" comes from the Latin word for \"wedge.\" When the clay dried in the sun or was baked, the writing became a permanent record.",
+      "At first, the signs were simple pictures, like a drawing of a head meaning \"head.\" Over time, the pictures turned into groups of wedges. Some signs stood for whole words, and others stood for sounds or syllables. There were hundreds of signs to learn, so scribes in training copied texts again and again."
+    ], "from": [0, 1, 2]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Cuneiform was used for more than 3,000 years. Over time, Babylonians, Assyrians, Hittites, Persians, and other peoples used it to write their own languages. That makes cuneiform a way of writing, not one single language.",
+      "Slowly, alphabets took cuneiform's place, starting with the Phoenician alphabet. Alphabets were easier because they needed far fewer symbols. The last known cuneiform tablet was written around 75 CE. Then the script was forgotten until scholars learned to read it again in the 1800s."
+    ], "from": [0, 1, 2]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before writing, people had to remember everything and pass it on by speaking. Clay tokens could show how many goods someone had, but they could not say much more. Early picture symbols could help people remember, but their exact meaning was often unclear.",
+      "Cuneiform could record the exact words a person said. It saved information with much more detail than speech or tokens. An old Mesopotamian poem even tells of a messenger who could not repeat a long message. So the king wrote the words on clay instead."
+    ], "from": [3]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Cuneiform helped people overcome distance. A message pressed into clay could be carried to another city without changing a single word. Traders could keep written proof of their deals, even with people far away.",
+      "It also helped overcome time and language. Clay tablets lasted for thousands of years, so we can still read Sumerian stories today. Because many cultures used cuneiform, it helped people from different groups understand each other. Still, it was hard to learn, so mostly trained scribes could read and write it."
+    ], "from": [0, 2, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Cuneiform led to some of the first schools in history. These schools were often connected to city temples, and students copied texts again and again to practice. Cuneiform also led to the first written stories. The most famous is the Epic of Gilgamesh, a long poem about a king searching for a way to live forever.",
+      "People in other lands borrowed cuneiform for their own languages, such as Akkadian, Hittite, and Old Persian. The people of Ugarit even used cuneiform-style marks to write an alphabet. Most of all, cuneiform showed that spoken words could be saved on clay and read later. Alphabets, which need far fewer symbols, later carried that big idea forward."
+    ], "from": [0, 1, 2, 4]}
+  ],
+  "vocab": [
+    {"word": "cuneiform", "meaning": "Writing made of wedge-shaped marks pressed into clay."},
+    {"word": "Mesopotamia", "meaning": "The land between the Tigris and Euphrates rivers, mostly in what is now Iraq."},
+    {"word": "stylus", "meaning": "A pointed tool used for writing. Sumerian scribes used one made from a reed."},
+    {"word": "scribe", "meaning": "A person trained to read and write, often for a ruler or temple."},
+    {"word": "tablet", "meaning": "A flat piece of clay used for writing."},
+    {"word": "syllable", "meaning": "A part of a word with one vowel sound, like \"ta\" in \"table.\""},
+    {"word": "BCE / CE", "meaning": "BCE means \"Before the Common Era,\" the years before year 1. CE means \"Common Era,\" year 1 and after."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "cuneiform-1.jpg", "alt": "A brown clay tablet covered with tiny rows of wedge-shaped marks, shown in a museum case.", "caption": "This clay tablet holds part of the Epic of Gilgamesh, one of the oldest stories ever written down.", "credit": "Unknown photographer, via Wikimedia Commons", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg"},
+    {"file": "cuneiform-2.jpg", "alt": "A small, rounded clay tablet with circle marks and a few wedge-shaped signs pressed into it.", "caption": "An early Sumerian tablet that records how barley and another grain were shared out.", "credit": "The Metropolitan Museum of Art", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_administrative_account_concerning_the_distribution_of_barley_and_emmer_MET_DP297601.jpg"},
+    {"file": "cuneiform-map.jpg", "map": true, "alt": "Map of the cities of Sumer, marked with red dots, between two blue rivers, including Uruk, Ur, Nippur, and Babylon.", "caption": "The cities of Sumer grew between the Tigris and Euphrates rivers (the blue lines). Find Uruk, where some of the oldest writing was found.", "credit": "Crates; derivative work by Phirosiberia", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:Cities_of_Sumer_(en).svg"}
+  ],
+  "videos": [
+    {"title": "What is Cuneiform? Sumerians & Mesopotamia | History Made Easy", "url": "https://www.youtube.com/watch?v=a2Pl7KFztBI", "channel": "Bedtime History", "about": "A kid-friendly explanation of how the Sumerians invented cuneiform and what they wrote with it.", "minutes": 5, "cite": "\"What is Cuneiform? Sumerians & Mesopotamia | History Made Easy.\" Bedtime History. 2025."}
+  ],
+  "sources": [
+    {"title": "Ancient Mesopotamia: Writing", "site": "Ducksters", "url": "https://www.ducksters.com/history/mesopotamia/sumerian_writing.php", "level": "On level", "about": "Explains why the Sumerians invented writing, how cuneiform was made, and what they wrote.", "cite": "\"Ancient Mesopotamia: Writing.\" Ducksters."},
+    {"title": "Cuneiform Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Cuneiform", "level": "Challenging", "about": "Gives details about the history of cuneiform, the peoples who used it, and how it was decoded.", "cite": "\"Cuneiform Facts for Kids.\" Kiddle."},
+    {"title": "Sumerian Writing and Cuneiform", "site": "History for Kids", "url": "https://www.historyforkids.net/sumerian-writing-and-cuneiform.html", "level": "On level", "about": "Tells how cuneiform grew from pictures for trade into a writing system for stories like the Epic of Gilgamesh.", "cite": "\"Sumerian Writing and Cuneiform.\" History for Kids."},
+    {"title": "History of writing Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/History_of_writing", "level": "Challenging", "about": "Explains how writing grew out of clay tokens in Sumer and how it compares with earlier ways of remembering.", "cite": "\"History of writing Facts for Kids.\" Kiddle."},
+    {"title": "Sumer Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Sumer", "level": "On level", "about": "Describes the Sumerians, where they lived, and their inventions, including writing and the first schools.", "cite": "\"Sumer Facts for Kids.\" Kiddle."}
+  ],
+  "britannica": {"title": "cuneiform", "kidsUrl": "https://kids.britannica.com/students/article/cuneiform/273879", "id": "273879", "pathSlug": "cuneiform"}
+}

@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "hieroglyphics",
+  "name": "Hieroglyphics",
+  "reason": "Pictures & symbols",
+  "years": "About 3200 BCE",
+  "startYear": -3200,
+  "place": "Ancient Egypt",
+  "intro": "Hieroglyphics was the picture writing of ancient Egypt. Some of its symbols stood for whole words, and others stood for sounds. Egyptians used it for more than 3,000 years, and then no one could read it for over 1,400 years until the Rosetta Stone helped unlock its secrets.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. The ancient Egyptians developed it"},
+    {"label": "When", "value": "About 3300–3200 BCE"},
+    {"label": "Where", "value": "Egypt, along the Nile River"},
+    {"label": "Used", "value": "About 3200 BCE to 394 CE"},
+    {"label": "Led to", "value": "Faster Egyptian scripts and, over time, the alphabet we use today"}
+  ],
+  "timeline": [
+    {"year": "About 3200 BCE", "text": "Egyptians begin writing with hieroglyphs."},
+    {"year": "About 2800 BCE", "text": "The oldest known full sentence in hieroglyphs is written on a seal."},
+    {"year": "196 BCE", "text": "The same message is carved on the Rosetta Stone in hieroglyphs, demotic, and ancient Greek."},
+    {"year": "394 CE", "text": "The last known hieroglyphic inscription is carved. Soon, no one can read hieroglyphs."},
+    {"year": "1799", "text": "French soldiers find the Rosetta Stone near the town of Rosetta (Rashid), Egypt."},
+    {"year": "1822", "text": "Jean-François Champollion figures out how to read hieroglyphs."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented hieroglyphics. The ancient Egyptians developed it over time, beginning around 3300 to 3200 BCE. Some of the earliest examples are small labels found in the city of Abydos. The oldest known full sentence was written on a seal around 2800 BCE.",
+      "The people who wrote hieroglyphs were called scribes. Children began training as scribes at about six or seven years old, and it took years of practice. Usually only children from wealthy families could become scribes. Scribes were highly respected, did not have to pay taxes, and did not have to serve in the army."
+    ], "from": [0, 1]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Egypt was a large kingdom, and its rulers needed a way to keep track of things. Writing let the Egyptians keep accurate records and control their large empire. Hieroglyphs were carved on temple walls and monuments for everyone to see. The Egyptians called their writing the \"language of the gods.\"",
+      "Scribes wanted their writing to be beautiful, like art. Egyptians wrote on tablets, walls, and sheets of papyrus. Papyrus sheets were used for important documents and religious writings."
+    ], "from": [0, 1, 2]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "Hieroglyphics turns spoken words into pictures that can be read later. Some symbols stand for a whole word, like a picture of a woman meaning \"woman.\" Other symbols stand for sounds, like the letters in our alphabet. Special symbols, called determinatives, were not read aloud but helped show what a word meant.",
+      "There were about 800 hieroglyphs in early times and more than 5,000 later on. Hieroglyphs could be written from left to right, right to left, or top to bottom. Readers could tell which way to read by looking at the way the people and animals faced. Egyptians usually did not write vowels, and they used no punctuation."
+    ], "from": [0, 1]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "The Egyptians used hieroglyphics for more than 3,000 years. The last known hieroglyphic inscription was carved in 394 CE. As Christianity spread in Egypt, the old temples closed and fewer people learned the old writing. By the 400s CE, no one could read hieroglyphs anymore.",
+      "Hieroglyphs became a lost language for over 1,400 years. Then in 1799, French soldiers found the Rosetta Stone. It had the same message written in hieroglyphs, demotic, and ancient Greek. Because scholars could still read Greek, the stone gave them a key. On September 14, 1822, Jean-François Champollion read the name of King Ramses in hieroglyphs and finally cracked the code."
+    ], "from": [1, 3, 4]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before writing, people had to remember important information and pass it on by speaking. Memories can fade, and spoken words disappear. Hieroglyphs let the Egyptians save information exactly. A record or a king's message could be read again many years later.",
+      "Hieroglyphs were also more powerful than simple pictures. A picture of an eye can show only an eye. Because many hieroglyphs stood for sounds, scribes could write any word, even people's names. Champollion discovered that one sign could be a picture, an idea, and a sound all at once."
+    ], "from": [0, 2, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Hieroglyphics helped people overcome the barrier of time. Words carved on temples and monuments have lasted for thousands of years. Because of them, we know the names of Egyptian kings and what people believed. Writing also helped rulers manage a huge kingdom without trusting everything to memory.",
+      "Writing could even help cross the barrier of language. The Rosetta Stone put one message into three scripts, including Greek. Centuries later, that Greek is what let scholars figure out the hieroglyphs. However, hieroglyphics did not solve every problem. Most ancient Egyptians could not read or write, so only scribes and other educated people could use it."
+    ], "from": [0, 2, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Hieroglyphs took a long time to draw, so the Egyptians created faster, simpler scripts. Hieratic was a shortened form that was easier to write on papyrus. Later, demotic was used for everyday writing. Hieroglyphs were still used for carvings on temples and monuments.",
+      "Hieroglyphs also helped lead to the alphabet. They inspired the Phoenician alphabet, which led to the Greek alphabet. Greek letters later led to the Latin alphabet, which is the one used to write English today. So some of the letters you write may have very old Egyptian roots."
+    ], "from": [0, 1]}
+  ],
+  "vocab": [
+    {"word": "hieroglyph", "meaning": "One picture symbol in the ancient Egyptian writing system."},
+    {"word": "scribe", "meaning": "A person whose job was to read and write, often for a king or temple."},
+    {"word": "papyrus", "meaning": "A kind of paper made from a reed plant that grew along the Nile River."},
+    {"word": "decipher", "meaning": "To figure out the meaning of a code or a writing system."},
+    {"word": "inscription", "meaning": "Words carved or written on something, such as stone."},
+    {"word": "BCE / CE", "meaning": "BCE means \"Before the Common Era,\" the years before year 1. CE means \"Common Era,\" year 1 and after."},
+    {"word": "alphabet", "meaning": "A set of letters, each standing for a sound, used to write a language."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "hieroglyphics-1.jpg", "alt": "A carved stone block with columns of hieroglyphs, including a bee, a bird, a looped cross, wavy water lines, and circles.", "caption": "These hieroglyphs carved in stone include the names of Egyptian royalty. Can you find the bee and the bird?", "credit": "The Metropolitan Museum of Art", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Relief_with_royal_names_MET_1991.237.27_01.jpg"},
+    {"file": "hieroglyphics-2.jpg", "alt": "A large dark stone slab covered with three sections of carved writing, standing in a museum case.", "caption": "The Rosetta Stone has the same message in hieroglyphs (top), demotic (middle), and ancient Greek (bottom).", "credit": "Hans Hillewaert", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"},
+    {"file": "hieroglyphics-map.jpg", "map": true, "alt": "Map of ancient Egypt showing the Nile River flowing north to the Mediterranean Sea, with cities such as Memphis, Thebes, Abydos, and Rosetta.", "caption": "Ancient Egypt grew along the Nile River. Find Abydos, where early hieroglyphs were found, and Rosetta, where the Rosetta Stone was found.", "credit": "Jeff Dahl", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_map-en.svg"}
+  ],
+  "videos": [
+    {"title": "Egyptian Hieroglyphs and the Rosetta Stone: the Discovery of the Rosetta Stone for Kids - FreeSchool", "url": "https://www.youtube.com/watch?v=qmd6Izx2ZkA", "channel": "Free School", "about": "A kid-friendly look at how hieroglyphs work and how the Rosetta Stone helped people read them again.", "minutes": 7, "cite": "\"Egyptian Hieroglyphs and the Rosetta Stone: the Discovery of the Rosetta Stone for Kids - FreeSchool.\" Free School. 2024."},
+    {"title": "Why was the Rosetta Stone so important? - Franziska Naether", "url": "https://www.youtube.com/watch?v=Z8dZSySRX_g", "channel": "TED-Ed", "about": "An animated lesson about the Rosetta Stone and the race to decode hieroglyphs.", "minutes": 5, "cite": "\"Why was the Rosetta Stone so important? - Franziska Naether.\" TED-Ed. 2024."}
+  ],
+  "sources": [
+    {"title": "Ancient Egyptian History for Kids: Hieroglyphics", "site": "Ducksters", "url": "https://www.ducksters.com/history/ancient_egyptian_hieroglyphics.php", "level": "On level", "about": "Explains how hieroglyphs work, who the scribes were, and how papyrus was made.", "cite": "\"Ancient Egyptian History for Kids: Hieroglyphics.\" Ducksters."},
+    {"title": "Egyptian hieroglyphs Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Egyptian_hieroglyphs", "level": "On level", "about": "Covers when hieroglyphs began and ended, how many signs there were, and how they led to the alphabet.", "cite": "\"Egyptian hieroglyphs Facts for Kids.\" Kiddle."},
+    {"title": "Ancient Egyptian History for Kids: Inventions and Technology", "site": "Ducksters", "url": "https://www.ducksters.com/history/ancient_egypt/inventions_and_technology.php", "level": "On level", "about": "Describes Egyptian inventions, including writing and papyrus, and why they mattered.", "cite": "\"Ancient Egyptian History for Kids: Inventions and Technology.\" Ducksters."},
+    {"title": "Rosetta Stone Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Rosetta_Stone", "level": "On level", "about": "Tells what the Rosetta Stone says, how it was found in 1799, and how it helped scholars read hieroglyphs.", "cite": "\"Rosetta Stone Facts for Kids.\" Kiddle."},
+    {"title": "Hieroglyphics were a mystery until this man solved the riddle of the Rosetta Stone", "site": "National Geographic", "url": "https://www.nationalgeographic.com/history/history-magazine/article/hieroglyphics-were-a-mystery-until-he-solved-the-rosetta-stone", "level": "Challenging", "about": "Tells the story of Jean-François Champollion and how he cracked the code of hieroglyphs in 1822.", "cite": "\"Hieroglyphics were a mystery until this man solved the riddle of the Rosetta Stone.\" National Geographic."}
+  ],
+  "britannica": {"title": "hieroglyphics", "kidsUrl": "https://kids.britannica.com/kids/article/hieroglyphics/353247", "id": "353247", "pathSlug": "hieroglyphics"}
+}

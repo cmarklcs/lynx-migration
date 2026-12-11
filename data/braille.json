@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "braille",
+  "name": "Braille",
+  "reason": "Accessibility",
+  "years": "1824",
+  "startYear": 1824,
+  "place": "Paris, France",
+  "intro": "Braille is a code of raised dots that blind or low-vision people read with their fingertips. A French teenager named Louis Braille created it in 1824, when he was only 15 years old. Today people use braille to read and write in many languages all over the world.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "Louis Braille"},
+    {"label": "When", "value": "1824 (first published in 1829)"},
+    {"label": "Where", "value": "Paris, France"},
+    {"label": "Used", "value": "1824 to today"},
+    {"label": "Led to", "value": "Braille typewriters, braille printers, and electronic braille displays"}
+  ],
+  "timeline": [
+    {"year": "1809", "text": "Louis Braille is born on January 4 in Coupvray, a small town near Paris, France."},
+    {"year": "1821", "text": "Army captain Charles Barbier shows his \"night writing\" dot code at Louis's school for blind students."},
+    {"year": "1824", "text": "Louis, age 15, finishes his six-dot code and shares it with friends."},
+    {"year": "1829", "text": "Louis Braille publishes his system for the first time."},
+    {"year": "1854", "text": "Two years after Louis dies, his school in France officially adopts braille."},
+    {"year": "1932", "text": "English-speaking countries agree on one braille code for English."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "Louis Braille invented braille. He was born on January 4, 1809, in Coupvray, a small town near Paris, France. When he was three years old, he hurt his eye with a sharp tool in his father's leather workshop. An infection spread to both eyes, and by age five he was completely blind.",
+      "In 1819, Louis went to the Royal Institute for Blind Youth in Paris. There, he worked on a new way to read and write in his free time. In 1824, at age 15, he had mostly finished his code. He published it in 1829 and later became a teacher at the same school."
+    ], "from": [1, 2]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "At Louis's school, the books had large raised letters that students felt with their fingers. The letters were hard to tell apart, so reading was very slow. The books were also big, heavy, and hard to make. Students could read them, but they could not easily write that way.",
+      "In 1821, an army captain named Charles Barbier visited the school. He had made a code of raised dots and dashes called \"night writing.\" Soldiers could use it to send messages in the dark without making a sound. Louis liked the idea of dots, but Barbier's code was too big and complicated, so he made a simpler one."
+    ], "from": [0, 1, 2]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "Braille lets people read by touch. Each symbol fits in a small space called a cell. A cell has room for six dots in two columns of three, like the six on a domino. Different patterns of raised dots stand for letters, numbers, and punctuation marks.",
+      "There are 64 possible patterns, and some patterns stand for whole words or groups of letters. Readers move their fingers across the dots from left to right. Braille is a code, not a language. It can be used to write English, Spanish, Arabic, Chinese, and many other languages."
+    ], "from": [0, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Braille has been used for about 200 years, and people still use it today. At first, some teachers did not want to use it. Louis's own school made it the official way of reading in 1854, two years after he died. After that, it spread to schools for the blind around the world.",
+      "In the United States, people argued for many years about which dot code was best. This argument was called the \"War of the Dots.\" Braille won in the end. In 1932, English-speaking countries agreed on one braille code for English."
+    ], "from": [1, 4]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before braille, blind students read huge books with raised print letters. Each book took a long time to make, so there were very few of them. Students also had no easy way to write their own notes or letters. Braille changed that.",
+      "With braille, a whole letter fits under one fingertip, so reading is much faster. Students could also write braille themselves with a simple tool called a slate and stylus. Louis even made braille symbols for math and music. For the first time, blind students could read, write, and share ideas on their own."
+    ], "from": [0, 1, 2]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Braille helped blind and low-vision people get past the barrier of reading printed words. Before braille, many blind people could not go to school or read books on their own. With braille, they could learn, take notes, and write letters to friends and family. Today, blind adults who read braille are much more likely to have jobs than those who do not.",
+      "Braille also helped people cross language barriers. Because it is a code, people adapted it for many languages around the world. Today you can find braille on signs in public places, so blind people can find their way more easily."
+    ], "from": [0, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Braille led to many new machines. In 1892, Frank Hall invented the Hall Braille Writer, the first successful braille typewriter. Later, the Perkins Brailler became a popular braille typewriter for students. Machines were also invented to print many braille books quickly.",
+      "Today, computers connect to braille printers called embossers. Electronic braille displays have small pins that pop up and down to show braille from a computer or phone. These tools help blind people read and write with modern technology."
+    ], "from": [0, 3, 4]}
+  ],
+  "vocab": [
+    {"word": "blind", "meaning": "Not able to see, or able to see very little."},
+    {"word": "low vision", "meaning": "When a person can see a little, but not enough to read regular print easily."},
+    {"word": "code", "meaning": "A set of symbols that stand for letters, numbers, or words."},
+    {"word": "cell", "meaning": "In braille, the small space where up to six dots can be raised to make one symbol."},
+    {"word": "raised", "meaning": "Lifted up from a flat surface so it can be felt."},
+    {"word": "slate and stylus", "meaning": "A simple tool for writing braille by pressing dots into paper by hand."},
+    {"word": "embosser", "meaning": "A printer that presses raised braille dots into paper."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "braille-1.jpg", "alt": "A fingertip touching rows of small raised dots on a white page of braille.", "caption": "A reader moves a fingertip across raised braille dots on a page.", "credit": "Lrcg2012", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Braille_closeup.jpg"},
+    {"file": "braille-2.jpg", "alt": "Old black-and-white photo of a library room with shelves of large books and people working at desks.", "caption": "In the early 1900s, the Library of Congress had a reading room with books in braille, and several of its workers were blind.", "credit": "National Photo Company Collection, Library of Congress", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Reading_room_for_the_blind_in_the_Library_of_Congress,_where_books_and_magazines_in_braille_or_moon_type_are_always_on_hand._Several_employees_of_this_division_are_blind_LCCN91726122.jpg"},
+    {"file": "braille-3.jpg", "alt": "Old oval portrait of Louis Braille as a grown man in a dark coat.", "caption": "Louis Braille created his dot code when he was 15 years old.", "credit": "Unknown author", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Louis_Braille.jpg"}
+  ],
+  "videos": [
+    {"title": "\"Great Inventors: Louis Braille\" by Adventure Academy", "url": "https://www.youtube.com/watch?v=qFOE3_psyIk", "channel": "Adventure Academy", "about": "A short animated video about Louis Braille's life and how his raised-dot code works.", "minutes": 4, "cite": "\"Great Inventors: Louis Braille.\" Adventure Academy. 2020."},
+    {"title": "Who Was Louis Braille? | World Braille Day | 4 January | All About Louis Braille for Kids | Twinkl", "url": "https://www.youtube.com/watch?v=fxZ0J_20eH4", "channel": "Twinkl Teaching Resources - United States", "about": "A kid-friendly video about Louis Braille and why World Braille Day is celebrated on his birthday.", "minutes": 4, "cite": "\"Who Was Louis Braille?\" Twinkl Teaching Resources. 2024."}
+  ],
+  "sources": [
+    {"title": "Braille Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Braille", "level": "On level", "about": "Explains how the six-dot braille cell works, its history, and tools like the slate and stylus and braille displays.", "cite": "\"Braille Facts for Kids.\" Kiddle."},
+    {"title": "Louis Braille Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Louis_Braille", "level": "On level", "about": "Tells Louis Braille's life story and how his code spread around the world.", "cite": "\"Louis Braille Facts for Kids.\" Kiddle."},
+    {"title": "Louis Braille: The Father of Literacy for the Blind", "site": "National Federation of the Blind", "url": "https://nfb.org/louis-braille-father-literacy-blind", "level": "Challenging", "about": "A biography of Louis Braille, from his childhood accident to his work as a teacher.", "cite": "\"Louis Braille: The Father of Literacy for the Blind.\" National Federation of the Blind."},
+    {"title": "What Is Braille?", "site": "American Foundation for the Blind", "url": "https://www.afb.org/blindness-and-low-vision/braille/what-braille", "level": "Challenging", "about": "Explains the braille cell, how braille is read and written, and the tools used to make it.", "cite": "\"What Is Braille?\" American Foundation for the Blind."},
+    {"title": "Blindness History Basics: The War of the Dots", "site": "American Printing House for the Blind", "url": "https://www.aph.org/blog/blindness-history-basics-the-war-on-the-dots/", "level": "Challenging", "about": "Tells how Americans argued over which dot code to use until braille became the standard, and about early braille machines.", "cite": "\"Blindness History Basics: The War of the Dots.\" American Printing House for the Blind."}
+  ],
+  "britannica": {"title": "Braille", "kidsUrl": "https://kids.britannica.com/kids/article/Braille/352878", "id": "352878", "pathSlug": "Braille"}
+}

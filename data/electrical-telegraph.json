@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "electrical-telegraph",
+  "name": "The Electrical Telegraph and Morse Code",
+  "reason": "Long-distance messages",
+  "years": "1838–2006",
+  "startYear": 1838,
+  "place": "Morristown, New Jersey, and Washington, D.C.",
+  "intro": "The electrical telegraph sent messages along wires using electricity. Samuel Morse and Alfred Vail built a telegraph and a code of dots and dashes, called Morse code, to go with it. For the first time, news could cross a whole country in hours instead of weeks.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "Samuel F. B. Morse and Alfred Vail (other inventors built telegraphs in Europe)"},
+    {"label": "When", "value": "First shown in 1838; first long line opened in 1844"},
+    {"label": "Where", "value": "Morristown, New Jersey; first line from Washington, D.C., to Baltimore, Maryland"},
+    {"label": "Used", "value": "1844 to 2006 for telegrams; Morse code is still used by some radio fans"},
+    {"label": "Led to", "value": "The telephone, radio, fax machines"}
+  ],
+  "timeline": [
+    {"year": "1832", "text": "On a ship home from Europe, Samuel Morse gets the idea for a telegraph that uses one wire."},
+    {"year": "1838", "text": "On January 11, Morse and Alfred Vail show their telegraph in Morristown, New Jersey."},
+    {"year": "1844", "text": "On May 24, Morse sends \"What hath God wrought\" from Washington, D.C., to Baltimore."},
+    {"year": "1861", "text": "On October 24, the first telegraph line across the United States is finished. The Pony Express soon stops."},
+    {"year": "1876", "text": "Alexander Graham Bell patents the telephone."},
+    {"year": "2006", "text": "Western Union stops sending telegrams."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "Several inventors in Europe and America built electric telegraphs in the 1830s. In Britain, William Cooke and Charles Wheatstone built one of the first telegraph lines. In the United States, the most successful telegraph was made by Samuel F. B. Morse. Morse was born in 1791 in Massachusetts and was a famous painter before he became an inventor.",
+      "In 1832, on a ship sailing home from Europe, Morse talked with a scientist about electricity and magnets. This gave him the idea for a telegraph that used one wire. He worked with Alfred Vail, and on January 11, 1838, they showed their telegraph in Morristown, New Jersey. Morse and Vail also created Morse code to go with it."
+    ], "from": [0, 1, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Before the telegraph, news could only travel as fast as a horse, a stagecoach, or a ship. News from the eastern states could take months to reach the West. In 1841, it took 110 days for people in Los Angeles to learn that President William Henry Harrison had died.",
+      "Morse wanted to use electricity to send messages much faster. Scientists had learned that electricity moving through a wire could make a magnet work. Morse believed electric signals could carry words over long wires. In 1843, Congress gave him $30,000 to build a telegraph line and prove it."
+    ], "from": [0, 2, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A telegraph sends messages along a wire using electricity. The operator presses a lever called a key. Each press sends a short or long pulse of electricity down the wire. At the other end, a device called a sounder clicks to match the pulses.",
+      "The pulses follow Morse code. A short signal is a dot, and a long signal is a dash that lasts three times as long. Each letter has its own pattern of dots and dashes. The most common letters, like E, have the shortest codes, so messages can be sent faster."
+    ], "from": [1, 3, 4]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Morse's first line, between Washington, D.C., and Baltimore, opened on May 24, 1844. His first message was \"What hath God wrought.\" By the end of the 1840s, telegraph lines reached the eastern states. In 1851, Morse's system became the standard for telegraphs in Europe too.",
+      "People sent telegrams for more than 150 years. Telegrams were most popular in the 1920s and 1930s. Western Union, the biggest telegraph company, stopped sending telegrams in 2006. Some radio fans still send messages in Morse code today."
+    ], "from": [0, 1, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "The telegraph was much faster than letters carried by horses or ships. Before it, the Pony Express used riders on horses to carry mail across the West. On October 24, 1861, the first telegraph line across the United States was finished. Two days later, the Pony Express stopped.",
+      "The first message across the country went from Sacramento, California, to Washington, D.C. It arrived in about 16 hours, much faster than a Pony Express rider or stagecoach. News that once took months could now travel almost instantly."
+    ], "from": [2, 3]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The telegraph helped people overcome the barriers of distance and time. Families, businesses, and newspapers could share news across the country in the same day. The U.S. government could send messages to faraway forts much faster. Later, telegraph lines connected countries and continents.",
+      "Building the lines was hard work across mountains, deserts, and plains. The line across the country used about 27,500 poles and about 2,000 miles of wire. At first, telegrams were expensive, about $1 per word in the first week. Workers kept the long line working, with repair stations about every 15 miles."
+    ], "from": [2, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "The telegraph was the start of electronic communication. About 40 years after Morse's telegraph, in 1876, Alexander Graham Bell patented the telephone. The telephone sent voices, not just clicks, over electric wires.",
+      "In the 1890s, Guglielmo Marconi developed radio, which could send signals without wires. Morse code became very important for early radio, and ships at sea used the Morse code signal SOS to call for help until 1999. Later inventions, like fax machines, also sent messages over wires."
+    ], "from": [1, 3, 4]}
+  ],
+  "vocab": [
+    {"word": "telegraph", "meaning": "A machine that sends coded messages over wires using electricity."},
+    {"word": "telegram", "meaning": "A message sent by telegraph and then delivered on paper."},
+    {"word": "Morse code", "meaning": "A code that uses short and long signals, called dots and dashes, to stand for letters and numbers."},
+    {"word": "electromagnet", "meaning": "A magnet that only works when electricity flows through it."},
+    {"word": "operator", "meaning": "A person who works a machine, like a telegraph."},
+    {"word": "pulse", "meaning": "A short burst of electricity, light, or sound."},
+    {"word": "Pony Express", "meaning": "A mail service that used riders on fast horses to carry letters across the West."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "electrical-telegraph-1.jpg", "alt": "An old telegraph set on a wooden board, with a metal sounder on the left connected by a wire to a small key with a round knob on the right.", "caption": "A telegraph key (right) sends the message, and a sounder (left) clicks to receive it. This set was made around 1876.", "credit": "Daderot (Wisconsin Historical Museum)", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Telegraph_key_and_sounder,_Western_Electric_Manufacturing_Co,_Chicago,_c._1876_-_Wisconsin_Historical_Museum_-_DSC02817.JPG"},
+    {"file": "electrical-telegraph-2.jpg", "alt": "Black-and-white drawing of Samuel Morse seated at a table with a telegraph while a crowd of people in 1840s clothes watches.", "caption": "An artist's drawing of Samuel Morse sending the first message on his telegraph line in 1844.", "credit": "From The Story of the Nineteenth Century by Elbridge S. Brooks, 1900", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:The_first_telegram._Professor_Samuel_Morse_sending_the_despatch_as_dictated_by_Miss_Annie_Ellsworth.jpg"},
+    {"file": "electrical-telegraph-map.jpg", "map": true, "alt": "Old world map with red lines connecting cities on every continent, including lines that cross the oceans.", "caption": "By 1891, telegraph lines (in red) connected cities all over the world. The labels on this old map are in German.", "credit": "Unknown mapmaker, 1891", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:1891_Telegraph_Lines.jpg"}
+  ],
+  "videos": [
+    {"title": "Samuel Morse and The Telegraph | History For Kids", "url": "https://www.youtube.com/watch?v=CjVxVd9rWYc", "channel": "Bedtime History", "about": "Tells the story of Samuel Morse and how his telegraph let people send messages over long distances.", "minutes": 4, "cite": "\"Samuel Morse and The Telegraph | History For Kids.\" Bedtime History. 2025."},
+    {"title": "Invention Of Morse Code | The Dr. Binocs Show | Best Learning Video for Kids | Preschool Learning", "url": "https://www.youtube.com/watch?v=ORIDAmGf_yQ", "channel": "Peekaboo Kidz", "about": "A cartoon explanation of how Morse code was invented and how dots and dashes spell words.", "minutes": 4, "cite": "\"Invention Of Morse Code | The Dr. Binocs Show.\" Peekaboo Kidz. 2017."}
+  ],
+  "sources": [
+    {"title": "Samuel Morse Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Samuel_Morse", "level": "On level", "about": "Tells the life story of Samuel Morse, from painter to telegraph inventor, with important dates.", "cite": "\"Samuel Morse Facts for Kids.\" Kiddle."},
+    {"title": "Morse code Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Morse_code", "level": "On level", "about": "Explains who created Morse code, how dots and dashes work, and how it was used on radio and ships.", "cite": "\"Morse code Facts for Kids.\" Kiddle."},
+    {"title": "First transcontinental telegraph Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/First_transcontinental_telegraph", "level": "On level", "about": "Describes how the first telegraph line across the United States was built in 1861 and how it ended the Pony Express.", "cite": "\"First transcontinental telegraph Facts for Kids.\" Kiddle."},
+    {"title": "The Transcontinental Telegraph", "site": "National Park Service", "url": "https://www.nps.gov/articles/000/the-transcontinental-telegraph.htm", "level": "Challenging", "about": "Explains how the telegraph worked, how the line across the country was built, and how telegraphs changed the nation.", "cite": "\"The Transcontinental Telegraph.\" National Park Service."},
+    {"title": "Electronic Communications", "site": "Ducksters", "url": "https://www.ducksters.com/science/electronic_communications.php", "level": "On level", "about": "Explains how the telegraph started electronic communication and led to the telephone and other inventions.", "cite": "\"Electronic Communications.\" Ducksters."}
+  ],
+  "britannica": {"title": "telegraph", "kidsUrl": "https://kids.britannica.com/kids/article/telegraph/353841", "id": "353841", "pathSlug": "telegraph"}
+}

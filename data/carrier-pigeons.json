@@ -1,0 +1,80 @@
+{
+  "unit": "communication",
+  "slug": "carrier-pigeons",
+  "name": "Carrier Pigeons",
+  "reason": "Long-distance messages",
+  "years": "About 3000 BCE–1900s",
+  "startYear": -3000,
+  "place": "Ancient Egypt, then around the world",
+  "intro": "Carrier pigeons, also called homing pigeons, are birds that always fly back to their home. For thousands of years, people tied tiny notes to their legs to send messages. Pigeons carried news for kings, businesses, and armies until radios and the internet took their place.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor; first used by people in ancient Egypt"},
+    {"label": "When", "value": "About 3000 BCE"},
+    {"label": "Where", "value": "Ancient Egypt, then Rome, Asia, Europe, and the Americas"},
+    {"label": "Used", "value": "About 5,000 years, until the late 1900s"},
+    {"label": "Led to", "value": "The Reuters news service, pigeon racing, and science about animal navigation"}
+  ],
+  "timeline": [
+    {"year": "About 3000 BCE", "text": "People in ancient Egypt use pigeons to send messages."},
+    {"year": "1100s", "text": "Genghis Khan uses pigeons, and a pigeon mail service links Baghdad and Syria by 1167."},
+    {"year": "1800s", "text": "Paul Reuter uses more than 45 pigeons to carry news and stock prices between Brussels and Aachen."},
+    {"year": "1918", "text": "A pigeon named Cher Ami carries a message that helps rescue 194 American soldiers in World War I."},
+    {"year": "1957", "text": "The U.S. Army closes its Pigeon Service as radios take over."},
+    {"year": "2002", "text": "India's Police Pigeon Service, one of the last, stops as the internet spreads."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented the carrier pigeon. People tamed pigeons more than 5,000 years ago. Around 3000 BCE, people in ancient Egypt began using pigeons to send messages. Pigeons were even used to announce the winners of the ancient Olympic Games.",
+      "Later, many groups used pigeons. Roman soldiers used them during a battle in 44 BCE. Genghis Khan used them in the 1100s. By 1167, a regular pigeon mail service ran between Baghdad and Syria."
+    ], "from": [0, 2, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Long ago, the fastest way to send a message was to give it to a runner or a rider on a horse. That could take days. People noticed that pigeons always find their way back home, even from far away. They realized they could use this skill to send messages much faster.",
+      "Armies needed quick messages during battles, when runners could get lost or captured. Businesses wanted news fast too. In the 1800s, Paul Reuter used more than 45 pigeons to carry news and stock prices between two cities in Europe."
+    ], "from": [0, 2, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A homing pigeon is a pigeon that always flies back to its home, called a loft. People carried the pigeons in cages to the place where they would need to send a message. A person wrote a note on very thin, light paper. They rolled it up, put it in a tiny tube, and tied the tube to the bird's leg. Then they let the pigeon go, and it flew straight home.",
+      "Pigeons usually flew one way only, so someone had to carry them back again. Scientists think pigeons use the sun and Earth's magnetic field to find their way. Pigeons can fly up to 59 miles per hour, and some have flown over 1,000 miles in races."
+    ], "from": [0, 2, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "People used pigeons to carry messages for about 5,000 years. More than 200,000 pigeons served in World War I and World War II. The U.S. Army closed its Pigeon Service in 1957 because radios could do the job better. In India, a police pigeon service kept working until 2002, when the internet became common."
+    ], "from": [0, 2, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before pigeons, a message could only travel as fast as a person could walk or ride. Pigeons flew over roads, rivers, and mountains in a straight line. In 1918, the pigeon Cher Ami flew about 25 miles in only about 25 minutes. A runner would have needed many hours to go that far.",
+      "Pigeons were also very reliable. At a battle in France in 1916, pigeons delivered their messages 97 to 98 percent of the time. Even after the telegraph was invented in 1844, pigeons stayed useful. They could carry messages from places that had no telegraph wires."
+    ], "from": [1, 2, 3]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Pigeons helped people beat the barriers of distance and time. They also helped people who were cut off. When the city of Paris was surrounded by an enemy army in 1870, pigeons carried mail in and out of the city. In World War II, pigeons carried messages during the Normandy invasion, when soldiers could not use their radios.",
+      "In October 1918, more than 500 American soldiers were trapped in a forest in France during World War I. They could not get a message to their army. A pigeon named Cher Ami carried their note, even though the bird was badly hurt. The message helped rescue 194 soldiers, and Cher Ami received a French medal for bravery."
+    ], "from": [0, 1, 2]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Pigeons did not lead to a machine, but they helped start other things. Paul Reuter's pigeon news service grew into the Reuters news agency, which still reports world news today. People have also raced message pigeons as a sport for more than 3,000 years, and pigeon racing is still popular. Today, scientists still study how pigeons find their way home, which helps us learn how animals navigate.",
+      "In the end, new inventions replaced pigeons. The telegraph, the radio, and later the internet sent messages even faster. Still, pigeons carried important messages for thousands of years before those inventions existed."
+    ], "from": [0, 2, 3]}
+  ],
+  "vocab": [
+    {"word": "homing", "meaning": "Able to find the way back home from far away."},
+    {"word": "loft", "meaning": "A home or shelter built for pigeons."},
+    {"word": "navigate", "meaning": "To find your way from one place to another."},
+    {"word": "magnetic field", "meaning": "An invisible force around Earth that makes a compass needle point north."},
+    {"word": "reliable", "meaning": "Able to be trusted to do something well, again and again."},
+    {"word": "battalion", "meaning": "A large group of soldiers in an army."},
+    {"word": "BCE", "meaning": "\"Before the Common Era.\" It means years before the year 1. Bigger BCE numbers are longer ago."}
+  ],
+  "teacherNote": "Much of the history of carrier pigeons involves war. The page mentions that Cher Ami was badly hurt and that soldiers were trapped, without graphic details. Some sources call Cher Ami \"he\" and some \"she,\" so the page avoids a pronoun. The Animalogic video briefly mentions a World War II plan to use pigeons to guide missiles.",
+  "photos": [
+    {"file": "carrier-pigeons-1.jpg", "alt": "A gray pigeon held gently in a person's hands, with a small clear message tube attached to its leg.", "caption": "A small tube on a pigeon's leg holds a rolled-up message.", "credit": "Crocodile2020", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Pigeon_post_with_messages_small_tube.jpg"},
+    {"file": "carrier-pigeons-2.jpg", "alt": "Black-and-white photo of an old double-decker bus parked in a field, with a pigeon house built on its top deck.", "caption": "In World War I, this bus was turned into a moving pigeon loft so pigeons could carry messages from the battlefront.", "credit": "John Warwick Brooke, Imperial War Museum", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:BusPigeonLoft-WWI-IWM-Q_6230.jpg"},
+    {"file": "carrier-pigeons-3.jpg", "alt": "A flock of pigeons flying across a bright blue sky with white clouds.", "caption": "A flock of homing pigeons flies home through the sky.", "credit": "Spanishguitar101", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Homing_pigeons_in_flight.jpg"}
+  ],
+  "videos": [
+    {"title": "How Do Pigeons Find Their Way Back Home?", "url": "https://www.youtube.com/watch?v=ckYDrGw0lGY", "channel": "Animalogic", "about": "Explains how pigeons were used to carry messages and how they may find their way home.", "minutes": 4, "cite": "\"How Do Pigeons Find Their Way Back Home?\" Animalogic. 2015."},
+    {"title": "How Do Carrier Pigeons Know 'Where' To Go?", "url": "https://www.youtube.com/watch?v=ODZMJDuZypQ", "channel": "ScienceABC II", "about": "An animated look at how carrier pigeons delivered messages before phones and the internet.", "minutes": 3, "cite": "\"How Do Carrier Pigeons Know 'Where' To Go?\" ScienceABC II. 2024."}
+  ],
+  "sources": [
+    {"title": "Homing pigeon Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Homing_pigeon", "level": "On level", "about": "Covers the history of message pigeons, how they find home, and how messages were tied to their legs.", "cite": "\"Homing pigeon Facts for Kids.\" Kiddle."},
+    {"title": "Cher Ami Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Cher_Ami", "level": "On level", "about": "Tells the story of the World War I pigeon who carried a message that helped rescue 194 soldiers.", "cite": "\"Cher Ami Facts for Kids.\" Kiddle."},
+    {"title": "Homing Pigeons", "site": "EarthDate", "url": "https://www.earthdate.org/episodes/homing-pigeons", "level": "Challenging", "about": "Explains how homing pigeons navigate and how armies used them from Roman times to World War II.", "cite": "\"Homing Pigeons.\" EarthDate. 2019."},
+    {"title": "Tools of War: Messenger Pigeons", "site": "Army Historical Foundation", "url": "https://armyhistory.org/tools-of-war-messenger-pigeons/", "level": "Challenging", "about": "Describes the U.S. Army Pigeon Service, how messages were carried, and why radios replaced pigeons.", "cite": "\"Tools of War: Messenger Pigeons.\" Army Historical Foundation."}
+  ],
+  "britannica": {"title": "pigeon and dove", "kidsUrl": "https://kids.britannica.com/kids/article/pigeon-and-dove/353627", "id": "353627", "pathSlug": "pigeon-and-dove"}
+}

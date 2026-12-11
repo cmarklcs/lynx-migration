@@ -1,0 +1,78 @@
+{
+  "unit": "communication",
+  "slug": "printing-press",
+  "name": "The Printing Press",
+  "reason": "Printing & publishing",
+  "years": "About 1440",
+  "startYear": 1440,
+  "place": "Mainz, Germany",
+  "intro": "The printing press is a machine that makes many copies of the same page quickly. Around 1440, Johannes Gutenberg built a press that used small metal letters that could be moved and used again. Books became much cheaper, and ideas spread faster than ever before.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "Johannes Gutenberg (movable type was first invented earlier in China and Korea)"},
+    {"label": "When", "value": "About 1440; the Gutenberg Bible was finished in 1455"},
+    {"label": "Where", "value": "Mainz, Germany"},
+    {"label": "Used", "value": "About 1440 to today (in new forms)"},
+    {"label": "Led to", "value": "Cheap books, newspapers, steam-powered presses, and modern printing"}
+  ],
+  "timeline": [
+    {"year": "About 1040", "text": "Bi Sheng invents the first known movable type in China, made of ceramic."},
+    {"year": "1377", "text": "Printers in Korea make the Jikji, the oldest book still in existence printed with metal movable type."},
+    {"year": "About 1440", "text": "Johannes Gutenberg begins printing with movable metal type in Germany."},
+    {"year": "1455", "text": "Gutenberg's famous Bible is finished in Mainz, Germany."},
+    {"year": "1810", "text": "Friedrich Koenig gets a patent for a printing press powered by steam."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "Johannes Gutenberg built the famous printing press in Germany. He was born in Mainz around 1398, and his father was a goldsmith. Around 1440, Gutenberg became the first person in Europe to print with movable type. In 1455, he finished printing a Bible, which is now called the Gutenberg Bible.",
+      "Gutenberg was not the first person in the world to use movable type, though. Around 1040, a man in China named Bi Sheng made the first known movable type out of ceramic. In 1234, printers in Korea published the first known books printed with metal type. The oldest book still in existence printed with metal type is the Jikji, made in Korea in 1377."
+    ], "from": [0, 1, 3, 4]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Before the printing press, books in Europe had to be copied by hand or printed from carved wooden blocks. Carving a whole page into a block of wood took a long time. Copying by hand was slow, too, so books were rare and very expensive. Gutenberg wanted a faster way to make many copies of books."
+    ], "from": [0, 2]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "Gutenberg's press used small metal pieces, each with one letter on it. A printer lined up the letters to spell out the words on a page. Then the printer covered the letters with a special oil-based ink. The press squeezed a sheet of paper down onto the inky letters. When the page was done, the letters could be taken apart and used again for the next page."
+    ], "from": [0, 1, 2]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Printing presses have been used for almost 600 years, and we still use them today. Gutenberg's way of printing with movable metal letters spread quickly across Europe. In the 1800s, Friedrich Koenig made presses that ran on steam power instead of people. In the 1900s, computers began to control printing presses."
+    ], "from": [0, 2]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "The printing press made copying much faster. With the old way, a worker could make only 40 to 50 pages a day. Gutenberg's press could print thousands of pages a day. Gutenberg printed around 200 Bibles in a fairly short time.",
+      "Because books were faster to make, they became much cheaper. Over less than 400 years, the number of books made in Europe grew from a few million to around one billion. Ideas, news, and stories could now spread to many more people."
+    ], "from": [0, 2]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The biggest barrier the printing press broke down was cost. Before, only rich people and churches could own books. After the printing press, books became affordable for ordinary people. When more people could get books, more people learned to read and write.",
+      "The press also helped ideas cross distance. The same book could be printed many times and sent to many cities. Scientists and thinkers could share their discoveries with people they had never met."
+    ], "from": [0, 1, 2]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "The printing press helped bring about big changes in history. It helped spread the ideas of the Renaissance, the Protestant Reformation, and the Scientific Revolution. Printers also used presses to make newspapers and other printed papers.",
+      "The press led to many new printing inventions. Friedrich Koenig built steam-powered presses with spinning cylinders in the 1800s. Paper made from wood pulp made printing even cheaper. Later, Linotype machines made letters out of hot metal, and today computers run printing presses."
+    ], "from": [0, 1, 2]}
+  ],
+  "vocab": [
+    {"word": "movable type", "meaning": "Small blocks, each with one letter or character, that can be arranged and used again."},
+    {"word": "goldsmith", "meaning": "A person who makes things out of gold and other metals."},
+    {"word": "ceramic", "meaning": "Clay that has been baked hard."},
+    {"word": "patent", "meaning": "A government paper that says an inventor owns an invention."},
+    {"word": "literacy", "meaning": "The ability to read and write."},
+    {"word": "Renaissance", "meaning": "A time in Europe, starting in the 1300s, when art, learning, and new ideas grew."},
+    {"word": "Reformation", "meaning": "A time in the 1500s when some Christians broke away from the Catholic Church and formed Protestant churches."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "printing-press-1.jpg", "alt": "A tall wooden printing press with a large screw in the middle, a handle, and a flat bed for paper.", "caption": "This is a copy of the kind of wooden press Gutenberg used.", "credit": "Encretplomb", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Presse_Gutenberg.jpg"},
+    {"file": "printing-press-2.jpg", "alt": "A large open book with two columns of black printed letters on each page, displayed in a glass case.", "caption": "This Gutenberg Bible is on display at the Library of Congress in Washington, D.C.", "credit": "MC BSU", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible_on_display_at_the_U.S._Library_of_Congress.jpg"},
+    {"file": "printing-press-3.jpg", "alt": "Two pages of an old book printed with rows of Chinese characters.", "caption": "The Jikji was printed in Korea in 1377 with metal movable type, about 78 years before the Gutenberg Bible.", "credit": "Baegun Hwaseng; published by Seokchan and Daljam", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Korean_book-Jikji-Selected_Teachings_of_Buddhist_Sages_and_Seon_Masters-1377.jpg"}
+  ],
+  "videos": [
+    {"title": "GREAT INVENTIONS OF HISTORY: GUTENBERG PRINTING PRESS I BOOK DAY | Happy Learning", "url": "https://www.youtube.com/watch?v=EWLezGoIsPo", "channel": "Happy Learning English", "about": "A cartoon about Johannes Gutenberg and how his printing press made books easier to make.", "minutes": 4, "cite": "\"GREAT INVENTIONS OF HISTORY: GUTENBERG PRINTING PRESS I BOOK DAY | Happy Learning.\" Happy Learning English. 2024."},
+    {"title": "How does a Gutenberg printing press work?", "url": "https://www.youtube.com/watch?v=D7OK3FOM5gU", "channel": "Tennessee Bible Museum", "about": "A museum printer shows step by step how a Gutenberg-style press prints a page.", "minutes": 5, "cite": "\"How does a Gutenberg printing press work?\" Tennessee Bible Museum. 2022."}
+  ],
+  "sources": [
+    {"title": "Johannes Gutenberg Biography for Kids", "site": "Ducksters", "url": "https://www.ducksters.com/biography/johannes_gutenberg.php", "level": "On level", "about": "Tells Gutenberg's life story, how his press worked, and how it changed the world.", "cite": "\"Johannes Gutenberg Biography for Kids.\" Ducksters."},
+    {"title": "Johannes Gutenberg Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Johannes_Gutenberg", "level": "On level", "about": "Explains Gutenberg's movable type, his ink, and how the press helped more people learn to read.", "cite": "\"Johannes Gutenberg Facts for Kids.\" Kiddle."},
+    {"title": "Printing press Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Printing_press", "level": "On level", "about": "Explains how a printing press works and how printing changed from Gutenberg to steam presses and computers.", "cite": "\"Printing press Facts for Kids.\" Kiddle."},
+    {"title": "Movable type Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Movable_type", "level": "On level", "about": "Covers the earlier movable type made in China and Korea, including the Jikji.", "cite": "\"Movable type Facts for Kids.\" Kiddle."},
+    {"title": "The Gutenberg Bible", "site": "Library of Congress", "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html", "level": "Challenging", "about": "Describes the Library of Congress's copy of the Gutenberg Bible and why it is so important.", "cite": "\"The Gutenberg Bible.\" Library of Congress."}
+  ],
+  "britannica": {"title": "printing press", "kidsUrl": "https://kids.britannica.com/kids/article/printing-press/627243", "id": "627243", "pathSlug": "printing-press"}
+}

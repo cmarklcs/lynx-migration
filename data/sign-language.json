@@ -1,0 +1,81 @@
+{
+  "unit": "communication",
+  "slug": "sign-language",
+  "name": "Sign Language",
+  "reason": "Accessibility",
+  "years": "1760s–today",
+  "startYear": 1760,
+  "place": "Paris, France, and Hartford, Connecticut",
+  "intro": "Sign languages are full languages that use the hands, face, and body instead of sounds. No single person invented them. Deaf communities created them, and schools in Paris, France, and Hartford, Connecticut, helped sign languages like American Sign Language (ASL) grow and spread.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. Deaf communities created sign languages."},
+    {"label": "When", "value": "Since ancient times; the first free public school for the deaf opened in Paris in the 1760s"},
+    {"label": "Where", "value": "All over the world; ASL began in Hartford, Connecticut, in 1817"},
+    {"label": "Used", "value": "Ancient times to today"},
+    {"label": "Led to", "value": "Schools for the deaf, Gallaudet University, sign language interpreters, video relay calls"}
+  ],
+  "timeline": [
+    {"year": "1760s", "text": "Abbé Charles-Michel de l'Épée opens the world's first free public school for the deaf in Paris, France."},
+    {"year": "1814", "text": "Thomas Hopkins Gallaudet meets Alice Cogswell, a young deaf girl in Hartford, Connecticut."},
+    {"year": "1815", "text": "Gallaudet sails to Europe to learn how to teach deaf children. There he meets Laurent Clerc, a Deaf teacher from Paris."},
+    {"year": "1817", "text": "On April 15, Gallaudet and Clerc open the American School for the Deaf in Hartford. ASL grows from this school."},
+    {"year": "1864", "text": "A college for deaf students opens in Washington, D.C. Today it is called Gallaudet University."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented sign language. Deaf people have used signs to communicate since ancient times, and each Deaf community created its own sign language. In the 1700s, a French priest named Charles-Michel de l'Épée met two deaf sisters in Paris who talked to each other in signs. Deaf people taught him to sign, and he wrote down French signs so others could learn them.",
+      "In the early 1760s, de l'Épée opened the world's first free public school for the deaf in Paris. Years later, a Deaf teacher from that school named Laurent Clerc came to the United States with Thomas Hopkins Gallaudet. In 1817, they opened the American School for the Deaf in Hartford, Connecticut. American Sign Language grew there as French signs mixed with signs that American deaf students already used."
+    ], "from": [0, 1, 2, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Deaf people needed a way to share ideas, feelings, and news with each other. Spoken languages are based on sounds that deaf people cannot hear well or at all. Sign languages use things people can see, like hand shapes, movements, and facial expressions. Deaf communities created signs so everyone could understand one another.",
+      "Teachers like de l'Épée, Gallaudet, and Clerc wanted deaf children to get an education. Gallaudet wanted to help Alice Cogswell, the deaf daughter of a family he knew. At the time, there was no permanent school for deaf children in the United States. Sign language gave students a clear way to learn in class."
+    ], "from": [0, 1, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "Sign language lets people talk without using sound. Each sign works like a word, and signs are put together into sentences using grammar rules. Facial expressions are part of the language too. For example, in ASL, people raise their eyebrows to ask a yes-or-no question.",
+      "Sign languages are not just gestures or a code for English. ASL has its own grammar and word order that are different from English. People also use fingerspelling, where each letter has its own handshape, to spell names. There is no single sign language for the whole world, and experts have counted at least 137 different sign languages."
+    ], "from": [0, 2]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Ancient writings mention deaf people using signs, so sign languages have been used for a very long time. American Sign Language is more than 200 years old. After 1817, graduates of the Hartford school became teachers at other schools for the deaf. They helped spread ASL across the United States.",
+      "Sign languages are still used every day around the world. Deaf children who have Deaf parents learn sign language naturally, just like hearing children learn to speak. Sign language is the most important part of Deaf culture, and some hearing parents learn it along with their deaf children."
+    ], "from": [0, 2, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before sign language was taught in schools, many deaf people had to rely on gestures, writing notes, or reading lips. These ways were slow, and it was easy to miss words.",
+      "With sign language, deaf people could talk quickly and share any idea they wanted. Signers can show feelings with their faces and bodies, which is hard to do in writing. Sign language also gave deaf students a shared language for learning. Schools could teach reading, writing, and other subjects using signs."
+    ], "from": [0, 3, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Sign language helped deaf people overcome the barrier of not being able to hear spoken words. It opened the door to education, because schools for the deaf could teach in a language students understood. It also helped Deaf people build strong communities with a shared culture and identity.",
+      "Sign language interpreters help Deaf and hearing people understand each other. Today, Video Relay Service lets a Deaf person sign to an interpreter on a video screen. The interpreter then talks to a hearing person on the phone. This helps Deaf people cross the barrier of distance and make phone calls in their own language."
+    ], "from": [0, 3, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Sign language led to schools for the deaf all over the world. Teachers trained by de l'Épée started schools in other countries. The Hartford school became a model for other American schools. In 1864, a college for deaf students opened in Washington, D.C., which is now Gallaudet University.",
+      "Sign language also led to new ways to communicate with technology. Video Relay Service uses cameras and high-speed internet so Deaf people can sign during phone calls. People also invented ways to write signs on paper. In 1965, William Stokoe created a system called Stokoe notation to write down signs."
+    ], "from": [0, 1, 3, 4]}
+  ],
+  "vocab": [
+    {"word": "deaf", "meaning": "Not able to hear, or able to hear very little."},
+    {"word": "Deaf community", "meaning": "Deaf people who share sign language and a culture. A capital D is used to show this shared culture."},
+    {"word": "grammar", "meaning": "The rules for how words or signs are put together to make sentences."},
+    {"word": "fingerspelling", "meaning": "Spelling words with a different handshape for each letter."},
+    {"word": "interpreter", "meaning": "A person who changes what one person says into another language for someone else."},
+    {"word": "ASL", "meaning": "American Sign Language, the main sign language used by Deaf people in the United States."},
+    {"word": "culture", "meaning": "The language, beliefs, art, and ways of life shared by a group of people."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "sign-language-1.jpg", "alt": "Drawings of hands showing the handshape for each letter from a to z and the numbers 0 to 9.", "caption": "This chart shows the ASL fingerspelling alphabet and numbers, which signers use to spell names.", "credit": "Marnanel, based on images by Dancor and Ds13", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Asl_alphabet_gallaudet_ann.svg"},
+    {"file": "sign-language-2.jpg", "alt": "A man making a sign with his hands while a young woman watches him closely.", "caption": "A sign language interpreter talks with a deaf woman in Tanzanian Sign Language at an event in Tanzania.", "credit": "Rwebogora", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:A_sign_language_interpreter_with_a_deaf_participant.jpg"},
+    {"file": "sign-language-3.jpg", "alt": "Old black-and-white photo of an older man with white hair sitting in a dark suit.", "caption": "Laurent Clerc was a Deaf teacher from France who helped start the first permanent school for the deaf in the United States.", "credit": "Unknown photographer", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Laurent_clerc_1869.jpg"}
+  ],
+  "videos": [
+    {"title": "Sign Language for Kids | 23 September | International Sign Language Day | Twinkl USA", "url": "https://www.youtube.com/watch?v=Anh6T0KL6sk", "channel": "Twinkl Teaching Resources - United States", "about": "Shows how sign language uses hands, faces, and bodies, and gives a quick history of ASL.", "minutes": 5, "cite": "\"Sign Language for Kids.\" Twinkl Teaching Resources. 2025."},
+    {"title": "The Story of ASL", "url": "https://www.youtube.com/watch?v=betAZeKRpR8", "channel": "Arika Okrent", "about": "A short animated history of how American Sign Language began, made by a language expert.", "minutes": 3, "cite": "\"The Story of ASL.\" Arika Okrent. 2016."}
+  ],
+  "sources": [
+    {"title": "Sign language Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Sign_language", "level": "On level", "about": "Explains that sign languages are full languages with their own grammar and that there are many sign languages around the world.", "cite": "\"Sign language Facts for Kids.\" Kiddle."},
+    {"title": "Charles-Michel de l'Épée Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Charles-Michel_de_l%27%C3%89p%C3%A9e", "level": "On level", "about": "Tells how a French priest learned signs from deaf people and opened the first free public school for the deaf.", "cite": "\"Charles-Michel de l'Épée Facts for Kids.\" Kiddle."},
+    {"title": "American Sign Language", "site": "National Institute on Deafness and Other Communication Disorders (NIH)", "url": "https://www.nidcd.nih.gov/health/american-sign-language", "level": "Challenging", "about": "Explains that ASL is a complete language with its own grammar and describes where it came from.", "cite": "\"American Sign Language.\" National Institute on Deafness and Other Communication Disorders."},
+    {"title": "History & Cogswell Heritage House", "site": "American School for the Deaf", "url": "https://www.asd-1817.org/about/history--cogswell-heritage-house", "level": "Challenging", "about": "Tells how Thomas Hopkins Gallaudet and Laurent Clerc started the first permanent school for the deaf in the United States in 1817.", "cite": "\"History & Cogswell Heritage House.\" American School for the Deaf."},
+    {"title": "Video Relay Services", "site": "Federal Communications Commission", "url": "https://www.fcc.gov/consumers/guides/video-relay-services", "level": "Challenging", "about": "Explains how Deaf people use sign language interpreters over video to make phone calls.", "cite": "\"Video Relay Services.\" Federal Communications Commission."}
+  ],
+  "britannica": {"title": "sign language", "kidsUrl": "https://kids.britannica.com/kids/article/sign-language/399595", "id": "399595", "pathSlug": "sign-language"}
+}

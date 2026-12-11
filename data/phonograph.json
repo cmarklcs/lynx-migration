@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "phonograph",
+  "name": "The Phonograph",
+  "reason": "Sound & broadcasting",
+  "years": "1877",
+  "startYear": 1877,
+  "place": "Menlo Park, New Jersey, United States",
+  "intro": "The phonograph was the first machine that could record sound and play it back. Thomas Edison invented it in 1877 at his lab in Menlo Park, New Jersey. For the first time, people could save a voice or a song and listen to it again later.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "Thomas Edison"},
+    {"label": "When", "value": "1877"},
+    {"label": "Where", "value": "Menlo Park, New Jersey"},
+    {"label": "Used", "value": "1877 to today (record players still play records)"},
+    {"label": "Led to", "value": "The gramophone and records, jukeboxes, movies with sound, CDs, and digital music"}
+  ],
+  "timeline": [
+    {"year": "1857", "text": "In France, Édouard-Léon Scott de Martinville builds a machine that draws sound as wavy lines, but it cannot play sound back."},
+    {"year": "1877", "text": "Thomas Edison builds a tinfoil phonograph that records and plays back his voice."},
+    {"year": "1878", "text": "Edison gets a patent for the phonograph and writes about ways people might use it."},
+    {"year": "1888", "text": "Edison sells an improved phonograph that records on wax cylinders instead of tinfoil."},
+    {"year": "1890s", "text": "Emile Berliner's gramophone plays flat disc records, which can be copied in large numbers."},
+    {"year": "1929", "text": "Edison's company stops making cylinder records, but disc records keep going."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "Thomas Edison invented the phonograph in 1877. He worked in a laboratory in Menlo Park, New Jersey. Edison and his helpers invented many things there, so people called him the \"Wizard of Menlo Park.\" The phonograph was his first big invention, and it made him famous.",
+      "Edison tested his machine by reciting a nursery rhyme, \"Mary Had a Little Lamb.\" When the machine played his voice back, his helpers were amazed. Edison applied for a patent on December 24, 1877. Years earlier, a French inventor had found a way to draw sound as wavy lines on paper. But Edison's phonograph was the first machine that could record sound and play it back."
+    ], "from": [0, 1, 2, 3, 4]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Edison had worked for years with the telegraph and the telephone. He knew that telegraph messages could be recorded and played back later. He wondered if a voice from a telephone could be recorded in the same way. That idea led him to the phonograph.",
+      "In 1878, Edison wrote a list of ways people could use his new machine. He imagined people speaking letters instead of writing them. He imagined \"talking books\" for blind people, recorded music, and talking clocks and toys. He also thought families could save the voices of their loved ones."
+    ], "from": [3, 4]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "The phonograph records sound and plays it back. Edison's first phonograph had a metal cylinder wrapped in a thin sheet of tinfoil. A person shouted into a horn while turning a handle. Inside, a needle shook with the sound of the voice and pressed a groove into the foil.",
+      "To play the sound back, a second needle followed the groove. The bumps in the groove made the needle shake, and the horn turned the shaking back into sound. Later record players work in a similar way. A needle traces the grooves on a spinning record to make music."
+    ], "from": [0, 1]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "The tinfoil tore after a few plays, so Edison kept improving his invention for about 50 years. In 1888, he sold a better phonograph that used wax cylinders. By 1896, his company was selling phonographs for people's homes. In 1899, a small model called the Gem cost only $7.50.",
+      "Flat disc records soon became more popular than cylinders. Edison's company stopped making cylinders in 1929. Record players kept changing, from shellac records to vinyl records. Compact discs became popular in the 1980s, but vinyl records never disappeared. Many people still enjoy playing records today."
+    ], "from": [0, 1, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before the phonograph, a spoken word or a song disappeared as soon as it was heard. The only way to hear music was to be in the room with the musician. Writing could save words, but it could not save the sound of a person's voice.",
+      "The phonograph changed that. It saved real sounds so people could hear them again and again. By the early 1900s, companies made many copies of each record. Families could listen to famous singers and bands at home, any time they wanted."
+    ], "from": [1, 3]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The phonograph helped people overcome the barrier of time. A voice could be recorded one day and played back months or years later. Families could keep the voices of loved ones, just as Edison imagined.",
+      "It also helped with distance and cost. Records could be made in large numbers and sold far away from where they were recorded. People who lived far from a city could still hear great music. As prices dropped, many more families could afford a phonograph. Edison also hoped recorded books would help blind people enjoy stories without reading print."
+    ], "from": [1, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "The phonograph led to the gramophone, which played flat disc records. In 1890, Edison's factory made coin-operated phonographs that played music in public places. These were early jukeboxes. Records later grew into vinyl albums, cassette tapes, compact discs, and today's digital music.",
+      "The phonograph also helped lead to movies. Edison wanted to make pictures move the way his phonograph made sound. He and his team built a motion picture camera and a viewer called the Kinetoscope. It was patented in 1891."
+    ], "from": [1, 3, 4]}
+  ],
+  "vocab": [
+    {"word": "phonograph", "meaning": "A machine that records sound and plays it back. The name means \"sound writer.\""},
+    {"word": "record", "meaning": "To save sounds so they can be heard again. A record is also a disc that holds recorded sound."},
+    {"word": "cylinder", "meaning": "A shape like a can or a tube, with round ends."},
+    {"word": "groove", "meaning": "A long, narrow cut or line pressed into a surface."},
+    {"word": "patent", "meaning": "A government paper that says an inventor owns an idea, so no one else can copy it."},
+    {"word": "gramophone", "meaning": "An early record player that played flat discs instead of cylinders."},
+    {"word": "vibrate", "meaning": "To shake back and forth very quickly. Sound is made of vibrations."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "phonograph-1.jpg", "alt": "Close-up of an old brass and black metal machine with a grooved metal cylinder and a round mouthpiece.", "caption": "This tinfoil phonograph from 1878 is in the Smithsonian's National Museum of American History.", "credit": "Daderot", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Tinfoil_phonograph,_1878,_invented_by_Thomas_Alva_Edison_-_National_Museum_of_American_History_-_DSC06217.JPG"},
+    {"file": "phonograph-2.jpg", "alt": "Black-and-white photo of young Thomas Edison sitting beside a table with his phonograph on it.", "caption": "Thomas Edison sits beside his phonograph in a photo from about 1878.", "credit": "Levin C. Handy, Library of Congress", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg"},
+    {"file": "phonograph-3.jpg", "alt": "Drawing of a wooden phonograph box with a huge flower-shaped horn and a stack of cylinder records beside it.", "caption": "By 1909, families could buy a home phonograph with a big horn and wax cylinder records.", "credit": "Edison company advertisement", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Edison_phonograph_and_Gold_Moulded_records,_1909.jpg"}
+  ],
+  "videos": [
+    {"title": "Meet Edison's Tinfoil Phonograph from 1877", "url": "https://www.youtube.com/watch?v=KRnTFiXkNFw", "channel": "National Museum of American History", "about": "A short Smithsonian museum video about Edison's early tinfoil phonograph.", "minutes": 2, "cite": "\"Meet Edison's Tinfoil Phonograph from 1877.\" National Museum of American History. 2018."},
+    {"title": "Thomas Edison's Invention of the Phonograph", "url": "https://www.youtube.com/watch?v=CS1piyai3Vc", "channel": "Music Makers Museum", "about": "A music museum tells the story of how Edison invented the phonograph.", "minutes": 4, "cite": "\"Thomas Edison's Invention of the Phonograph.\" Music Makers Museum. 2021."}
+  ],
+  "sources": [
+    {"title": "The Phonograph", "site": "Thomas Edison National Historical Park, National Park Service", "url": "https://www.nps.gov/edis/learn/kidsyouth/the-phonograph.htm", "level": "On level", "about": "A kids' page about how Edison's first tinfoil phonograph worked and how he kept improving it.", "cite": "\"The Phonograph.\" Thomas Edison National Historical Park, National Park Service."},
+    {"title": "Phonograph Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Phonograph", "level": "On level", "about": "Explains how record players work and the history from Edison's phonograph to vinyl records.", "cite": "\"Phonograph Facts for Kids.\" Kiddle."},
+    {"title": "Biography: Thomas Edison", "site": "Ducksters", "url": "https://www.ducksters.com/biography/thomas_edison.php", "level": "On level", "about": "Tells about Edison's life, his Menlo Park lab, and his famous inventions, including the phonograph.", "cite": "\"Biography: Thomas Edison.\" Ducksters."},
+    {"title": "History of the Cylinder Phonograph", "site": "Library of Congress", "url": "https://www.loc.gov/static/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph.html", "level": "Challenging", "about": "A detailed history of the phonograph from 1877 to 1929, including Edison's list of uses for it.", "cite": "\"History of the Cylinder Phonograph.\" Inventing Entertainment, Library of Congress."},
+    {"title": "Thomas Edison", "site": "History.com", "url": "https://www.history.com/articles/thomas-edison", "level": "Challenging", "about": "Describes Edison's life and inventions, including the phonograph and his early movie machines.", "cite": "\"Thomas Edison.\" History.com."}
+  ],
+  "britannica": {"title": "sound recording", "kidsUrl": "https://kids.britannica.com/kids/article/sound-recording/433639", "id": "433639", "pathSlug": "sound-recording"}
+}

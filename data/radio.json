@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "radio",
+  "name": "Radio",
+  "reason": "Sound & broadcasting",
+  "years": "1895",
+  "startYear": 1895,
+  "place": "Italy and England",
+  "intro": "Radio sends messages through the air using invisible waves, with no wires at all. Guglielmo Marconi, a young inventor from Italy, built the first useful radio system in 1895. Radio first helped ships at sea, and later it brought news, music, and shows into millions of homes.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "Guglielmo Marconi (with ideas from many other scientists)"},
+    {"label": "When", "value": "1895"},
+    {"label": "Where", "value": "Pontecchio, Italy, and later England"},
+    {"label": "Used", "value": "1895 to today"},
+    {"label": "Led to", "value": "Radio broadcasting, television, walkie-talkies, cell phones, Wi-Fi, and GPS"}
+  ],
+  "timeline": [
+    {"year": "1888", "text": "German scientist Heinrich Hertz proves that radio waves exist."},
+    {"year": "1895", "text": "Guglielmo Marconi sends radio signals near his home in Italy."},
+    {"year": "1896", "text": "Marconi moves to England and applies for his first patent."},
+    {"year": "1901", "text": "Marconi receives the first radio signal sent across the Atlantic Ocean."},
+    {"year": "1906", "text": "Reginald Fessenden sends voices and music by radio for the first time over a long distance."},
+    {"year": "1920", "text": "Station KDKA in Pittsburgh broadcasts election results to listeners at home."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "Guglielmo Marconi was born in Bologna, Italy, in 1874. As a young man, he read about Heinrich Hertz, a German scientist who had proved that invisible radio waves exist. Marconi wondered if he could use these waves to send messages. When he was about 20, he built equipment in the attic of his family's home in Pontecchio, Italy.",
+      "In 1895, Marconi's first radio sent signals about half a mile. Then he raised his antenna higher, and the signals traveled about two miles. In 1896, he moved to England, where he applied for his first patent. Other inventors, such as Alexander Popov in Russia and Nikola Tesla in the United States, were working on similar ideas. Marconi is still the person most often called the inventor of radio."
+    ], "from": [1, 2]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Before radio, people sent fast messages by telegraph. But the telegraph needed long wires or cables to carry each message. Ships far out at sea could not connect to any wires. Once a ship left the harbor, it had no way to talk to land.",
+      "Marconi wanted to send messages without wires. He used radio waves to send Morse code, the same dots and dashes used by the telegraph. People called his invention \"wireless telegraphy.\" Shipping companies soon put his radios on their ships."
+    ], "from": [0, 2, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A radio uses invisible waves to carry messages through the air. A machine called a transmitter sends out the radio waves. A receiver picks up the waves and turns them back into a message. Antennas on towers, roofs, ships, and airplanes help send and catch the waves.",
+      "The first radios could only send coded dots and dashes. Later, inventors found ways to send voices and music. A radio station can send the same program to many radios at the same time. This is called broadcasting. Other radios, like walkie-talkies, let two people talk back and forth."
+    ], "from": [0, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Radio has been used for more than 125 years, and people still use it every day. In the early 1900s, it was mostly used by ships. On December 24, 1906, Reginald Fessenden sent voices and music over a long distance. In 1920, station KDKA in Pittsburgh broadcast the results of the presidential election.",
+      "By 1924, the United States had more than 530 radio stations. From the late 1920s to the early 1950s, radio was the main way families had fun at home. They listened to comedies, mysteries, music, and sports. When television arrived in the 1950s, people listened less, but radio stayed popular. Today, more than 95 out of every 100 Americans still listen to radio each week."
+    ], "from": [3, 4]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before radio, a telegraph message could only travel where someone had built wires. Radio sent messages through the air, so it could reach ships, islands, and faraway places. In 1901, Marconi received a signal in Newfoundland, in North America, that was sent from Cornwall, England. That was more than 2,000 miles across the Atlantic Ocean.",
+      "Radio also changed how news traveled. Before radio, most people learned the news by reading newspapers. With radio, people could hear news, speeches, and sports games live, as they happened. Millions of people could hear the same thing at the same moment."
+    ], "from": [0, 1, 2, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Radio helped people overcome the barriers of distance and geography. Ships in the middle of the ocean could call for help. In 1912, the ship Titanic struck an iceberg. Its radio operator called the ship Carpathia, which came and rescued about 700 people.",
+      "Radio also connected people who lived far from cities. By 1940, almost 9 out of 10 American families owned a radio. Families on farms could hear the same news and music as people in big cities. From 1933 to 1944, President Franklin D. Roosevelt gave 30 radio talks called \"fireside chats.\" He spoke directly to Americans in their own living rooms during hard times."
+    ], "from": [1, 2, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Radio led to many inventions we use today. Television sends pictures and sound using radio waves. Police officers, firefighters, pilots, and ship crews talk on two-way radios. Cell phones use radio to connect to nearby cell towers.",
+      "Wi-Fi uses radio waves to connect computers and tablets to the internet. GPS receivers use radio signals from satellites to find their location. Radar uses radio waves to find airplanes and ships. Even remote controls and garage door openers send radio signals."
+    ], "from": [0]}
+  ],
+  "vocab": [
+    {"word": "radio wave", "meaning": "An invisible wave of energy that travels through the air and can carry messages."},
+    {"word": "wireless", "meaning": "Working without wires."},
+    {"word": "transmitter", "meaning": "A machine that sends out radio waves."},
+    {"word": "receiver", "meaning": "A machine that picks up radio waves and turns them into sounds or messages."},
+    {"word": "antenna", "meaning": "A metal rod or wire that sends or catches radio waves."},
+    {"word": "broadcast", "meaning": "To send a program out to many radios or TVs at the same time."},
+    {"word": "Morse code", "meaning": "A code that uses short and long signals, called dots and dashes, to stand for letters."}
+  ],
+  "teacherNote": "The page briefly mentions the Titanic sinking and focuses on the rescue. The page also notes that other inventors, such as Tesla and Popov, worked on radio at the same time, which can lead to a good class discussion about who gets credit for an invention.",
+  "photos": [
+    {"file": "radio-1.jpg", "alt": "Black-and-white photo of young Guglielmo Marconi sitting at a table behind his early radio equipment.", "caption": "Guglielmo Marconi sits with his early radio transmitter and receiver in about 1897.", "credit": "Unknown photographer", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Marconi_and_his_wireless_apparatus_1897.jpg"},
+    {"file": "radio-2.jpg", "alt": "President Franklin D. Roosevelt sitting at a desk behind several radio microphones labeled NBC, CBS, and MBS.", "caption": "President Franklin D. Roosevelt speaks to the nation on the radio in 1941.", "credit": "Office of War Information, National Museum of the U.S. Navy", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:FDR_Fireside_Chat_September_11,_1941.jpg"},
+    {"file": "radio-3.jpg", "alt": "Black-and-white photo of a young woman resting on a couch in a living room beside a large wooden radio cabinet.", "caption": "By 1926, radios were easy to use and looked like furniture, like this one in a Seattle home.", "credit": "Webster & Stevens, Museum of History & Industry", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Woman_listening_to_a_radio_in_her_living_room,_ca_1926_(MOHAI_5128).jpg"}
+  ],
+  "videos": [
+    {"title": "Guglielmo Marconi - The Inventor of the Radio | One Stop Science Shop | Da Vinci Kids", "url": "https://www.youtube.com/watch?v=cuUl-L2oFUI", "channel": "Da Vinci Kids", "about": "A short kids' video about Marconi and how he sent messages without wires.", "minutes": 2, "cite": "\"Guglielmo Marconi - The Inventor of the Radio | One Stop Science Shop | Da Vinci Kids.\" Da Vinci Kids. 2017."},
+    {"title": "Experiencing the Golden Years of Radio in the 1940s", "url": "https://www.youtube.com/watch?v=LLB56OJASn8", "channel": "Iowa PBS", "about": "A short clip about what it was like when families gathered to listen to the radio in the 1940s.", "minutes": 1, "cite": "\"Experiencing the Golden Years of Radio in the 1940s.\" Iowa PBS. 2017."}
+  ],
+  "sources": [
+    {"title": "Radio Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Radio", "level": "On level", "about": "Explains how radio waves, transmitters, and receivers work and the many ways we use radio today.", "cite": "\"Radio Facts for Kids.\" Kiddle."},
+    {"title": "Guglielmo Marconi Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Guglielmo_Marconi", "level": "On level", "about": "Tells Marconi's life story, from his attic experiments to the Titanic rescue and his Nobel Prize.", "cite": "\"Guglielmo Marconi Facts for Kids.\" Kiddle."},
+    {"title": "Guglielmo Marconi", "site": "History.com", "url": "https://www.history.com/articles/guglielmo-marconi", "level": "Challenging", "about": "Describes Marconi's inventions, the first signal across the Atlantic, radios on ships, and other inventors' claims.", "cite": "\"Guglielmo Marconi.\" History.com."},
+    {"title": "The Development of Radio", "site": "American Experience, PBS", "url": "https://www.pbs.org/wgbh/americanexperience/features/rescue-development-radio/", "level": "Challenging", "about": "A timeline of radio from early science to broadcasting, the Golden Age of Radio, and FM.", "cite": "\"The Development of Radio.\" American Experience, PBS."},
+    {"title": "8 Moments When Radio Helped Bring Americans Together", "site": "History.com", "url": "https://www.history.com/news/most-famous-historic-radio-broadcasts", "level": "Challenging", "about": "Describes famous radio broadcasts, from the first election results in 1920 to Roosevelt's fireside chats.", "cite": "\"8 Moments When Radio Helped Bring Americans Together.\" History.com."}
+  ],
+  "britannica": {"title": "radio", "kidsUrl": "https://kids.britannica.com/kids/article/radio/353693", "id": "353693", "pathSlug": "radio"}
+}

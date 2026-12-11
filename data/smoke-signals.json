@@ -1,0 +1,81 @@
+{
+  "unit": "communication",
+  "slug": "smoke-signals",
+  "name": "Smoke Signals",
+  "reason": "Long-distance messages",
+  "years": "Ancient times–today",
+  "startYear": -780,
+  "place": "Many places around the world, including China, Greece, and North America",
+  "intro": "Smoke signals are one of the oldest ways people have sent messages over long distances. Many cultures came up with the idea on their own, from soldiers on China's Great Wall to Native American nations on the Great Plains. By making smoke or fire on a high place, people could send a message much faster than a runner or rider could carry it.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. Many cultures around the world developed it on their own"},
+    {"label": "When", "value": "Ancient times; beacon fires were used in China by the 700s BCE"},
+    {"label": "Where", "value": "China, Greece, Sri Lanka, Australia, North and South America, and more"},
+    {"label": "Used", "value": "For thousands of years, and in special ways still today"},
+    {"label": "Led to", "value": "Signal towers, the optical telegraph, and secret codes"}
+  ],
+  "timeline": [
+    {"year": "700s BCE", "text": "In China, King You of Zhou lights false warning beacons, and his lords stop trusting the signals."},
+    {"year": "221 BCE", "text": "The Qin state unites China and joins older border walls into the first Great Wall."},
+    {"year": "About 150 BCE", "text": "The Greek historian Polybius creates a way to send letters of the alphabet using pairs of torches."},
+    {"year": "1368–1644", "text": "During the Ming dynasty, China builds thousands of watchtowers along the Great Wall."},
+    {"year": "Late 1700s", "text": "Claude Chappe builds a chain of signal towers with moving arms across France."},
+    {"year": "Today", "text": "Smoke is still used for special messages, such as announcing a new pope and calling for help in an emergency."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented smoke signals. Many cultures around the world came up with the idea on their own, long ago. In ancient China, soldiers lit fires on beacon towers to warn of enemy attacks. A story from the 700s BCE tells of King You of Zhou, who lit false beacons for fun. When a real attack came, no one trusted his signals.",
+      "In ancient Greece, around 150 BCE, the historian Polybius invented a clever system. He turned each Greek letter into a pair of numbers, and people showed the numbers by holding up torches. In North America, many Native American nations, including Plains nations such as the Arapaho, used smoke and fire signals. People in Sri Lanka, Aboriginal Australians, and the Yámana people of South America used smoke signals too."
+    ], "from": [0, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Before smoke signals, the only way to send a message far away was to send a person. Messengers on foot or on horseback were slow, and their trips could be dangerous. Sometimes a message never arrived. Smoke and fire signals were faster and safer.",
+      "People used smoke signals for many reasons. Soldiers used them to warn of danger, and communities used them to share news or call people together. Aboriginal Australians used smoke to announce that they were entering new lands or to plan meetings between hunting groups. The Yámana people used smoke to tell others about news such as a beached whale."
+    ], "from": [0, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A smoke signal sends a simple message that people far away can see. A person built a fire on a high place, such as a hilltop or tower. Burning damp grass made thick smoke. Covering and uncovering the fire made separate puffs of smoke.",
+      "Different signals could mean different things. On the Great Wall, more smoke signals meant more enemies were attacking. Aboriginal Australians changed the color of the smoke by burning wet or dry grass, and they also made different shapes, such as a column or a ball. Each Native American nation had its own system, so there was no single smoke code that everyone shared."
+    ], "from": [0, 1, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "People used smoke and fire signals for thousands of years. China used them on the Great Wall for many centuries. The first walls were built as early as the 600s BCE, and the most famous parts were built during the Ming dynasty, from 1368 to 1644. A general named Qi Jiguang helped build or strengthen more than 1,200 watchtowers.",
+      "Smoke signals are still used in special ways today. When cardinals in Vatican City vote for a new pope, they burn their ballots after each vote. The smoke tells the waiting crowd whether a new pope has been chosen. Soldiers use colored smoke to mark locations, and smoke devices can send a distress signal when someone is lost or in trouble."
+    ], "from": [0, 2]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Smoke signals were much faster than messengers. Messengers on foot or on horseback were slow, but smoke could be seen as soon as it rose into the sky. On the Great Wall, towers were built close together on high ground. That way, a warning could pass from tower to tower along the wall very quickly.",
+      "Smoke signals also kept people safer. A messenger crossing dangerous land could be caught or hurt. With smoke, the sender could stay in one place and still be seen far away. Still, smoke could be seen by everyone, including enemies, so people had to use signals that only their own side understood."
+    ], "from": [0, 1, 2, 3]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The biggest barrier smoke signals overcame was distance. People on hilltops and towers could share a warning with people far away without anyone traveling. They also beat the barrier of time, because a message could travel almost as fast as people could see it.",
+      "Smoke signals had limits, too. Messages were sometimes misunderstood, and false alarms could make people stop trusting the signals. For closer conversations, Plains nations often used sign language. An Arapaho chief named Little Raven said he could talk freely in sign language with many nations whose spoken languages he did not know."
+    ], "from": [0, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "The idea of passing signals from one high place to the next led to new inventions. In the late 1700s, Claude Chappe of France built a chain of signal towers. Each tower had three large moving arms that could show letters and numbers. Operators watched the next tower through a telescope and passed the message along. This optical telegraph was much faster than riders on horseback.",
+      "Polybius's torch system turned letters into numbers, and his \"Polybius square\" has been used in making secret codes. Later, the electric telegraph replaced signal towers. Even so, sailors and the military still use hand-held signal flags for short distances, and pilots use smoke to write messages in the sky."
+    ], "from": [0, 4]}
+  ],
+  "vocab": [
+    {"word": "signal", "meaning": "A sign, sound, or light that sends a message."},
+    {"word": "beacon", "meaning": "A fire or light set up on a high place as a signal or warning."},
+    {"word": "watchtower", "meaning": "A tall tower where guards look out for danger."},
+    {"word": "dynasty", "meaning": "A family of rulers who govern a country for a long time."},
+    {"word": "telegraph", "meaning": "A system for sending messages over long distances using signals."},
+    {"word": "code", "meaning": "A set of signals or symbols that stand for letters, words, or ideas."},
+    {"word": "BCE", "meaning": "\"Before the Common Era,\" the years before year 1. The bigger the number, the longer ago it was."}
+  ],
+  "teacherNote": "Smoke signals are often shown in old movies as one secret \"Indian code.\" This page explains instead that many Native American nations each had their own signal systems and names a specific nation (Arapaho). Some uses described are warnings of enemy attacks, with no violence shown. The video was made for National History Day researchers; please preview it before sharing.",
+  "photos": [
+    {"file": "smoke-signals-1.jpg", "alt": "The worn, earthen remains of an old beacon tower on a dry, grassy hill under a pale blue sky.", "caption": "The remains of an old beacon tower along the Great Wall of China. Soldiers lit smoke and fire here to warn of attacks.", "credit": "danmairen", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Great_Wall_Beacon_Tower_-_panoramio.jpg"},
+    {"file": "smoke-signals-2.jpg", "alt": "White smoke rising from a thin chimney on a rooftop behind a stone statue.", "caption": "White smoke rises from a chimney at the Vatican in 1963 to announce that a new pope has been chosen.", "credit": "David Lees", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:White_smoke_from_the_Sistine_Chapel.jpg"},
+    {"file": "smoke-signals-3.jpg", "alt": "A square stone platform with steps up the middle, standing in front of a tall, rocky mountain.", "caption": "A stone smoke-signal station on Jeju Island, South Korea, shows that people in many lands used smoke to send messages.", "credit": "Bernard Gagnon", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Sanbang_Yeondae_Smoke-Signal_Station_01.jpg"}
+  ],
+  "videos": [
+    {"title": "Did American Indians Really Use Smoke Signals?", "url": "https://www.youtube.com/watch?v=xwOLgxfgjJM", "channel": "SmithsonianNMAI", "about": "A video from the Smithsonian's National Museum of the American Indian, made for National History Day students, about this question and the museum resources that can help answer it.", "minutes": 5, "cite": "\"Did American Indians Really Use Smoke Signals?\" SmithsonianNMAI. 2020."}
+  ],
+  "sources": [
+    {"title": "Smoke signal Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Smoke_signal", "level": "On level", "about": "Describes how smoke signals were used in China, Greece, North America, Australia, and other places, and how they are used today.", "cite": "\"Smoke signal Facts for Kids.\" Kiddle."},
+    {"title": "Ancient China: The Great Wall", "site": "Ducksters", "url": "https://www.ducksters.com/history/china/great_wall_of_china.php", "level": "On level", "about": "Explains how the Great Wall was built and how soldiers used beacon towers and smoke signals to warn of attacks.", "cite": "\"Ancient China: The Great Wall.\" Ducksters."},
+    {"title": "Great Wall of China Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Great_Wall_of_China", "level": "On level", "about": "Covers the history of the Great Wall and its towers, where guards sent messages with smoke or fire.", "cite": "\"Great Wall of China Facts for Kids.\" Kiddle."},
+    {"title": "Smoke Signals", "site": "The Telecommunications History Group", "url": "https://www.telcomhistory.org/buildingSmokeSignals.html", "level": "Challenging", "about": "Explains how Plains nations, including the Arapaho, communicated using smoke signals, beacon fires, and sign language.", "cite": "\"Smoke Signals.\" The Telecommunications History Group."},
+    {"title": "Semaphore line Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Semaphore_line", "level": "On level", "about": "Describes the signal towers of the late 1700s that passed messages from tower to tower, before the electric telegraph.", "cite": "\"Semaphore line Facts for Kids.\" Kiddle."}
+  ],
+  "britannica": {"title": "signaling", "kidsUrl": "https://kids.britannica.com/students/article/signaling/277060", "id": "277060", "pathSlug": "signaling"}
+}

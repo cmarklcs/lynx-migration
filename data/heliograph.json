@@ -1,0 +1,81 @@
+{
+  "unit": "communication",
+  "slug": "heliograph",
+  "name": "The Heliograph",
+  "reason": "Long-distance messages",
+  "years": "1869",
+  "startYear": 1869,
+  "place": "Karachi, British India (now Pakistan)",
+  "intro": "A heliograph is a mirror on a stand that flashes sunlight to send messages far away. The flashes stand for the dots and dashes of Morse code. Henry Christopher Mance perfected it in 1869, and armies used it to send messages across deserts and mountains where there were no telegraph wires.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "Henry Christopher Mance"},
+    {"label": "When", "value": "1869"},
+    {"label": "Where", "value": "Karachi, in British India (now Pakistan)"},
+    {"label": "Used", "value": "1870s to the mid-1900s; some people still use them for fun today"},
+    {"label": "Led to", "value": "Handheld rescue signal mirrors, fire lookout signals"}
+  ],
+  "timeline": [
+    {"year": "1821", "text": "Scientist Carl Friedrich Gauss invents the heliotrope, a mirror tool that helps people measure land."},
+    {"year": "1869", "text": "Henry Christopher Mance perfects the heliograph while working in Karachi."},
+    {"year": "1875", "text": "The British army in India approves the heliograph for use."},
+    {"year": "1878", "text": "The U.S. Army sets up a 140-mile heliograph line in Montana."},
+    {"year": "1886", "text": "The U.S. Army builds a network of heliograph stations on mountains in Arizona and New Mexico."},
+    {"year": "1940s", "text": "During World War II, pilots who crashed used small signal mirrors to flash for rescue."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "People flashed sunlight with shiny objects long before the heliograph. Ancient Greek soldiers may have used polished shields to send signals. In 1821, a German scientist named Carl Friedrich Gauss invented the heliotrope. It used a mirror to send a beam of sunlight to people measuring land far away.",
+      "Henry Christopher Mance was a British man working in Karachi, a city in British India. In 1869, he perfected the heliograph. He added a mirror that could tilt quickly to flash Morse code. In 1875, the British army in India approved his invention."
+    ], "from": [2, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Armies needed to send messages quickly over long distances. The electric telegraph was fast, but it needed long wires on poles. In wild or far-off places, there often were no wires. Enemies could also cut telegraph wires.",
+      "The heliograph needed no wires at all. It was cheap, light, and easy to carry. It did not need batteries, and one trained person could run it. All it needed was sunshine and a clear view to the next station."
+    ], "from": [2, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A heliograph is a mirror on a tripod, a stand with three legs. The operator aims the mirror so it reflects sunlight toward a faraway station. Then the operator presses a key that tilts the mirror. Each press makes a flash of light.",
+      "A short flash means a dot, and a long flash means a dash. These dots and dashes spell words in Morse code. Trained teams could send about 12 to 15 words per minute. When the sun was behind the operator, a second mirror helped bounce the light the right way."
+    ], "from": [0, 1, 2, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "The heliograph was first used by an army in 1877. The British army used it in India, Afghanistan, and southern Africa. In the United States, the army used it in the Southwest, where the weather was hot, dry, and sunny. In 1886, the U.S. Army used heliographs in its campaign to make the Apache leader Geronimo surrender.",
+      "Over time, radio took the place of the heliograph. Still, the British army kept heliograph equipment into the 1960s. The U.S. Forest Service used heliographs at fire lookout stations for more than 50 years. Some people still send heliograph messages for fun today."
+    ], "from": [1, 2, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before the heliograph, soldiers often sent messages by waving signal flags. Flags could not be seen from very far away. A heliograph's flash could be seen from much farther than a flag. It was also quick to set up, and messages could be kept fairly secret.",
+      "Heliograph stations were usually 25 to 50 miles apart. A bigger mirror could send light even farther. The longest heliograph message on record went 183 miles, between mountains in Colorado and Utah. That is farther than flags could ever reach."
+    ], "from": [0, 1, 2, 3]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The heliograph helped people overcome distance and rough land. Stations sat on mountaintops, so the flashes could pass over deserts and valleys. In 1886, the U.S. Army had 23 stations in Arizona and New Mexico, each about 25 miles from the next. Workers carried supplies up to the stations on mules.",
+      "The heliograph also got around the problem of missing wires. Soldiers could set it up quickly almost anywhere. But it had limits of its own. It did not work well on cloudy days or at night, so armies kept flags and lamps as backups."
+    ], "from": [0, 1, 2, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "The heliograph led to small signal mirrors that people carry for emergencies. During World War II, pilots who crashed used handheld mirrors to flash signals to rescuers. Rescuers in planes and ships could spot the bright flashes from far away. These handheld signal mirrors came straight from the heliograph idea.",
+      "The idea of flashing light to send messages also stayed useful. Fire lookouts used heliographs to report wildfires in forests. Armies also used signal lamps, which could flash Morse code at night when the sun was gone."
+    ], "from": [2, 3]}
+  ],
+  "vocab": [
+    {"word": "reflect", "meaning": "To bounce light back, the way a mirror does."},
+    {"word": "Morse code", "meaning": "A code that uses short and long signals, called dots and dashes, to stand for letters."},
+    {"word": "tripod", "meaning": "A stand with three legs that holds something steady."},
+    {"word": "station", "meaning": "A place where people send and receive messages."},
+    {"word": "operator", "meaning": "A person who works a machine or device."},
+    {"word": "telegraph", "meaning": "A system that sends coded messages over long distances, often with electric wires."},
+    {"word": "campaign", "meaning": "A series of planned actions by an army to reach a goal."}
+  ],
+  "teacherNote": "This page mentions that armies used the heliograph in wars, including the U.S. Army's 1886 campaign against the Apache leader Geronimo. It is described briefly with no violence; teachers may want to give context about the Apache Wars. The photos show soldiers with signaling equipment only.",
+  "photos": [
+    {"file": "heliograph-1.jpg", "alt": "A round mirror on a metal tripod, with a second ring-shaped sight on an arm, in a museum.", "caption": "This Mance heliograph was used by the Portuguese army starting in 1880.", "credit": "Adolfobrigido", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Heli%C3%B3grafo_de_Mance._Utilizado_por_Ej%C3%A9rcito_portugu%C3%A9s_en_1880.jpg"},
+    {"file": "heliograph-2.jpg", "alt": "Old black-and-white photo of three U.S. soldiers standing around two tripods with square mirrors; two are writing on paper.", "caption": "U.S. Army signal soldiers practice with a heliograph in 1898. Two of them write down the message.", "credit": "From The Cosmopolitan magazine, 1898", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:AmericanHelio1898.jpg"},
+    {"file": "heliograph-3.jpg", "alt": "A small square steel mirror with a sighting hole, lying on a cloth pouch next to a small aiming stick.", "caption": "Small signal mirrors like this one were put in emergency kits in World War II so pilots could flash for rescue.", "credit": "Heliograph (Wikimedia user)", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Signal_Mirror_British_Dinghy_Heliograph_4inch_1943.jpg"}
+  ],
+  "videos": [
+    {"title": "The Heliograph (4K)", "url": "https://www.youtube.com/watch?v=Rsrj1xzUsH4", "channel": "Grand Illusions", "about": "A short video showing a real heliograph and how its mirror flashes sunlight to send a message.", "minutes": 2, "cite": "\"The Heliograph (4K).\" Grand Illusions. 2022."},
+    {"title": "Heliograph: Mance Mark V", "url": "https://www.youtube.com/watch?v=paEyVKJNIYs", "channel": "rafowell", "about": "A very short look at a British Mance heliograph set up with two mirrors.", "minutes": 1, "cite": "\"Heliograph: Mance Mark V.\" rafowell. 2012."}
+  ],
+  "sources": [
+    {"title": "Fort Bowie Ruins Tour - Stop 8", "site": "National Park Service", "url": "https://www.nps.gov/places/fort-bowie-ruins-tour-stop-8.htm", "level": "On level", "about": "A short page about the heliograph station on Bowie Peak in Arizona and how its flashes matched Morse code.", "cite": "\"Fort Bowie Ruins Tour - Stop 8.\" Fort Bowie National Historic Site, National Park Service."},
+    {"title": "The Heliograph", "site": "National Park Service", "url": "https://www.nps.gov/fobo/learn/historyculture/the-heliograph.htm", "level": "Challenging", "about": "Explains how the heliograph worked and how the U.S. Army used it in Arizona and New Mexico in 1886.", "cite": "\"The Heliograph.\" Fort Bowie National Historic Site, National Park Service."},
+    {"title": "Light Conversation: The Heliograph", "site": "HistoryNet", "url": "https://historynet.com/light-conversation-heliograph/", "level": "Challenging", "about": "Tells the history of the heliograph from ancient mirror signals to its use by armies and fire lookouts.", "cite": "\"Light Conversation: The Heliograph.\" HistoryNet."},
+    {"title": "Heliograph", "site": "Royal Signals Museum", "url": "https://royal-signals.org.uk/Datasheets/Heliograph.php", "level": "Challenging", "about": "Describes how the heliograph was invented, how it works, how far it could send messages, and its strengths and weaknesses.", "cite": "\"Heliograph.\" Royal Signals Museum."}
+  ],
+  "britannica": null
+}

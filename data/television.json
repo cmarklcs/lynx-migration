@@ -1,0 +1,83 @@
+{
+  "unit": "communication",
+  "slug": "television",
+  "name": "Television",
+  "reason": "Sound & broadcasting",
+  "years": "1920s",
+  "startYear": 1925,
+  "place": "London, England, and San Francisco, California",
+  "intro": "Television sends moving pictures and sound from one place to many screens at the same time. In the 1920s, John Logie Baird in England and Philo Farnsworth in the United States built some of the first working TV systems. By 1960, about 9 out of 10 American homes had a TV.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. John Logie Baird built early mechanical TV, and Philo Farnsworth built the first all-electronic TV."},
+    {"label": "When", "value": "1925–1927"},
+    {"label": "Where", "value": "London, England, and San Francisco, California"},
+    {"label": "Used", "value": "The 1920s to today"},
+    {"label": "Led to", "value": "Color TV, cable and satellite TV, VCRs, high-definition TV, and streaming video"}
+  ],
+  "timeline": [
+    {"year": "1884", "text": "Paul Nipkow in Germany invents a spinning disk that scans pictures line by line."},
+    {"year": "1926", "text": "John Logie Baird shows moving pictures of faces to scientists in London."},
+    {"year": "1927", "text": "Philo Farnsworth sends the first image with his all-electronic TV in San Francisco."},
+    {"year": "1939", "text": "NBC broadcasts the opening of the New York World's Fair and starts regular TV service."},
+    {"year": "1960", "text": "About 90 percent of American homes have a TV."},
+    {"year": "1969", "text": "About 720 million people around the world watch the Moon landing live on TV."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "Television had no single inventor. Many people added ideas over about 50 years. In 1884, Paul Nipkow in Germany invented a spinning disk with holes that scanned a picture line by line. Later inventors used his idea to build the first TVs.",
+      "John Logie Baird was an inventor from Scotland. On October 2, 1925, his machine sent a TV picture of a dummy's head named \"Stooky Bill.\" On January 26, 1926, he showed moving pictures of faces to scientists in London. Baird's TV was mechanical, which means it used spinning parts.",
+      "Philo Farnsworth grew up on a farm in Idaho. When he was 14, he watched rows being plowed in a field. That gave him the idea to build a picture out of lines, one row at a time. On September 7, 1927, his all-electronic TV sent its first picture in San Francisco. It was a simple straight line."
+    ], "from": [0, 1, 2, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "By the 1920s, radio could carry voices and music into people's homes. But radio could only send sound. Inventors wanted to send pictures through the air, too. They dreamed of letting people see faraway events as they happened.",
+      "Farnsworth worked on his idea for six years, from age 14 until his first picture in 1927. His father died in 1924, so he also had to help support his family. Baird kept working, too, and soon sent TV pictures across the Atlantic Ocean in 1928."
+    ], "from": [1, 2, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A TV camera turns a picture into a signal, one line at a time. The signal travels to people's homes. A TV set turns the signal back into a picture and sound. The lines change so fast that our eyes see a moving picture.",
+      "At first, TV signals traveled through the air as radio waves. Antennas on houses caught the signals. Later, signals also came through cables, from satellites in space, and over the internet. Today's TV pictures are made of tiny dots of light called pixels."
+    ], "from": [0, 1, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Television has been used for almost 100 years, and it is still used today. In 1936, the BBC in Britain began the world's first regular TV broadcasts. In 1939, NBC began regular TV service in the United States. In 1940, only a few hundred TV sets were in use in America.",
+      "After World War II, TV grew very fast. In 1953, 53 percent of American homes had a TV. By 1960, 90 percent did. Color TV, cable, VCRs, and high-definition TV came later. Today, many people watch TV shows on phones, tablets, and laptops, too."
+    ], "from": [0, 3, 4]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before television, families listened to news and shows on the radio. In 1940, more than 80 percent of American homes had a radio. Radio let people hear an event, but they had to imagine what it looked like.",
+      "Television let people see and hear events at the same moment. By the late 1950s, TV had replaced radio as the main way families had fun at home. By 1963, more Americans got their news from TV than from newspapers. Leaders could now speak to the whole country face to face."
+    ], "from": [3, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Television helped people overcome the barrier of distance. People could watch a baseball game, a parade, or a president's speech without leaving home. In 1960, Americans watched the first TV debates between two presidential candidates.",
+      "TV also connected people around the world. In 1962, the Telstar satellite carried live TV pictures across the ocean for the first time. On July 20, 1969, about 720 million people watched astronauts land on the Moon live. People in many countries shared the same moment together."
+    ], "from": [3, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Television led to many new inventions. Color TV became common in American homes in the 1960s. Cable TV and satellite TV brought many more channels. VCRs let people record shows and watch them later.",
+      "Later, TV pictures became digital and much sharper, with high-definition and 4K screens. Old TVs used big glass tubes, but new TVs have thin, flat screens. Today, smart TVs connect to the internet, so people can stream shows whenever they want."
+    ], "from": [0, 3]}
+  ],
+  "vocab": [
+    {"word": "television", "meaning": "A machine that receives moving pictures and sound sent from far away. The name means \"seeing from far away.\""},
+    {"word": "mechanical", "meaning": "Working with moving parts, like gears, wheels, or spinning disks."},
+    {"word": "electronic", "meaning": "Working by controlling tiny bits of electricity, without moving parts."},
+    {"word": "signal", "meaning": "Energy, like radio waves, that carries a message or picture from one place to another."},
+    {"word": "broadcast", "meaning": "To send a program out to many TVs or radios at the same time."},
+    {"word": "pixel", "meaning": "One of the tiny dots of light that make up a picture on a screen."},
+    {"word": "satellite", "meaning": "A machine sent into space that circles Earth and can pass signals from place to place."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "television-1.jpg", "alt": "A tall wooden television cabinet with a small, rounded screen near the top and knobs below.", "caption": "This RCA television set was made around 1939, when regular TV broadcasts began in the United States.", "credit": "MusikAnimal", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:RCA_TRK-9_television.jpg"},
+    {"file": "television-2.jpg", "alt": "Black-and-white photo of a family sitting on the floor of their living room watching a small television on legs.", "caption": "A family gathers to watch television at home in 1958.", "credit": "Evert F. Baumgardner, National Archives and Records Administration", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Family_watching_television_1958_cropped2.jpg"},
+    {"file": "television-3.jpg", "alt": "Black-and-white portrait of a young man with combed-back hair wearing a suit and tie.", "caption": "Philo Farnsworth in 1924, a few years before his electronic TV sent its first picture.", "credit": "Unknown photographer (yearbook photo)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Philo_Farnsworth_1924.jpg"}
+  ],
+  "videos": [
+    {"title": "Invention of Television | Who Invented The First TV? | Evolution of Television | The Dr. Binocs Show", "url": "https://www.youtube.com/watch?v=LV6r-RYVq7g", "channel": "Peekaboo Kidz", "about": "A cartoon explainer about the inventors of television and how TVs changed over time.", "minutes": 6, "cite": "\"Invention of Television | Who Invented The First TV? | Evolution of Television | The Dr. Binocs Show.\" Peekaboo Kidz. 2023."},
+    {"title": "The World's First TV! Baird and Farnsworth's Inventions", "url": "https://www.youtube.com/watch?v=_AjeTguT8-Q", "channel": "WYS by Adam Lash", "about": "A very short video about Baird's first public TV demonstration and Farnsworth's electronic TV.", "minutes": 2, "cite": "\"The World's First TV! Baird and Farnsworth's Inventions.\" WYS by Adam Lash. 2025."}
+  ],
+  "sources": [
+    {"title": "Television Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Television", "level": "On level", "about": "Covers early TV inventors, how TV signals reach homes, color TV, and today's flat screens and smart TVs.", "cite": "\"Television Facts for Kids.\" Kiddle."},
+    {"title": "Philo Farnsworth Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Philo_Farnsworth", "level": "On level", "about": "Tells the life story of the Idaho farm boy who invented the first all-electronic television.", "cite": "\"Philo Farnsworth Facts for Kids.\" Kiddle."},
+    {"title": "John Logie Baird Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/John_Logie_Baird", "level": "On level", "about": "Tells how the Scottish inventor showed the first working television in London.", "cite": "\"John Logie Baird Facts for Kids.\" Kiddle."},
+    {"title": "Who Invented Television?", "site": "History.com", "url": "https://www.history.com/articles/who-invented-television", "level": "Challenging", "about": "Explains how many inventors built mechanical and electronic TV and how TV spread to American homes.", "cite": "\"Who Invented Television?\" History.com."},
+    {"title": "TV Milestones", "site": "American Experience, PBS", "url": "https://www.pbs.org/wgbh/americanexperience/features/bigdream-tv-milestones/", "level": "Challenging", "about": "A timeline of important moments in TV history, from 1927 to the 1990s.", "cite": "\"TV Milestones.\" American Experience, PBS."}
+  ],
+  "britannica": {"title": "television", "kidsUrl": "https://kids.britannica.com/kids/article/television/353844", "id": "353844", "pathSlug": "television"}
+}

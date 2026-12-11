@@ -1,0 +1,81 @@
+{
+  "unit": "communication",
+  "slug": "postal-system",
+  "name": "The Postal System",
+  "reason": "Long-distance messages",
+  "years": "About 2400 BCE–today",
+  "startYear": -2400,
+  "place": "Ancient Egypt, Persia, and Rome; later the United States",
+  "intro": "A postal system is a way to carry letters and packages from one place to another. Ancient rulers in Egypt, Persia, and Rome used messengers and relay riders to send their messages. Today, the United States Postal Service delivers mail to every corner of the country.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor; built by ancient Egypt, Persia, and Rome, and later improved by people like Benjamin Franklin"},
+    {"label": "When", "value": "As early as about 2400 BCE"},
+    {"label": "Where", "value": "Ancient Egypt, Persia, and Rome; the U.S. Post Office began in 1775"},
+    {"label": "Used", "value": "Thousands of years, up to today"},
+    {"label": "Led to", "value": "Postage stamps, airmail, mail-order shopping, and ZIP Codes"}
+  ],
+  "timeline": [
+    {"year": "About 2400 BCE", "text": "Royal messengers carry letters for the pharaohs of ancient Egypt."},
+    {"year": "About 500 BCE", "text": "Persian riders carry messages along the Royal Road, which stretches about 1,700 miles."},
+    {"year": "1775", "text": "The Continental Congress names Benjamin Franklin the first Postmaster General on July 26."},
+    {"year": "1840", "text": "Great Britain sells the Penny Black, the world's first postage stamp."},
+    {"year": "1860–1861", "text": "Pony Express riders carry mail between Missouri and California."},
+    {"year": "1963", "text": "The U.S. Post Office starts using ZIP Codes on July 1."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented the postal system. Royal messengers carried letters for the pharaohs of Egypt as early as 2400 BCE. In ancient China, the Han dynasty set up mail systems in the 100s BCE. In Persia, King Darius the Great built the famous Royal Road, which stretched about 1,700 miles. Later, the Roman emperor Augustus organized a courier system called the cursus publicus.",
+      "In America, Benjamin Franklin became a leader of the colonial mail in 1753. On July 26, 1775, the Second Continental Congress made him the first Postmaster General. This was the beginning of the Post Office Department. Today it is called the United States Postal Service."
+    ], "from": [0, 1, 4]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Ancient rulers needed to send orders and news across their huge empires. The Persian Empire stretched over 3,000 miles from east to west, so a king could not travel everywhere himself. Riders on the Royal Road carried his messages instead. Roman leaders used their courier system for the same reason.",
+      "In the American colonies, people at first had to ask friends, merchants, or travelers to carry their letters. The leaders of the new nation wanted a better way for people to share news and ideas. They believed that free sharing of news was important for a democracy."
+    ], "from": [0, 1, 4]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A postal system picks up letters and packages and carries them to the right address. Long ago, riders on horseback carried mail along roads called post roads. They stopped at posting houses to change to fresh horses. This way, the mail could keep moving fast.",
+      "Today, mail travels by truck, train, and airplane. People pay for delivery by putting a postage stamp on the envelope. Machines sort the letters, and mail carriers bring them to homes and businesses."
+    ], "from": [0, 2, 4]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Postal systems have been used for more than 4,000 years, and we still use them today. The U.S. Postal Service has delivered mail for about 250 years. It grew from 75 post offices along the East Coast to more than 30,000 locations. Even with email and phones, people still mail letters, cards, and packages."
+    ], "from": [0, 4]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before postal systems, a person had to carry a message all the way by himself. Relay riders made mail much faster because fresh riders and horses took turns. The Pony Express used this idea in 1860. Its riders carried mail from Missouri to California in about 10 days, less than half the time of a stagecoach.",
+      "Stamps made mail easier too. Before stamps, the person who received a letter usually had to pay for it. In 1840, Great Britain began selling the Penny Black, so the sender paid ahead of time. The United States printed its first stamps in 1847. One showed Benjamin Franklin, and one showed George Washington."
+    ], "from": [2, 3, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The postal system helped people beat the barrier of distance. Families who lived far apart could stay in touch through letters. Pony Express riders crossed about 1,900 miles of plains, deserts, and mountains. They rode through hot summers and icy winters to keep the mail moving.",
+      "Mail also helped people who lived far from towns. In 1896, Rural Free Delivery began bringing mail straight to farm families. Before that, many farmers had to travel long distances to pick up their mail. A law in 1792 also let newspapers travel through the mail for very little money, so news could reach everyone."
+    ], "from": [3, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "The postal system led to many new inventions and services. Postage stamps and ZIP Codes both came from the mail. ZIP Codes began on July 1, 1963, to help sort the growing piles of mail. Parcel Post began in 1913, and it helped mail-order companies like Sears sell goods across the country.",
+      "Mail even helped airplanes grow. U.S. airmail service began on May 15, 1918, between New York and Washington, D.C. Early airlines depended on money from carrying the mail until more passengers began to fly."
+    ], "from": [4]}
+  ],
+  "vocab": [
+    {"word": "courier", "meaning": "A messenger who carries letters or packages."},
+    {"word": "relay", "meaning": "A system where one person or horse hands off to a fresh one to keep going fast."},
+    {"word": "postage", "meaning": "The money paid to send something by mail."},
+    {"word": "Postmaster General", "meaning": "The person in charge of a country's whole mail system."},
+    {"word": "empire", "meaning": "A large group of lands ruled by one leader or government."},
+    {"word": "rural", "meaning": "Out in the country, away from towns and cities."},
+    {"word": "BCE", "meaning": "\"Before the Common Era.\" It means years before the year 1. Bigger BCE numbers are longer ago."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "postal-system-1.jpg", "alt": "An old brown postage stamp showing a drawing of Benjamin Franklin in an oval frame, marked 5 cents.", "caption": "This 5-cent stamp of Benjamin Franklin was one of the first two U.S. postage stamps, printed in 1847.", "credit": "United States Post Office Department", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Stamp_US_1847_5c-Benjamin_Franklin.jpg"},
+    {"file": "postal-system-2.jpg", "alt": "Black-and-white photo of a young man in a wide hat sitting on a horse, with a woman in a shawl standing beside it.", "caption": "Frank E. Webner was a Pony Express rider around 1861.", "credit": "Unknown photographer, U.S. National Archives", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:%22Frank_E._Webner,_pony_express_rider,%22_ca._1861_-_NARA_-_513351.jpg"},
+    {"file": "postal-system-map.png", "map": true, "alt": "Map of the western United States with a red line from St. Joseph, Missouri, through Salt Lake City to Sacramento, California.", "caption": "The Pony Express route ran from St. Joseph, Missouri, to Sacramento, California.", "credit": "Jkan997", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Pony_Express_Route.svg"}
+  ],
+  "videos": [
+    {"title": "Benjamin Franklin, America's postmaster", "url": "https://www.youtube.com/watch?v=Rl9FfWN5Vyc", "channel": "NationalMallNPS", "about": "A National Park Service ranger tells how Benjamin Franklin became the first postmaster of the United States.", "minutes": 2, "cite": "\"Benjamin Franklin, America's postmaster.\" NationalMallNPS. 2020."},
+    {"title": "Pony Express For Kids | Bedtime History", "url": "https://www.youtube.com/watch?v=A-SHnPA6AIw", "channel": "Bedtime History", "about": "A calm story about the Pony Express riders and how they carried mail across the West.", "minutes": 6, "cite": "\"Pony Express For Kids | Bedtime History.\" Bedtime History. 2018."}
+  ],
+  "sources": [
+    {"title": "Post office Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Post_office", "level": "On level", "about": "Explains early mail systems in Egypt, Persia, China, and Rome, and how post riders changed horses.", "cite": "\"Post office Facts for Kids.\" Kiddle."},
+    {"title": "Ancient Mesopotamia: Persian Empire", "site": "Ducksters", "url": "https://www.ducksters.com/history/mesopotamia/persian_empire.php", "level": "On level", "about": "Describes the Persian Empire, its postal system, and the Royal Road built by Darius the Great.", "cite": "\"Ancient Persia: Persian Empire.\" Ducksters."},
+    {"title": "Postage stamp Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Postage_stamp", "level": "On level", "about": "Tells how Rowland Hill and the Penny Black changed who paid for mail, and about the first U.S. stamps.", "cite": "\"Postage stamp Facts for Kids.\" Kiddle."},
+    {"title": "History: Pony Express", "site": "Ducksters", "url": "https://www.ducksters.com/history/westward_expansion/pony_express.php", "level": "On level", "about": "Covers the Pony Express route, riders, stations, and why the telegraph replaced it.", "cite": "\"Westward Expansion: Pony Express.\" Ducksters."},
+    {"title": "The United States Postal Service: An American History", "site": "United States Postal Service", "url": "https://about.usps.com/publications/pub100.pdf", "level": "Challenging", "about": "The Postal Service's own history, from Benjamin Franklin to ZIP Codes, airmail, and Rural Free Delivery.", "cite": "\"The United States Postal Service: An American History.\" United States Postal Service. 2025."}
+  ],
+  "britannica": {"title": "postal service", "kidsUrl": "https://kids.britannica.com/kids/article/postal-service/399568", "id": "399568", "pathSlug": "postal-service"}
+}

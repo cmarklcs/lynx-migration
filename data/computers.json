@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "computers",
+  "name": "Computers",
+  "reason": "Electronic & digital",
+  "years": "1940s–today",
+  "startYear": 1946,
+  "place": "United States and Switzerland",
+  "intro": "The first electronic computers were giant machines built in the 1940s to solve math problems. In 1969, scientists linked computers together so they could send messages to each other. That network grew into the internet, which now lets billions of people send email, visit websites, and talk to each other in seconds.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. Important people include John Mauchly and J. Presper Eckert (ENIAC), Ray Tomlinson (email), Vint Cerf and Bob Kahn (internet rules), and Tim Berners-Lee (World Wide Web)."},
+    {"label": "When", "value": "1946 (ENIAC), 1969 (first computer network message), 1971 (email), 1989 (World Wide Web)"},
+    {"label": "Where", "value": "United States, and CERN in Switzerland (the Web)"},
+    {"label": "Used", "value": "1946 to today"},
+    {"label": "Led to", "value": "Email, the World Wide Web, smartphones, text messages, and social media"}
+  ],
+  "timeline": [
+    {"year": "1946", "text": "ENIAC, one of the first electronic computers, is finished. It fills a whole room."},
+    {"year": "1969", "text": "On October 29, a computer at UCLA sends the first message over ARPANET, an early computer network."},
+    {"year": "1971", "text": "Ray Tomlinson sends the first network email and uses the @ sign in email addresses."},
+    {"year": "1974", "text": "Vint Cerf and Bob Kahn share their plan for the rules that let different networks connect."},
+    {"year": "1989", "text": "Tim Berners-Lee invents the World Wide Web at CERN."},
+    {"year": "1993", "text": "CERN makes the Web free for everyone to use."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "Computers have no single inventor. One of the first electronic computers was called ENIAC. John Mauchly and J. Presper Eckert designed it, and it was built from 1943 to 1946. Programmers like Betty Snyder and Betty Jean Jennings set it up to solve problems.",
+      "Many other people turned computers into a way to communicate. In 1969, scientists in the United States built ARPANET, a network that linked computers together. In 1971, Ray Tomlinson sent the first email between computers on that network. In 1974, Vint Cerf and Bob Kahn shared their plan for the rules that became the internet. Then, in 1989, Tim Berners-Lee invented the World Wide Web at CERN, a science lab in Europe."
+    ], "from": [0, 1, 2, 3, 4]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "ENIAC was not built for sending messages. During World War II, the U.S. Army wanted a machine to do hard math very fast. But the war ended before ENIAC was finished. Scientists soon used computers for many other jobs.",
+      "In the 1960s, government scientists wanted computers in different places to share information. Leaders also worried that an attack could knock out the telephone system. They wanted another way to communicate. Later, Tim Berners-Lee created the Web so scientists around the world could share information easily."
+    ], "from": [0, 3, 4]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "The internet connects millions of computers around the world. When you send a message, the internet breaks it into small pieces called packets. Each packet can take its own path through the network. When the packets arrive, the computer puts them back together.",
+      "Email works this way, too. Your email program packages your message, and a mail server sends it across the internet. Another mail server puts it in the other person's inbox. This usually takes just a few seconds. The World Wide Web uses the internet to share pages of words, pictures, and videos."
+    ], "from": [1, 2, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "ENIAC was turned off for good on October 2, 1955. But computers kept getting smaller, faster, and cheaper. Early computers filled whole rooms. Today, a phone in your pocket is a powerful computer.",
+      "The internet has been growing since 1969, and people use it more than ever. In the 1990s, free email accounts made email popular with everyday families. Around 2015, more people went online with smartphones than with other kinds of computers. By 2023, nearly two out of every three people on Earth used the internet."
+    ], "from": [0, 1, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before email, people wrote letters on paper and waited for the mail to carry them. A letter had to travel by truck, train, ship, or plane. Email can cross the world in just a few seconds. One email can also go to many people at once.",
+      "The Web made it easy to share information with everyone. Tim Berners-Lee first built it so scientists could share their work. Now anyone with an internet connection can read, watch, and share information. Today, more than 300 billion emails are sent every day."
+    ], "from": [1, 2, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The internet helped people overcome the barriers of distance and time. A message can reach someone on the other side of the world almost instantly. Families who live far apart can share photos and news every day. Scientists in different countries can work together on the same project.",
+      "It also helped with cost. In the 1990s, companies began giving out free email accounts. CERN made the Web free for everyone in 1993, so anyone could build a website. Phones with internet access let people go online almost anywhere."
+    ], "from": [1, 2, 3, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Computers and the internet led to many new ways to communicate. The first text message was sent in 1992. In 1996, a phone called the Nokia 9000 Communicator became the first phone that could go online. Smartphones now put email, the Web, and video in our pockets.",
+      "The internet also led to social media, online shopping, and video websites. In the 2000s, sites like Facebook and Instagram let people share their lives with friends. Today, computers are even used to build artificial intelligence, or AI, programs."
+    ], "from": [2, 3]}
+  ],
+  "vocab": [
+    {"word": "computer", "meaning": "A machine that follows instructions to store and work with information."},
+    {"word": "network", "meaning": "A group of computers connected so they can share information."},
+    {"word": "internet", "meaning": "A worldwide network that connects millions of computers."},
+    {"word": "email", "meaning": "Short for \"electronic mail.\" A message sent from one computer or device to another over a network."},
+    {"word": "World Wide Web", "meaning": "All the websites and pages people can visit using the internet."},
+    {"word": "packet", "meaning": "A small piece of a message that travels across the internet."},
+    {"word": "server", "meaning": "A computer that stores information and sends it to other computers when they ask for it."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "computers-1.jpg", "alt": "Black-and-white photo of a long room filled with tall panels of wires and switches, with a man and a woman working on the machine.", "caption": "Glen Beck and Betty Snyder program ENIAC, one of the first electronic computers.", "credit": "U.S. Army", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Glen_Beck_and_Betty_Snyder_program_the_ENIAC_in_building_328_at_the_Ballistic_Research_Laboratory.jpg"},
+    {"file": "computers-2.jpg", "alt": "A black computer cube, monitor, and keyboard in a museum case, with a handwritten sticker on the computer.", "caption": "Tim Berners-Lee used this computer at CERN as the world's first web server. The sticker tells people not to turn it off.", "credit": "Coolcaesar", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:First_Web_Server.jpg"},
+    {"file": "computers-3.jpg", "alt": "A hand-drawn diagram of four circles connected by lines, labeled UCLA, SRI, UCSB, and Utah, with the title The ARPA Network, Dec 1969.", "caption": "This drawing shows ARPANET in December 1969, when it connected just four computers.", "credit": "DARPA", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:A_sketch_of_the_ARPANET_in_December_1969.png"}
+  ],
+  "videos": [
+    {"title": "What is the Internet?", "url": "https://www.youtube.com/watch?v=Dxcc6ycZ73M", "channel": "CodeAI", "about": "The first video in a student series from Code.org about what the internet is and how it began.", "minutes": 4, "cite": "\"What is the Internet?\" CodeAI. 2016."},
+    {"title": "A Brief History of the Internet- Animated Documentary", "url": "https://www.youtube.com/watch?v=nVTUi6wWN3M", "channel": "Project Happening", "about": "A short cartoon history of the internet, from ARPANET and email to the World Wide Web.", "minutes": 4, "cite": "\"A Brief History of the Internet- Animated Documentary.\" Project Happening. 2013."}
+  ],
+  "sources": [
+    {"title": "ENIAC Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/ENIAC", "level": "On level", "about": "Describes ENIAC, one of the first electronic computers: who built it, why, and how big it was.", "cite": "\"ENIAC Facts for Kids.\" Kiddle."},
+    {"title": "Email Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Email", "level": "On level", "about": "Explains how email works and tells the story of the first network email in 1971.", "cite": "\"Email Facts for Kids.\" Kiddle."},
+    {"title": "History of the Internet Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/History_of_the_Internet", "level": "Challenging", "about": "A detailed history of the internet from ARPANET in 1969 to the Web and mobile phones.", "cite": "\"History of the Internet Facts for Kids.\" Kiddle."},
+    {"title": "The Invention of the Internet", "site": "History.com", "url": "https://www.history.com/articles/invention-of-the-internet", "level": "Challenging", "about": "Explains why ARPANET was built, the first message in 1969, and how the internet grew.", "cite": "\"The Invention of the Internet.\" History.com."},
+    {"title": "The birth of the Web", "site": "CERN", "url": "https://home.cern/science/computing/the-birth-of-the-web/", "level": "Challenging", "about": "CERN's own page about how Tim Berners-Lee invented the World Wide Web in 1989.", "cite": "\"The birth of the Web.\" CERN."}
+  ],
+  "britannica": {"title": "Internet", "kidsUrl": "https://kids.britannica.com/kids/article/Internet/353293", "id": "353293", "pathSlug": "Internet"}
+}

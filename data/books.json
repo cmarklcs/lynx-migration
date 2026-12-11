@@ -1,0 +1,80 @@
+{
+  "unit": "communication",
+  "slug": "books",
+  "name": "Books",
+  "reason": "Writing & paper",
+  "years": "About 3000 BCE–today",
+  "startYear": -3000,
+  "place": "Egypt, Rome, China, Korea, Europe, and around the world",
+  "intro": "Books let people save stories and ideas and share them with readers far away and far in the future. The first books were long rolls called scrolls. Over thousands of years, books changed into codexes with pages, then printed books, and now e-books on screens.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor; ancient Egyptians, Greeks, Romans, and Chinese all helped"},
+    {"label": "When", "value": "Scrolls about 3000 BCE; codexes in the 1st century CE"},
+    {"label": "Where", "value": "Egypt, Greece, Rome, China, Korea, and Europe"},
+    {"label": "Used", "value": "About 5,000 years, up to today"},
+    {"label": "Led to", "value": "Libraries, printed books, newspapers, and e-books"}
+  ],
+  "timeline": [
+    {"year": "About 3000 BCE", "text": "Egyptians make papyrus from a plant. Long rolls of papyrus become scrolls."},
+    {"year": "1st century CE", "text": "Romans begin making the codex, a book with separate pages between covers."},
+    {"year": "500s CE", "text": "Codexes have completely replaced scrolls in the Greek and Roman world."},
+    {"year": "1455", "text": "Johannes Gutenberg finishes the Gutenberg Bible, printed with movable metal type."},
+    {"year": "1971", "text": "Michael S. Hart types the Declaration of Independence into a computer and starts Project Gutenberg."},
+    {"year": "2007", "text": "Amazon releases the Kindle e-reader, and it sells out in five and a half hours."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented the book. Around 3000 BCE, Egyptians began making papyrus from a plant. They used long sheets of papyrus to make scrolls. The ancient Greeks were the first to write on parchment, which is made from thin animal skin. The Chinese invented paper, which was first made around 200 BCE.",
+      "The Romans were the first to put separate pages between covers. This kind of book is called a codex, and writers mentioned it in the 1st century CE. Later, Johannes Gutenberg's printing press made printed books common. In 1971, Michael S. Hart made some of the first e-books."
+    ], "from": [0, 1, 2, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "People wanted a way to save stories, laws, and ideas so they would not be forgotten. Speaking only works when people are in the same place. Writing a book let one person share ideas with many readers, even after the writer was gone. Books also let people store large amounts of information in one place."
+    ], "from": [0]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A book holds words and pictures on pages so readers can learn or enjoy a story. A scroll was one long sheet rolled up. To read it, you had to unroll it. A codex has many pages joined together on one side, with a cover to protect them.",
+      "Today, most printed books are made from large sheets of paper. The sheets are folded, cut, and sewn together, then placed in a cover. An e-book is a book in digital form. People read e-books on computers, tablets, phones, or e-readers."
+    ], "from": [0, 2, 3]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "People have used books for about 5,000 years, and we still use them every day. Scrolls were used for thousands of years. By about 300 CE, there were as many codexes as scrolls. By the 500s CE, codexes had completely replaced scrolls in the Greek and Roman world. The book form we use today is still a codex."
+    ], "from": [0, 1, 2]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "The codex was a big improvement over the scroll. It was smaller and easier to carry, and it lasted longer. Writers could use both sides of each page, which saved material. Readers could flip straight to any page instead of unrolling a long scroll.",
+      "For a long time, every book was copied by hand, which took a very long time. Few people could own books. The printing press, and later cheap paper made from wood pulp, made books much less expensive. By the 1800s, ordinary people could finally buy books."
+    ], "from": [0, 2]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Books help people overcome the barriers of time and distance. A book written long ago or far away can still be read today. Public libraries became popular in the 1800s, so even people with little money could read many books. As books became common, more people learned to read.",
+      "E-books help people with disabilities too. Readers can make the words bigger on the screen. Some e-readers can read the words out loud, which helps people with dyslexia or vision problems. One small e-reader can hold thousands of books."
+    ], "from": [0, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Books led to libraries, places where many books are kept and shared. The Library of Celsus in Ephesus was built in 135 CE and could hold about 12,000 scrolls. The need to copy books faster led to woodblock printing in China. It also led to movable metal type in Korea, used in 1377, and Gutenberg's printing press in Europe.",
+      "Later, books led to the e-book and e-reader. Project Gutenberg turned many old books into free digital books. In 2007, Amazon released the Kindle e-reader. Today, new printing machines can print just one copy of a book when someone orders it."
+    ], "from": [0, 3, 4]}
+  ],
+  "vocab": [
+    {"word": "scroll", "meaning": "A long sheet of writing material that is rolled up."},
+    {"word": "papyrus", "meaning": "A kind of paper the ancient Egyptians made from a water plant."},
+    {"word": "parchment", "meaning": "Thin, dried animal skin used for writing on long ago."},
+    {"word": "codex", "meaning": "An early book with separate pages joined together between covers."},
+    {"word": "manuscript", "meaning": "A book or paper written by hand."},
+    {"word": "e-reader", "meaning": "A small device made mainly for reading digital books."},
+    {"word": "BCE and CE", "meaning": "BCE means years before the year 1. CE means years after it. Bigger BCE numbers are longer ago."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "books-1.jpg", "alt": "A very old open book with tan pages covered in rows of handwritten letters, displayed in a glass case.", "caption": "The Codex Sinaiticus is a very old handwritten codex. It is on display at the British Library in London.", "credit": "PotatoCow25", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus.jpg"},
+    {"file": "books-2.jpg", "alt": "An ancient Roman wall painting of a woman holding a pen and writing tablets beside a man holding a rolled scroll.", "caption": "In this painting from the Roman city of Pompeii, a man holds a scroll and a woman holds writing tablets.", "credit": "Chappsnet", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Fresco_portrait_of_the_baker_Terentius_Neo_and_his_wife,_from_Pompeii.jpg"},
+    {"file": "books-3.jpg", "alt": "A person holding a Kindle e-reader with a page of text on its screen, next to a cup of coffee.", "caption": "An e-reader like this Kindle can hold thousands of books.", "credit": "freestocks.org", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Reading_on_an_e-book_reader_(Unsplash).jpg"}
+  ],
+  "videos": [
+    {"title": "The evolution of the book - Julie Dreyfuss", "url": "https://www.youtube.com/watch?v=_YqYtdPUis4", "channel": "TED-Ed", "about": "An animated lesson that traces the book back to its earliest forms and shows how it changed.", "minutes": 4, "cite": "\"The evolution of the book - Julie Dreyfuss.\" TED-Ed. 2016."},
+    {"title": "From tablet to codex & beyond: the history of the book", "url": "https://www.youtube.com/watch?v=TwzI8wwphxs", "channel": "State Library Victoria", "about": "A librarian shows real old books and explains how the shape of the book changed over time.", "minutes": 9, "cite": "\"From tablet to codex & beyond: the history of the book.\" State Library Victoria. 2020."}
+  ],
+  "sources": [
+    {"title": "Book Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Book", "level": "On level", "about": "Explains how books changed from scrolls and codexes to printed books, e-books, and libraries.", "cite": "\"Book Facts for Kids.\" Kiddle."},
+    {"title": "Papyrus Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Papyrus", "level": "On level", "about": "Tells how the ancient Egyptians made papyrus from a plant and used it for writing.", "cite": "\"Papyrus Facts for Kids.\" Kiddle."},
+    {"title": "Codex Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Codex", "level": "On level", "about": "Explains what a codex is, when the Romans created it, and why it replaced the scroll.", "cite": "\"Codex Facts for Kids.\" Kiddle."},
+    {"title": "E-book Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/E-book", "level": "On level", "about": "Covers the history of e-books, Project Gutenberg, the Kindle, and how e-books help readers.", "cite": "\"E-book Facts for Kids.\" Kiddle."},
+    {"title": "What is the oldest book at the Library of Congress?", "site": "Library of Congress", "url": "https://ask.loc.gov/rare-books-special-collections/faq/312595", "level": "Challenging", "about": "A librarian explains the oldest writings, codexes, and printed books in the Library of Congress.", "cite": "\"What is the oldest book at the Library of Congress?\" Ask a Librarian, Library of Congress."}
+  ],
+  "britannica": {"title": "books and bookmaking", "kidsUrl": "https://kids.britannica.com/kids/article/books-and-bookmaking/399371", "id": "399371", "pathSlug": "books-and-bookmaking"}
+}

@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "typewriter",
+  "name": "The Typewriter",
+  "reason": "Writing & paper",
+  "years": "1868",
+  "startYear": 1868,
+  "place": "Milwaukee, Wisconsin, United States",
+  "intro": "A typewriter is a machine that prints letters on paper when you press its keys. Christopher Latham Sholes and his partners patented the first typewriter to become a big success in 1868. Typewriters made writing faster and neater, and their QWERTY keyboard is still on computers and phones today.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "Christopher Latham Sholes, with Carlos Glidden and Samuel W. Soule"},
+    {"label": "When", "value": "Patented in 1868; first sold in 1874"},
+    {"label": "Where", "value": "Milwaukee, Wisconsin; built by Remington in Ilion, New York"},
+    {"label": "Used", "value": "1874 to the 1990s in most offices; a few people still use them today"},
+    {"label": "Led to", "value": "The QWERTY keyboard, electric typewriters, computer keyboards"}
+  ],
+  "timeline": [
+    {"year": "1714", "text": "Henry Mill of Britain gets a patent for a machine like a typewriter."},
+    {"year": "1868", "text": "Christopher Latham Sholes, Carlos Glidden, and Samuel W. Soule patent their typewriter."},
+    {"year": "1873", "text": "On March 1, E. Remington and Sons begins making the Sholes and Glidden Type-Writer."},
+    {"year": "1878", "text": "The Remington No. 2 adds a shift key, so one key can type both capital and small letters."},
+    {"year": "1900", "text": "The Cahill becomes the first electric typewriter made in large numbers."},
+    {"year": "1990s", "text": "Computers have mostly replaced typewriters in offices and homes."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "Many inventors worked on writing machines. In 1714, Henry Mill of Britain got a patent for one. In 1829, William Austin Burt of America patented a machine called the \"Typographer.\" None of these early machines became popular.",
+      "Christopher Latham Sholes was a newspaper editor and printer in Wisconsin. In 1867, he read about a writing machine in a magazine and started building his own. In 1868, Sholes, Carlos Glidden, and Samuel W. Soule got a patent for their typewriter. It became the first typewriter to be a big success."
+    ], "from": [0, 1, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "Before typewriters, people wrote everything by hand with pens. Businesses needed to write many letters, bills, and records each day. Writing by hand was slow, tiring work. Inventors wanted a machine that could write faster.",
+      "Some early inventors had another reason. In the early 1800s, Pellegrino Turri and Agostino Fantoni of Italy built typing machines to help blind people write. Later, in the 1840s, Charles Thurber also made machines to help blind people."
+    ], "from": [0, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A typewriter prints letters on paper when you press its keys. Each key moves a metal arm called a typebar. The end of the typebar has a letter on it. The typebar hits an inked ribbon and presses the letter onto the paper.",
+      "The paper wraps around a roller called a platen. After each letter, the carriage moves so the next letter lands in the right spot. A small bell rings when the typist is near the end of a line. Then the typist pushes a lever to start a new line."
+    ], "from": [0]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Remington began making the Sholes and Glidden typewriter on March 1, 1873, and the first ones were sold in 1874. By the mid-1880s, typewriters were popular in offices. They stayed common in most offices for about 100 years, until computers took over in the 1980s.",
+      "In the late 1900s, computers began to replace typewriters. By the 1990s, very few typewriters were being made. In 2012, a factory in the United Kingdom made what it said was the last typewriter built there. Some people still enjoy using typewriters today as a hobby."
+    ], "from": [0, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Typing was much faster than writing with a pen. In 1884, a newspaper said that an office boy with two months of typing practice could do more work than two fast handwriting experts. With typewriters, busy offices could get much more done in a day.",
+      "Typewriters could also make several copies of a letter at the same time. This saved businesses time, money, and work. Businesses could send more letters and keep better records."
+    ], "from": [3]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Typewriters helped people get past the barrier of time. Letters and business papers that took hours to copy by hand could be typed much faster. Some typing machines were built to help blind people write, too.",
+      "The typewriter also opened new jobs. Offices needed many typists and stenographers. By the 1920s, most typists and stenographers in American offices were young women. Many women trained for these jobs at business schools and colleges."
+    ], "from": [0, 3, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "The typewriter gave us the QWERTY keyboard. Its name comes from the first six letters on the top row. Sholes arranged the keys this way to help keep the metal typebars from jamming. QWERTY is still the standard keyboard on computers, and it even came to smartphones.",
+      "The typewriter also led to new machines. The shift key appeared on the Remington No. 2 in 1878. In 1900, the Cahill became the first electric typewriter made in large numbers. Later, computer keyboards took the place of typewriters, but they still use the same layout."
+    ], "from": [0, 2]}
+  ],
+  "vocab": [
+    {"word": "patent", "meaning": "A government paper that says an inventor owns an idea, so others cannot copy it."},
+    {"word": "typebar", "meaning": "The metal arm in a typewriter that swings up and strikes the paper with a letter."},
+    {"word": "ribbon", "meaning": "A strip of cloth soaked in ink that the typebar presses against the paper."},
+    {"word": "QWERTY", "meaning": "The keyboard layout named for the first six letters on its top row."},
+    {"word": "typist", "meaning": "A person whose job is to type letters and other papers."},
+    {"word": "stenographer", "meaning": "A person who writes down what people say in a fast shorthand, then types it."},
+    {"word": "jam", "meaning": "To get stuck so a machine cannot move."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "typewriter-1.jpg", "alt": "An old black typewriter decorated with painted flowers, with round white keys in rows and a roller on top.", "caption": "This Remington No. 1 is one of the first Sholes and Glidden typewriters made by Remington in the 1870s.", "credit": "Daderot (Wisconsin Historical Museum)", "license": "CC0", "source": "https://commons.wikimedia.org/wiki/File:Remington_No._1_typewriter,_made_by_Remington_%26_Songs,_Ilion,_NY,_1873-1878,_the_first_Sholes_%26_Glidden_model_typewriter_made_by_Remington_-_Wisconsin_Historical_Museum_-_DSC02806.JPG"},
+    {"file": "typewriter-2.jpg", "alt": "Old black-and-white photo of a young woman in a long dress typing on an early typewriter on a table.", "caption": "Lillian Sholes, the inventor's daughter, types on her father's Sholes and Glidden typewriter.", "credit": "Unknown photographer", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Sholesdaughter.jpg"},
+    {"file": "typewriter-3.jpg", "alt": "Old brown-toned portrait of a man with white hair and a long beard, wearing a bow tie.", "caption": "Christopher Latham Sholes was a Wisconsin newspaper editor who invented the first successful typewriter.", "credit": "From a book by George Iles", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Sholes.jpg"}
+  ],
+  "videos": [
+    {"title": "History of Typewriters", "url": "https://www.youtube.com/watch?v=uRIqnF8gbSI", "channel": "Daily Dose Documentary", "about": "A short documentary about how the typewriter was invented and how it changed writing.", "minutes": 3, "cite": "\"History of Typewriters.\" Daily Dose Documentary. 2023."},
+    {"title": "A Short History of the Typewriter-International Printing Museum", "url": "https://www.youtube.com/watch?v=XaswDqNlQmc", "channel": "International Printing Museum", "about": "A museum talk about the history of the typewriter, with real machines from the collection.", "minutes": 5, "cite": "\"A Short History of the Typewriter.\" International Printing Museum. 2025."}
+  ],
+  "sources": [
+    {"title": "Typewriter Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Typewriter", "level": "On level", "about": "Explains how a typewriter works and gives a timeline of typewriters from the 1700s to today.", "cite": "\"Typewriter Facts for Kids.\" Kiddle."},
+    {"title": "Christopher Latham Sholes Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Christopher_Latham_Sholes", "level": "On level", "about": "Tells the life story of the inventor of the first successful typewriter.", "cite": "\"Christopher Latham Sholes Facts for Kids.\" Kiddle."},
+    {"title": "QWERTY Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/QWERTY", "level": "On level", "about": "Explains where the QWERTY keyboard came from and how it is still used on computers and phones.", "cite": "\"QWERTY Facts for Kids.\" Kiddle."},
+    {"title": "Production on the Sholes and Glidden Type-Writer Began", "site": "Library of Congress", "url": "https://guides.loc.gov/this-month-in-business-history/march/typewriter-production-began", "level": "Challenging", "about": "Describes the 1868 patent, the start of production in 1873, and how typewriters changed business.", "cite": "\"Production on the Sholes and Glidden Type-Writer Began.\" This Month in Business History, Library of Congress."},
+    {"title": "Stenographer Coops", "site": "National Park Service", "url": "https://www.nps.gov/frla/learn/historyculture/stenographers.htm", "level": "Challenging", "about": "Describes the typists and stenographers, mostly young women, who worked in a 1920s office.", "cite": "\"Stenographer Coops.\" Frederick Law Olmsted National Historic Site, National Park Service."}
+  ],
+  "britannica": {"title": "typewriter", "kidsUrl": "https://kids.britannica.com/kids/article/typewriter/277479", "id": "277479", "pathSlug": "typewriter"}
+}

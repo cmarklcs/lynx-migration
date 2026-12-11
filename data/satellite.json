@@ -1,0 +1,82 @@
+{
+  "unit": "communication",
+  "slug": "satellite",
+  "name": "Communication Satellites",
+  "reason": "Electronic & digital",
+  "years": "1957",
+  "startYear": 1957,
+  "place": "Space, launched from the Soviet Union and the United States",
+  "intro": "A communication satellite is a machine in space that catches signals from one place on Earth and sends them to another. The first satellite, Sputnik 1, went into space in 1957, and Telstar sent the first live TV pictures across the Atlantic Ocean in 1962. Today, satellites carry TV shows, phone calls, internet, and GPS signals all over the world.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor. Arthur C. Clarke shared the idea in 1945, the Soviet Union launched Sputnik 1, and Bell Labs built Telstar for AT&T and NASA."},
+    {"label": "When", "value": "1957 (Sputnik 1), 1962 (Telstar)"},
+    {"label": "Where", "value": "Launched from the Soviet Union and the United States into orbit around Earth"},
+    {"label": "Used", "value": "1957 to today"},
+    {"label": "Led to", "value": "Live TV from around the world, satellite TV and radio, satellite phones and internet, and GPS"}
+  ],
+  "timeline": [
+    {"year": "1945", "text": "Writer and scientist Arthur C. Clarke describes how satellites could pass radio signals around the world."},
+    {"year": "1957", "text": "On October 4, the Soviet Union launches Sputnik 1, the first satellite made by people."},
+    {"year": "1958", "text": "Project SCORE becomes the first American satellite to send messages back to Earth."},
+    {"year": "1962", "text": "On July 10, Telstar is launched. It sends the first live TV pictures across the Atlantic Ocean."},
+    {"year": "1964", "text": "Syncom 3 sends TV pictures of the Summer Olympics across the Pacific Ocean."},
+    {"year": "1965", "text": "Early Bird, also called Intelsat I, begins carrying phone calls across the Atlantic."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented communication satellites. In 1945, Arthur C. Clarke wrote about using satellites to send radio signals around the world. He is often called the inventor of the communication satellite. But it took more than ten years before anyone could launch one into space.",
+      "On October 4, 1957, the Soviet Union launched Sputnik 1, the first satellite made by people. It was a shiny metal ball about the size of a beach ball. Five years later, on July 10, 1962, the United States launched Telstar. Scientists at Bell Laboratories built Telstar, and the phone company AT&T paid for it."
+    ], "from": [1, 2, 3]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "People wanted a way to send signals over very long distances, even across oceans. A satellite high above Earth can \"see\" places that are very far apart. It can catch a signal from one place and send it down to another.",
+      "Sputnik 1 had a radio that sent out simple beeps. People all over the world heard the beeps on their radios. The signals showed that Sputnik was working, and scientists used them to study how radio waves travel through the air. Telstar was built to test whether satellites could carry TV, telephone calls, and other messages between continents."
+    ], "from": [1, 2, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A satellite travels around Earth on a path called an orbit. It moves so fast that its speed balances the pull of Earth's gravity. That keeps it from falling back to Earth or flying away into space.",
+      "A communication satellite catches signals sent up from a station on the ground. Then it sends the signals back down to a different place, sometimes thousands of miles away. Many communication satellites orbit about 22,236 miles above Earth. At that height, they move at the same speed that Earth spins, so they seem to stay in one spot in the sky. Dishes on the ground can point at them without moving."
+    ], "from": [0, 2]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Satellites have been used since 1957, and we depend on them more than ever today. Sputnik 1 sent signals for only about three weeks. It burned up when it fell back into the air on January 4, 1958. Telstar could only send TV pictures for about 18 minutes at a time, as it passed over the Atlantic Ocean.",
+      "Newer satellites worked better and longer. In 1965, Early Bird became the first satellite to carry phone calls across the Atlantic from a fixed spot in the sky. Today, more than 2,000 communication satellites circle Earth. Thousands of other satellites study the weather, the land, and outer space."
+    ], "from": [0, 1, 2, 3]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before Telstar, Americans could not watch live TV pictures from Europe. Hours after Telstar was launched, it sent live TV pictures from Andover, Maine, to France. Soon, it carried the first live TV from Europe that American viewers could see. It also carried telephone calls and pictures.",
+      "Satellites made it possible to share news and events with the whole world as they happened. In 1964, a satellite carried TV pictures of the Summer Olympics across the Pacific Ocean. People in Great Britain were so excited about Telstar that more of them knew about it than had known about Sputnik."
+    ], "from": [2, 3]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Satellites help people overcome barriers of distance and geography. Oceans, mountains, and deserts do not block a signal coming down from space. Satellites carry phone calls to people on remote islands, on ships at sea, and on airplanes. They also bring internet to places far from cities, where there are few phone lines.",
+      "GPS satellites help people find their way. A GPS receiver, like the one in a phone, picks up signals from four or more satellites. It uses them to figure out exactly where it is. GPS also helps scientists warn people about tsunamis and watch volcanoes."
+    ], "from": [2, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "After Telstar, many more communication satellites were launched. Satellites led to satellite TV, which comes into homes through dishes. They also led to satellite radio, satellite phones, and satellite internet.",
+      "Satellites made GPS possible, too. More than 30 GPS satellites circle Earth, and they help phones and cars give directions. Weather satellites help forecasters track hurricanes. Every day, people use satellites without even thinking about it."
+    ], "from": [0, 2, 4]}
+  ],
+  "vocab": [
+    {"word": "satellite", "meaning": "An object that circles a planet or moon. Many satellites are machines that people launch into space."},
+    {"word": "orbit", "meaning": "The curved path an object takes as it travels around a planet, moon, or star."},
+    {"word": "gravity", "meaning": "The force that pulls objects toward each other, like the pull that keeps us on Earth."},
+    {"word": "signal", "meaning": "Energy, like radio waves, that carries sounds, pictures, or information from one place to another."},
+    {"word": "transatlantic", "meaning": "Crossing the Atlantic Ocean, between North America and Europe."},
+    {"word": "GPS", "meaning": "Short for Global Positioning System. Satellites and receivers that work together to find your exact location."},
+    {"word": "Soviet Union", "meaning": "A large country from 1922 to 1991 that included Russia and nearby lands."}
+  ],
+  "teacherNote": "Sputnik's launch started the \"Space Race\" between the Soviet Union and the United States during the Cold War. The page mentions this only briefly; satellites also have military uses, which the page does not cover.",
+  "photos": [
+    {"file": "satellite-1.jpg", "alt": "A round white satellite covered with purple solar panels, with a metal antenna on top.", "caption": "This is a copy of Telstar 1, the satellite that sent the first live TV pictures across the Atlantic Ocean in 1962.", "credit": "Science Museum Group", "license": "CC BY 4.0", "source": "https://commons.wikimedia.org/wiki/File:Telstar_1_replica.jpg"},
+    {"file": "satellite-2.jpg", "alt": "Black-and-white photo of a TV screen showing a control room with the words First Pictures From England Via Telstar.", "caption": "In July 1962, a TV screen in the United States shows some of the first pictures sent from England by Telstar.", "credit": "Thomas J. O'Halloran, Library of Congress", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:AT%26T_Telstar_test.jpg"},
+    {"file": "satellite-3.jpg", "alt": "A shiny silver ball with four long, thin antennas hanging in a museum.", "caption": "A model of Sputnik 1, the first satellite, hangs in the Smithsonian's National Air and Space Museum.", "credit": "Mys 721tx", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Sputnik_1_at_the_National_Air_and_Space_Museum,_Dec_2017.jpg"}
+  ],
+  "videos": [
+    {"title": "What is a Satellite?", "url": "https://www.youtube.com/watch?v=03pZdYVacaM", "channel": "SciShow Kids", "about": "Explains what satellites are, how they stay in orbit, and how they help us.", "minutes": 4, "cite": "\"What is a Satellite?\" SciShow Kids. 2018."},
+    {"title": "What is a Satellite?", "url": "https://www.youtube.com/watch?v=1i5Mm7fDKQU", "channel": "Learn With NASA", "about": "A NASA video for students about what satellites are and the many jobs they do.", "minutes": 3, "cite": "\"What is a Satellite?\" Learn With NASA. 2026."}
+  ],
+  "sources": [
+    {"title": "What Is a Satellite?", "site": "NASA Space Place", "url": "https://spaceplace.nasa.gov/satellite/en/", "level": "On level", "about": "Explains what satellites are, how they stay in orbit, and how they help with weather, communication, and GPS.", "cite": "\"What Is a Satellite?\" NASA Space Place."},
+    {"title": "Sputnik 1 Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Sputnik_1", "level": "On level", "about": "Describes the first satellite, its beeping radio signal, and how it started the Space Race.", "cite": "\"Sputnik 1 Facts for Kids.\" Kiddle."},
+    {"title": "Communications Satellite Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Communications_satellite", "level": "Challenging", "about": "Covers the history of communication satellites and how they carry TV, phone calls, and internet.", "cite": "\"Communications Satellite Facts for Kids.\" Kiddle."},
+    {"title": "Telstar Opened Era of Global Satellite Television", "site": "NASA", "url": "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television/", "level": "Challenging", "about": "Tells the story of Telstar's launch in 1962 and the first live TV pictures sent across the Atlantic.", "cite": "\"Telstar Opened Era of Global Satellite Television.\" NASA."},
+    {"title": "What Is GPS?", "site": "NASA Space Place", "url": "https://spaceplace.nasa.gov/gps/en/", "level": "On level", "about": "Explains how GPS satellites and receivers work together to find your location.", "cite": "\"What Is GPS?\" NASA Space Place."}
+  ],
+  "britannica": {"title": "satellite", "kidsUrl": "https://kids.britannica.com/kids/article/satellite/353744", "id": "353744", "pathSlug": "satellite"}
+}

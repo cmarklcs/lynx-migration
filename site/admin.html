@@ -70,6 +70,7 @@ a{color:var(--sky)}
 .row input{width:26px;height:26px;accent-color:var(--brand);margin:0;cursor:pointer}
 .row img{width:56px;height:42px;object-fit:cover;border-radius:8px;background:var(--brand-soft)}
 .row .nm{font-weight:700;display:block}
+.row .unit{font-size:.75rem;color:var(--soft);margin-left:8px}
 .row .st{font-size:.85rem;color:var(--ok);font-weight:700}
 .row.off{opacity:.62}
 .row.off .st{color:var(--berry)}
@@ -85,7 +86,7 @@ a{color:var(--sky)}
 <div class="wrap">
   <nav class="bar">
     <a class="brand" href="./">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--brand)"/><path d="M9 9l2 11h18l2-11-7 6h-8z" fill="var(--sun)"/><path d="M9 9V5M31 9V5" stroke="var(--sun)" stroke-width="2" stroke-linecap="round"/><ellipse cx="20" cy="23" rx="10" ry="9" fill="var(--sun)"/><circle cx="16" cy="21" r="1.6" fill="var(--brand)"/><circle cx="24" cy="21" r="1.6" fill="var(--brand)"/><path d="M18.5 25h3l-1.5 1.6z" fill="var(--brand)"/></svg>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#00274c"/><path d="M9 9l2 11h18l2-11-7 6h-8z" fill="#ffcb05"/><path d="M9 9V5M31 9V5" stroke="#ffcb05" stroke-width="2" stroke-linecap="round"/><ellipse cx="20" cy="23" rx="10" ry="9" fill="#ffcb05"/><circle cx="16" cy="21" r="1.6" fill="#00274c"/><circle cx="24" cy="21" r="1.6" fill="#00274c"/><path d="M18.5 25h3l-1.5 1.6z" fill="#00274c"/></svg>
       <span>Lynx Journeys<small>Teacher settings</small></span>
     </a>
     <span class="spacer"></span>
@@ -109,7 +110,7 @@ function lock(msg){
   document.getElementById('signOut').hidden = true;
   app.innerHTML = `<form class="card signin" id="pwForm">
     <h1>Teacher settings</h1>
-    <p>Enter the 4th grade teacher password to choose which events students can see.</p>
+    <p>Enter the 4th grade teacher password to choose which topics students can see.</p>
     ${msg ? `<div class="msg err" role="alert">${esc(msg)}</div>` : ''}
     <div class="pw">
       <input id="pw" type="password" autocomplete="current-password" aria-label="Teacher password" placeholder="Teacher password" required>
@@ -164,7 +165,7 @@ function renderPortal(){
     <div class="tools">
       <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Find a topic" aria-label="Find a topic" autocomplete="off"></label>
       <span role="group" aria-label="Show" style="display:flex;gap:6px;flex-wrap:wrap">
-        ${[['all','All'],['hidden','Hidden only']].map(([k,l]) => `<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${l}</button>`).join('')}
+        ${[['all','All'],['migration','Migration'],['communication','Communication'],['hidden','Hidden only']].map(([k,l]) => `<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${l}</button>`).join('')}
       </span>
       <button class="btn" id="showAll">Show all</button>
       <button class="btn" id="hideAll">Hide all</button>
@@ -185,14 +186,14 @@ function drawList(){
   const list = document.getElementById('list'); if (!list) return;
   document.getElementById('shownCount').textContent = TOPICS.filter(t => !hidden.has(t.slug)).length;
   const items = TOPICS.filter(t =>
-    (filter === 'all' || hidden.has(t.slug)) &&
+    (filter === 'all' || (filter === 'hidden' ? hidden.has(t.slug) : (t.unit === 'communication' ? 'communication' : 'migration') === filter)) &&
     (!query || t.name.toLowerCase().includes(query)));
   list.innerHTML = items.length ? items.map(t => {
     const on = !hidden.has(t.slug);
     return `<label class="row${on ? '' : ' off'}">
       <input type="checkbox" id="cb-${t.slug}" data-slug="${t.slug}" ${on ? 'checked' : ''}>
       <img src="images/${esc(t.photos[0]?.file)}" alt="">
-      <span><span class="nm">${esc(t.name)}</span><span class="st">${on ? 'Showing' : 'Hidden'}</span></span>
+      <span><span class="nm">${esc(t.name)}</span><span class="st">${on ? 'Showing' : 'Hidden'}</span><span class="unit">${t.unit === 'communication' ? 'Communication' : 'Migration'}</span></span>
     </label>`;
   }).join('') : '<p class="who">No topics match.</p>';
   list.querySelectorAll('input').forEach(cb => cb.onchange = () => save([cb.dataset.slug], cb.checked));

@@ -1,0 +1,81 @@
+{
+  "unit": "communication",
+  "slug": "newspapers",
+  "name": "Newspapers",
+  "reason": "Printing & publishing",
+  "years": "1605–today",
+  "startYear": 1605,
+  "place": "Strasbourg (now in France), then around the world",
+  "intro": "A newspaper is a printed paper full of news that comes out every day or every week. In 1605, a printer named Johann Carolus began printing what many people call the first true newspaper. Newspapers helped ordinary people learn what was happening in their town and around the world.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "No single inventor; Johann Carolus printed what is widely called the first true newspaper"},
+    {"label": "When", "value": "1605"},
+    {"label": "Where", "value": "Strasbourg, in Europe (now part of France)"},
+    {"label": "Used", "value": "About 1605 to today, now also online"},
+    {"label": "Led to", "value": "Freedom of the press, comics and editorials, and online news"}
+  ],
+  "timeline": [
+    {"year": "713–734", "text": "In China, a handwritten court bulletin on silk shares news with government officials."},
+    {"year": "1605", "text": "Johann Carolus prints the Relation in Strasbourg, often called the first true newspaper."},
+    {"year": "1690", "text": "Publick Occurrences, the first newspaper in the American colonies, is printed in Boston and shut down after one issue."},
+    {"year": "1704", "text": "The Boston News-Letter becomes the first colonial newspaper printed regularly."},
+    {"year": "1827", "text": "Freedom's Journal becomes the first U.S. newspaper owned and run by African Americans."},
+    {"year": "1833", "text": "The New York Sun sells for one cent and helps start the \"penny press.\""}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "No single person invented news sheets. In ancient Rome, the government carved announcements into metal or stone and put them in public places. In China, officials shared handwritten news sheets. One bulletin from about 713 to 734 was written by hand on silk. In Venice, Italy, people read handwritten weekly news sheets by 1566.",
+      "In 1605, a printer named Johann Carolus began printing a paper called the Relation in Strasbourg. Many people consider it the first true newspaper. In the American colonies, Benjamin Harris printed the first newspaper in Boston in 1690. It was called Publick Occurrences."
+    ], "from": [0, 1, 2]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "People wanted to know what was happening in their city and in faraway places. Before newspapers, most news spread by word of mouth or in handwritten letters. That was slow. A printed newspaper let many people read the same news at the same time.",
+      "Merchants and leaders needed news to make good choices. Newspapers also printed ads that told people what was for sale. Later, people started newspapers to speak up for their communities. In 1827, the editors of Freedom's Journal wrote, \"Too long have others spoken for us.\""
+    ], "from": [0, 1, 2, 3]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "A newspaper collects news and prints it on large sheets of paper. Reporters write about politics, business, science, sports, weather, and entertainment. Newspapers also have opinion pieces called editorials. Many include comics, crossword puzzles, and weather forecasts.",
+      "Most of a newspaper's money comes from advertisements. Ads pay for about 70 to 80 percent of the cost of making the paper. Some newspapers come out every day, and others come out once a week."
+    ], "from": [0, 2]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "Newspapers have been printed for more than 400 years, and people still read them today. Around 2005, there were about 6,580 daily newspapers in the world. Together, they sold about 395 million copies each day. Since the late 1990s, many people have gotten their news from TV and the internet instead. Now many newspapers also publish their stories online."
+    ], "from": [0, 1]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before newspapers, news traveled slowly from person to person. A newspaper could reach thousands of readers with the same facts. Over time, newspapers also became faster to make. In 1814, a London newspaper called The Times got a press that could print 1,100 pages an hour.",
+      "In the 1840s, cheaper paper made from wood pulp lowered the cost of newspapers. The telegraph let news travel between cities overnight. In 1833, the New York Sun cost just one cent, so almost anyone could afford to buy a paper."
+    ], "from": [1, 2]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "Newspapers helped people overcome distance. People in small towns could read news from big cities and other countries. In 1792, a U.S. law let newspapers travel through the mail for very low prices, and sometimes for free. The country's leaders believed sharing news was important for a democracy.",
+      "Newspapers also helped people whose voices were not being heard. Freedom's Journal spoke out against slavery and unfair treatment of African Americans. It was mailed to 11 states, Washington, D.C., Haiti, Europe, and Canada."
+    ], "from": [3, 4]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "Newspapers helped lead to freedom of the press. In 1734, a New York printer named John Peter Zenger was put on trial for printing articles that made fun of the governor. The jury said he was not guilty, and he became a hero for the right to print the truth.",
+      "Newspapers also led to new kinds of writing, like editorials, comics, and crossword puzzles. The number of papers grew fast. In 1800, the United States had about 150 to 200 newspapers, and by 1810 it had 366. Today, newspapers have led to online news websites that people read on phones and computers."
+    ], "from": [0, 2]}
+  ],
+  "vocab": [
+    {"word": "editor", "meaning": "A person who is in charge of what goes into a newspaper or book."},
+    {"word": "editorial", "meaning": "A newspaper article that gives the writer's opinion."},
+    {"word": "advertisement", "meaning": "A notice that tries to get people to buy something or come to an event. Also called an ad."},
+    {"word": "bulletin", "meaning": "A short announcement of news."},
+    {"word": "colonies", "meaning": "Lands ruled by a faraway country. The 13 American colonies were ruled by Great Britain."},
+    {"word": "freedom of the press", "meaning": "The right to print news and opinions without the government stopping it."},
+    {"word": "penny press", "meaning": "Cheap newspapers in the 1800s that cost about one cent."}
+  ],
+  "teacherNote": "",
+  "photos": [
+    {"file": "newspapers-1.jpg", "alt": "The title page of a very old German newspaper, with fancy black letters inside a decorated border.", "caption": "This is the title page of the Relation from 1609. Johann Carolus began printing it by 1605.", "credit": "Heidelberg University Library", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Relation_Aller_Fuernemmen_und_gedenckwuerdigen_Historien_(1609).jpg"},
+    {"file": "newspapers-2.jpg", "alt": "Black-and-white photo of a man in a paper hat checking newspaper pages as they come off a big printing press.", "caption": "In 1942, a pressman at The New York Times checked the first copies of the day's paper.", "credit": "Marjory Collins, Library of Congress", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Pressroom_of_the_New_York_Times_newspaper.8d22699v.jpg"},
+    {"file": "newspapers-3.jpg", "alt": "The front page of an old newspaper with the title Freedom's Journal across the top and small columns of text.", "caption": "Freedom's Journal was the first U.S. newspaper owned and run by African Americans. This issue is from March 1827.", "credit": "Freedom's Journal (John B. Russwurm and Samuel Cornish, editors)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Freedom%27s_Journal_23_March_1827_vol._1_no._3.jpg"}
+  ],
+  "videos": [
+    {"title": "The storied history of newspapers", "url": "https://www.youtube.com/watch?v=xFlwvRx6gGY", "channel": "CNN Business", "about": "A one-minute look at fun facts from newspaper history, including the first American paper.", "minutes": 1, "cite": "\"The storied history of newspapers.\" CNN Business. 2016."},
+    {"title": "The History of Newspapers", "url": "https://www.youtube.com/watch?v=dGLvEVYVOTM", "channel": "Compact History", "about": "Traces newspapers from handwritten news in ancient Rome to today's online news.", "minutes": 6, "cite": "\"The History of Newspapers.\" Compact History. 2024."}
+  ],
+  "sources": [
+    {"title": "Newspaper Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Newspaper", "level": "On level", "about": "Explains what newspapers contain, how they make money, and their history from Rome and China to today.", "cite": "\"Newspaper Facts for Kids.\" Kiddle."},
+    {"title": "History of newspaper publishing Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/History_of_newspaper_publishing", "level": "On level", "about": "Covers early news sheets, the first printed newspapers, and how presses and the telegraph changed news.", "cite": "\"History of newspaper publishing Facts for Kids.\" Kiddle."},
+    {"title": "History of American newspapers Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/History_of_American_newspapers", "level": "Challenging", "about": "Tells the story of American newspapers from 1690 through the penny press and into modern times.", "cite": "\"History of American newspapers Facts for Kids.\" Kiddle."},
+    {"title": "Freedom's Journal Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Freedom's_Journal", "level": "On level", "about": "Describes the first U.S. newspaper owned and run by African Americans and why it was started.", "cite": "\"Freedom's Journal Facts for Kids.\" Kiddle."},
+    {"title": "The United States Postal Service: An American History", "site": "United States Postal Service", "url": "https://about.usps.com/publications/pub100.pdf", "level": "Challenging", "about": "Explains how a 1792 law let newspapers travel cheaply through the mail.", "cite": "\"The United States Postal Service: An American History.\" United States Postal Service. 2025."}
+  ],
+  "britannica": {"title": "newspaper", "kidsUrl": "https://kids.britannica.com/kids/article/newspaper/390588", "id": "390588", "pathSlug": "newspaper"}
+}

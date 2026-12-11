@@ -51,6 +51,11 @@ h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
 .pill:hover{border-color:var(--sky)}
 .pill svg{width:18px;height:18px}
 
+.units{display:flex;gap:0;margin:0 0 22px;border-bottom:3px solid var(--line)}
+.unit-tab{display:inline-flex;align-items:center;gap:8px;padding:10px 22px;font-family:var(--display);font-weight:700;font-size:1.35rem;color:var(--soft);text-decoration:none;border-bottom:4px solid transparent;margin-bottom:-3px}
+.unit-tab svg{width:24px;height:24px}
+.unit-tab:hover{color:var(--ink)}
+.unit-tab[aria-current="page"]{color:var(--brand);border-bottom-color:var(--sun)}
 /* home */
 .hero{display:grid;gap:8px;margin-block:6px 18px}
 .hero h1{font-size:clamp(2.1rem,5.5vw,3.3rem);color:var(--brand)}
@@ -196,11 +201,15 @@ h2.big{font-size:1.9rem;margin:44px 0 4px}
 <div class="wrap">
   <nav class="bar">
     <a class="brand" href="#">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--brand)"/><path d="M9 9l2 11h18l2-11-7 6h-8z" fill="var(--sun)"/><path d="M9 9V5M31 9V5" stroke="var(--sun)" stroke-width="2" stroke-linecap="round"/><ellipse cx="20" cy="23" rx="10" ry="9" fill="var(--sun)"/><circle cx="16" cy="21" r="1.6" fill="var(--brand)"/><circle cx="24" cy="21" r="1.6" fill="var(--brand)"/><path d="M18.5 25h3l-1.5 1.6z" fill="var(--brand)"/></svg>
-      <span>Lynx Journeys<small>4th Grade Migration Research</small></span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#00274c"/><path d="M9 9l2 11h18l2-11-7 6h-8z" fill="#ffcb05"/><path d="M9 9V5M31 9V5" stroke="#ffcb05" stroke-width="2" stroke-linecap="round"/><ellipse cx="20" cy="23" rx="10" ry="9" fill="#ffcb05"/><circle cx="16" cy="21" r="1.6" fill="#00274c"/><circle cx="24" cy="21" r="1.6" fill="#00274c"/><path d="M18.5 25h3l-1.5 1.6z" fill="#00274c"/></svg>
+      <span>Lynx Journeys<small>4th Grade Research</small></span>
     </a>
     <span class="spacer"></span>
     <a class="pill" id="homeBtn" href="#" hidden>All topics</a>
+  </nav>
+  <nav class="units" aria-label="Unit">
+    <a class="unit-tab" data-unit="migration" href="#migration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18c3-1 5-4 7-7s5-5 11-6"/><path d="M17 4l4 1-1 4"/><circle cx="5" cy="18" r="2"/></svg>Migration</a>
+    <a class="unit-tab" data-unit="communication" href="#communication"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>Communication</a>
   </nav>
   <main id="app"><p class="empty">Loading…</p></main>
   <footer class="foot">
@@ -285,14 +294,35 @@ document.addEventListener('click', e => {
   if (navigator.clipboard) navigator.clipboard.writeText(code.textContent).then(done, select); else select();
 });
 
-/* ---------- home ---------- */
-const REASONS = ['Forced removal', 'Escape to freedom', 'Famine', 'Natural disaster', 'Human-made disaster', 'War', 'Opportunity'];
+/* ---------- home: one page per unit ---------- */
+const UNITS = {
+  migration: {
+    label: 'Migration', question: 'Why do people move?', noun: 'events',
+    blurb: 'Choose an event to research. Each page explains what happened, why people moved, where they went, and how it changed their lives, with sources you can cite.',
+    order: ['Forced removal', 'Escape to freedom', 'Famine', 'Natural disaster', 'Human-made disaster', 'War', 'Opportunity']
+  },
+  communication: {
+    label: 'Communication', question: 'How do people share ideas?', noun: 'inventions',
+    blurb: 'Choose a way people communicate. Each page explains who invented it and when, why it was created, what it does, how it improved communication, what barriers it broke down, and what it led to.',
+    order: ['Pictures & symbols', 'Writing & paper', 'Long-distance messages', 'Printing & publishing', 'Accessibility', 'Sound & broadcasting', 'Electronic & digital']
+  }
+};
+const unitOf = t => (t.unit === 'communication' ? 'communication' : 'migration');
+let unit = 'migration';
+try { if (localStorage.getItem('journeys-unit') === 'communication') unit = 'communication'; } catch {}
+function setUnit(u){
+  if (u !== unit){ unit = u; filter = 'all'; query = ''; }
+  try { localStorage.setItem('journeys-unit', u); } catch {}
+  document.querySelectorAll('.unit-tab').forEach(x => x.setAttribute('aria-current', x.dataset.unit === u ? 'page' : 'false'));
+}
+const unitTopics = () => TOPICS.filter(t => unitOf(t) === unit);
 function timelineHtml(){
-  if (!TOPICS.length) return '';
+  const list = unitTopics();
+  if (!list.length) return '';
   // Events are spaced evenly in date order so nearby years never overlap.
-  const sorted = [...TOPICS].sort((a, b) => a.startYear - b.startYear);
+  const sorted = [...list].sort((a, b) => a.startYear - b.startYear);
   const n = sorted.length, pos = i => ((i + .5) / n * 100).toFixed(2);
-  return `<div class="tl" aria-label="Timeline of events"><div class="tl-track" style="min-width:${n * 92}px">
+  return `<div class="tl" aria-label="Timeline"><div class="tl-track" style="min-width:${n * 92}px">
     <div class="tl-line"></div>
     ${sorted.map((t, i) => `<span class="tl-dot" style="left:${pos(i)}%"></span>
       <a class="tl-lab ${i % 2 ? 'down' : 'up'}" style="left:${pos(i)}%" href="#${t.slug}"><b>${esc(t.years)}</b>${esc(t.name.replace(/^The /, '').replace(/\s*\(\d{4}\)/, ''))}</a>`).join('')}
@@ -301,17 +331,19 @@ function timelineHtml(){
 function renderHome(){
   currentTopic = null;
   document.getElementById('homeBtn').hidden = true;
-  document.title = 'Lynx Journeys';
-  const present = REASONS.filter(r => TOPICS.some(t => t.reason === r));
+  const U = UNITS[unit];
+  document.title = U.label + ' · Lynx Journeys';
+  const list = unitTopics();
+  const present = U.order.filter(r => list.some(t => t.reason === r)).concat([...new Set(list.map(t => t.reason))].filter(r => !U.order.includes(r)));
   app.innerHTML = `
     <header class="hero">
-      <h1>Why do people move?</h1>
-      <p>Choose an event to research. Each page explains what happened, why people moved, where they went, and how it changed their lives, with sources you can cite.</p>
+      <h1>${esc(U.question)}</h1>
+      <p>${esc(U.blurb)}</p>
     </header>
     ${timelineHtml()}
     <div class="tools">
-      <label class="search">${ICON.search}<input id="q" type="search" placeholder="Search events" aria-label="Search events" autocomplete="off" value="${esc(query)}"></label>
-      <div class="chips" role="group" aria-label="Reason">${[['all', 'All']].concat(present.map(r => [r, r])).map(([k, l]) => `<button class="chip" data-f="${esc(k)}" aria-pressed="${filter === k}">${esc(l)}</button>`).join('')}</div>
+      <label class="search">${ICON.search}<input id="q" type="search" placeholder="Search ${U.noun}" aria-label="Search ${U.noun}" autocomplete="off" value="${esc(query)}"></label>
+      <div class="chips" role="group" aria-label="Category">${[['all', 'All']].concat(present.map(r => [r, r])).map(([k, l]) => `<button class="chip" data-f="${esc(k)}" aria-pressed="${filter === k}">${esc(l)}</button>`).join('')}</div>
     </div>
     <div class="grid" id="grid"></div>`;
   const q = document.getElementById('q');
@@ -323,18 +355,19 @@ function renderHome(){
 }
 function drawGrid(){
   const ql = query.trim().toLowerCase();
-  const list = TOPICS.filter(t => (filter === 'all' || t.reason === filter) && (!ql || [t.name, t.place, t.reason, t.years].join(' ').toLowerCase().includes(ql)));
+  const list = unitTopics().sort((a, b) => a.startYear - b.startYear).filter(t => (filter === 'all' || t.reason === filter) && (!ql || [t.name, t.place, t.reason, t.years].join(' ').toLowerCase().includes(ql)));
   document.getElementById('grid').innerHTML = list.length ? list.map(t => `
     <a class="tcard" href="#${t.slug}">
       <img src="images/${esc(t.photos[0]?.file)}" alt="" loading="lazy">
       <span class="b"><span class="reason">${esc(t.reason)}</span><span class="nm">${esc(t.name)}</span><span class="meta">${esc(t.years)} · ${esc(t.place)}</span></span>
-    </a>`).join('') : `<p class="empty">No events match “${esc(query)}”.</p>`;
+    </a>`).join('') : `<p class="empty">${unitTopics().length ? `No ${UNITS[unit].noun} match “${esc(query)}”.` : 'Topics for this unit are coming soon.'}</p>`;
 }
 
 /* ---------- topic ---------- */
 function renderTopic(t){
   currentTopic = t;
   document.getElementById('homeBtn').hidden = false;
+  document.getElementById('homeBtn').href = '#' + unitOf(t);
   document.title = t.name + ' · Lynx Journeys';
   const pics = t.photos.filter(p => !p.map), map = t.photos.find(p => p.map);
   const fromChips = sec => {
@@ -466,8 +499,10 @@ function renderTopic(t){
 function route(){
   stopSpeaking();
   const [slug, part] = decodeURIComponent(location.hash.slice(1)).split('~');
+  if (UNITS[slug]){ setUnit(slug); app.dataset.slug = ''; renderHome(); window.scrollTo(0, 0); return; }
   const t = TOPICS.find(x => x.slug === slug);
-  if (!t){ app.dataset.slug = ''; renderHome(); window.scrollTo(0, 0); return; }
+  if (!t){ setUnit(unit); app.dataset.slug = ''; renderHome(); window.scrollTo(0, 0); return; }
+  setUnit(unitOf(t));
   if (app.dataset.slug !== slug){ renderTopic(t); app.dataset.slug = slug; window.scrollTo(0, 0); }
   if (part){
     const id = part.startsWith('src') ? part : 'sec-' + part;
