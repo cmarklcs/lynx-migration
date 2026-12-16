@@ -1,0 +1,80 @@
+{
+  "unit": "communication",
+  "slug": "pony-express",
+  "name": "The Pony Express",
+  "reason": "Long-distance messages",
+  "years": "1860–1861",
+  "startYear": 1860,
+  "place": "St. Joseph, Missouri, to Sacramento, California",
+  "intro": "The Pony Express was a mail service that used young riders on fast horses to carry letters across the American West. Riders passed the mail from one to the next in a relay, so letters could cross about 1,900 miles in about 10 days. It lasted only about 18 months, but it became one of the most famous stories of the Old West.",
+  "keyFacts": [
+    {"label": "Invented by", "value": "William H. Russell, Alexander Majors, and William B. Waddell"},
+    {"label": "When", "value": "April 3, 1860, to October 1861"},
+    {"label": "Where", "value": "From St. Joseph, Missouri, to Sacramento, California (about 1,900 miles)"},
+    {"label": "Used", "value": "About 18 months"},
+    {"label": "Led to", "value": "Faster mail and news for California until the transcontinental telegraph took its place"}
+  ],
+  "timeline": [
+    {"year": "1848", "text": "Gold is found in California, and many people move there."},
+    {"year": "April 3, 1860", "text": "The first Pony Express riders leave St. Joseph, Missouri, and Sacramento, California."},
+    {"year": "May–June 1860", "text": "During the Pyramid Lake War with the Paiute people, mail service in Nevada stops for a time."},
+    {"year": "November 1860", "text": "Riders carry the news that Abraham Lincoln has been elected president."},
+    {"year": "October 24, 1861", "text": "The first transcontinental telegraph line is finished."},
+    {"year": "October 26, 1861", "text": "The Pony Express officially ends, just two days later."}
+  ],
+  "sections": [
+    {"key": "who", "title": "Who invented it, and when?", "paragraphs": [
+      "The Pony Express was started by three businessmen: William H. Russell, Alexander Majors, and William B. Waddell. On April 3, 1860, the first riders left St. Joseph, Missouri, heading west. On the same day, another rider left Sacramento, California, heading east. Alexander Majors gave each rider a Bible and made them promise to be honest and to avoid bad language and fighting."
+    ], "from": [0, 1, 2]},
+    {"key": "why", "title": "Why was it created?", "paragraphs": [
+      "After gold was found in California in 1848, many people moved there. California was far away from the rest of the United States, and no telegraph wires crossed the West yet. People needed a quicker way to send mail and news to and from the growing state. The three founders also hoped the U.S. government would give them a special contract to carry the mail."
+    ], "from": [0, 2]},
+    {"key": "how", "title": "What does it do?", "paragraphs": [
+      "The Pony Express worked like a relay race. A rider galloped from station to station and switched to a fresh horse about every 10 to 12 miles. Each rider rode about 75 to 100 miles a day, then handed the mail to the next rider. Riders had to weigh less than 125 pounds so the horses could run fast.",
+      "The mail was carried in a mochila, a leather cover that fit over the saddle. It had four locked pockets that could hold about 20 pounds of mail. At first, sending a small letter cost $5, which was a lot of money. By the end, the price had dropped to $1."
+    ], "from": [0, 1]},
+    {"key": "used", "title": "How long was it used?", "paragraphs": [
+      "The Pony Express lasted only about 18 months, from April 1860 to October 1861. In that time, it delivered about 35,000 letters. On October 24, 1861, the first telegraph line across the country was finished. Two days later, on October 26, the Pony Express officially ended, and the last letters finished their trip in November.",
+      "The Pony Express was a famous success but a money failure. It earned about $90,000, but it lost about $200,000. The founders never got the government mail contract they had hoped for."
+    ], "from": [0, 2, 4]},
+    {"key": "improved", "title": "How did it improve communication?", "paragraphs": [
+      "Before the Pony Express, mail sent across the country by horse-drawn coach took weeks. News could take even longer. In 1841, it took 110 days for people in Los Angeles to learn that President William Henry Harrison had died. The Pony Express could carry letters from Missouri to California in about 10 days.",
+      "The fastest Pony Express trip took only about 7 days and 17 hours. In November 1860, riders carried the news that Abraham Lincoln had been elected president. Californians learned about it much faster than they could have before."
+    ], "from": [0, 1, 4]},
+    {"key": "barriers", "title": "What barriers did it help people overcome?", "paragraphs": [
+      "The biggest barriers were distance and time. The trail was about 1,900 miles long and had about 184 stations. Riders crossed plains, deserts, the Rocky Mountains, and the Sierra Nevada mountains in summer heat and winter snow. Because fresh horses and riders were waiting at the stations, one tired horse or rider did not slow the mail down.",
+      "The route also crossed the homelands of many Native nations, such as the Paiute people of Nevada. Stations were built at springs and streams that the Paiute needed for water. In 1860, settlers and miners rushed onto Paiute land, and fighting broke out in what is called the Pyramid Lake War. Pony Express service in Nevada stopped for a time until the fighting ended."
+    ], "from": [1, 2, 3]},
+    {"key": "led", "title": "What did it lead to?", "paragraphs": [
+      "The Pony Express showed how much people wanted fast news from far away. It even carried telegrams, which were sent by wire as far as the lines went and then rushed onward by horse. When the transcontinental telegraph was finished in 1861, messages could cross the country almost instantly, so the Pony Express was no longer needed. You can learn more on the Electrical Telegraph page.",
+      "The Pony Express is still remembered today as part of the history of the postal system. In 1869, it became the first historic event shown on a U.S. postage stamp. In 1992, Congress made the route the Pony Express National Historic Trail, which crosses eight states. People can still visit old station sites along the trail."
+    ], "from": [0, 2, 4]}
+  ],
+  "vocab": [
+    {"word": "relay", "meaning": "A system where one person passes something to the next person, who carries it on."},
+    {"word": "station", "meaning": "A stop along the trail where riders could get a fresh horse or rest."},
+    {"word": "mochila", "meaning": "A leather cover with pockets that fit over a saddle and held the mail."},
+    {"word": "contract", "meaning": "An agreement where someone is paid to do a job."},
+    {"word": "telegraph", "meaning": "A machine that sends messages over wires using electric signals."},
+    {"word": "transcontinental", "meaning": "Going all the way across a continent."},
+    {"word": "homeland", "meaning": "The place where a group of people has lived for a very long time."}
+  ],
+  "teacherNote": "The page briefly mentions the 1860 Pyramid Lake War between the Paiute people and settlers, focusing on its cause (settlers and stations taking Paiute land and water) with no violent details. The Kiddle source describes attacks on stations and deaths in more detail.",
+  "photos": [
+    {"file": "pony-express-1.jpg", "alt": "Old black-and-white photo of a young man in a wide hat sitting on a horse, with a second horse behind him. A woman wrapped in a blanket stands beside the horses.", "caption": "Frank E. Webner was a Pony Express rider. This photo was taken around 1861.", "credit": "U.S. National Archives", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Pony_express_crop.jpg"},
+    {"file": "pony-express-2.jpg", "alt": "An old poster with large letters that say Pony Express, 10 Days to San Francisco, Letters, and Telegrams, with a small picture of a rider on a running horse.", "caption": "This 1861 poster from New York tells people they can send letters and telegrams by Pony Express for $1.", "credit": "Wells, Fargo & Co. (unknown artist)", "license": "Public domain", "source": "https://commons.wikimedia.org/wiki/File:Pony_Express_Poster.jpg"},
+    {"file": "pony-express-map.jpg", "map": true, "alt": "Map of the western United States with a red line from St. Joseph, Missouri, through Salt Lake City to Sacramento, California.", "caption": "The red line shows the Pony Express route from St. Joseph, Missouri, to Sacramento, California.", "credit": "Jkan997", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:Pony_Express_Route.svg"}
+  ],
+  "videos": [
+    {"title": "Pony Express For Kids | Bedtime History", "url": "https://www.youtube.com/watch?v=A-SHnPA6AIw", "channel": "Bedtime History", "about": "A calm storytelling video about how Pony Express riders carried the mail across the West.", "minutes": 6, "cite": "\"Pony Express For Kids | Bedtime History.\" Bedtime History. 2018."},
+    {"title": "Fleet and Fleeting: The Legacy of the Pony Express", "url": "https://www.youtube.com/watch?v=EgoGx3SlmfM", "channel": "Smithsonian National Air and Space Museum", "about": "A Smithsonian museum video about why the Pony Express was needed and why it lasted such a short time.", "minutes": 4, "cite": "\"Fleet and Fleeting: The Legacy of the Pony Express.\" Smithsonian National Air and Space Museum. 2021."}
+  ],
+  "sources": [
+    {"title": "Pony Express Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/Pony_Express", "level": "On level", "about": "Tells the whole story of the Pony Express, from its founders and riders to why it ended and how it is remembered.", "cite": "\"Pony Express Facts for Kids.\" Kiddle."},
+    {"title": "Westward Expansion: Pony Express", "site": "Ducksters", "url": "https://www.ducksters.com/history/westward_expansion/pony_express.php", "level": "On level", "about": "Explains the route, the riders, how fast the mail traveled, and how much it cost.", "cite": "\"Westward Expansion: Pony Express.\" Ducksters."},
+    {"title": "History & Culture", "site": "National Park Service, Pony Express National Historic Trail", "url": "https://www.nps.gov/poex/learn/historyculture/index.htm", "level": "Challenging", "about": "The National Park Service explains the history of the Pony Express, the telegraph that replaced it, and the trail today.", "cite": "\"History & Culture.\" Pony Express National Historic Trail, National Park Service."},
+    {"title": "The Pyramid Lake War", "site": "National Park Service, Pony Express National Historic Trail", "url": "https://www.nps.gov/poex/learn/historyculture/the-pyramid-lake-war.htm", "level": "Challenging", "about": "Explains how settlers and Pony Express stations took Paiute land and water, and how the 1860 war affected the mail.", "cite": "\"The Pyramid Lake War.\" Pony Express National Historic Trail, National Park Service."},
+    {"title": "First Transcontinental Telegraph Facts for Kids", "site": "Kiddle", "url": "https://kids.kiddle.co/First_transcontinental_telegraph", "level": "On level", "about": "Tells how the first telegraph line across the United States was built in 1861 and replaced the Pony Express.", "cite": "\"First Transcontinental Telegraph Facts for Kids.\" Kiddle."}
+  ],
+  "britannica": null
+}
